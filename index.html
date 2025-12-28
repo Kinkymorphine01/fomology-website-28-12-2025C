@@ -3,576 +3,1525 @@
  <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Partner With Fomology - Pricing &amp; Packages</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Fomology - Discover Crypto Airdrops</title>
   <script src="/_sdk/element_sdk.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Inter:wght@300;400;600;700&amp;family=Monoton&amp;display=swap" rel="stylesheet">
   <style>
-        body {
-            box-sizing: border-box;
-        }
-        
-        html, body {
-            height: 100%;
-            margin: 0;
-            padding: 0;
-        }
-        
-        .orbitron {
-            font-family: 'Orbitron', monospace;
-        }
-        
-        .inter {
-            font-family: 'Inter', sans-serif;
-        }
-        
-        .animated-text {
-            background: linear-gradient(90deg, #FF4500, #8A2BE2, #FF1493, #DA70D6, #FF4500);
-            background-size: 200% 100%;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: colorCycle 4s infinite linear;
-        }
-        
-        @keyframes colorCycle {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-        
-        .btn-primary {
-            background: linear-gradient(90deg, #FF4500, #8A2BE2, #FF1493);
-            transition: all 0.3s ease;
-            box-shadow: 0 0 20px rgba(255, 69, 0, 0.4);
-        }
-        
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(255, 69, 0, 0.6), 0 0 30px rgba(138, 43, 226, 0.5);
-        }
-        
-        .pricing-card {
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .pricing-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(138, 43, 226, 0.1), transparent);
-            transition: left 0.6s ease;
-        }
-        
-        .pricing-card:hover {
-            transform: translateY(-12px) scale(1.02);
-            box-shadow: 
-                0 30px 60px rgba(0, 0, 0, 0.5),
-                0 0 40px rgba(138, 43, 226, 0.4),
-                inset 0 1px 0 rgba(255, 255, 255, 0.1);
-            border: 2px solid rgba(138, 43, 226, 0.5);
-        }
-        
-        .pricing-card:hover::before {
-            left: 100%;
-        }
-        
-        .pricing-card.featured {
-            border: 2px solid #8A2BE2;
-            background: linear-gradient(135deg, rgba(138, 43, 226, 0.15), rgba(255, 20, 147, 0.1));
-        }
-        
-        .bubbles-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 1;
-            overflow: hidden;
-        }
-        
-        .bubble {
-            position: absolute;
-            border-radius: 50%;
-            opacity: 0.08;
-            animation: float-up linear infinite;
-            background: linear-gradient(135deg, #FF4500, #8A2BE2, #FF1493);
-        }
-        
-        .bubble:nth-child(1) {
-            width: 25px;
-            height: 25px;
-            left: 15%;
-            animation-duration: 16s;
-            animation-delay: 0s;
-        }
-        
-        .bubble:nth-child(2) {
-            width: 40px;
-            height: 40px;
-            left: 35%;
-            animation-duration: 19s;
-            animation-delay: 3s;
-        }
-        
-        .bubble:nth-child(3) {
-            width: 18px;
-            height: 18px;
-            left: 55%;
-            animation-duration: 14s;
-            animation-delay: 6s;
-        }
-        
-        .bubble:nth-child(4) {
-            width: 30px;
-            height: 30px;
-            left: 75%;
-            animation-duration: 17s;
-            animation-delay: 2s;
-        }
-        
-        .bubble:nth-child(5) {
-            width: 22px;
-            height: 22px;
-            left: 90%;
-            animation-duration: 15s;
-            animation-delay: 5s;
-        }
-        
-        @keyframes float-up {
-            0% {
-                transform: translateY(100vh) rotate(0deg);
-                opacity: 0;
-            }
-            10% {
-                opacity: 0.08;
-            }
-            90% {
-                opacity: 0.08;
-            }
-            100% {
-                transform: translateY(-100px) rotate(360deg);
-                opacity: 0;
-            }
-        }
-        
-        .feature-checkmark {
-            color: #10b981;
-            font-size: 1.25rem;
-            margin-right: 0.75rem;
-            flex-shrink: 0;
-        }
-        
-        .stats-number {
-            font-size: 3rem;
-            font-weight: 900;
-            line-height: 1;
-        }
-        
-        @media (max-width: 640px) {
-            .stats-number {
-                font-size: 2rem;
-            }
-        }
-    </style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    .orbitron {
+      font-family: 'Orbitron', sans-serif;
+    }
+    
+    .animated-text {
+      background: linear-gradient(90deg, #8A2BE2, #FF1493, #8A2BE2);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradient 3s linear infinite;
+    }
+    
+    @keyframes gradient {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #FF4500, #FF1493);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255, 69, 0, 0.3);
+    }
+    
+    .card {
+      background: rgba(31, 41, 55, 0.8);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(138, 43, 226, 0.3);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0.1),
+        transparent
+      );
+      transition: left 0.6s ease;
+      pointer-events: none;
+    }
+    
+    .card:hover::before {
+      left: 100%;
+    }
+    
+    .card:hover {
+      border-color: rgba(138, 43, 226, 0.6);
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(138, 43, 226, 0.2);
+    }
+    
+    .card.inactive {
+      opacity: 0.7;
+      background: rgba(31, 41, 55, 0.5);
+    }
+    
+    .card.inactive:hover {
+      transform: translateY(-2px);
+    }
+    
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(5px);
+    }
+    
+    .modal-content {
+      background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+      margin: 5% auto;
+      padding: 30px;
+      border: 1px solid #8A2BE2;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 800px;
+      max-height: 80%;
+      overflow-y: auto;
+      animation: slideDown 0.3s ease;
+    }
+    
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .faq-answer.active {
+      max-height: 500px;
+    }
+    
+    .card {
+      margin: 0;
+    }
+    
+    .rotating-fact {
+      opacity: 0;
+      transition: opacity 0.5s ease;
+      display: none;
+    }
+    
+    .rotating-fact.active {
+      opacity: 1;
+      display: block;
+    }
+    
+    .hero-gradient {
+      background: radial-gradient(ellipse at top, rgba(138, 43, 226, 0.15), transparent),
+                  radial-gradient(ellipse at bottom, rgba(255, 69, 0, 0.15), transparent);
+    }
+    
+    .hover-glow {
+      text-shadow: 0 0 20px rgba(138, 43, 226, 0);
+      transition: text-shadow 0.3s ease;
+    }
+    
+    .hover-glow:hover {
+      text-shadow: 0 0 20px rgba(138, 43, 226, 0.6);
+    }
+    
+    .step-number {
+      background: linear-gradient(135deg, #8A2BE2, #FF1493);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    
+    .inactive-badge {
+      background: #6B7280;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    
+    .vultisig-glow {
+      animation: vultisigPulse 2s ease-in-out infinite;
+    }
+    
+    @keyframes vultisigPulse {
+      0%, 100% {
+        box-shadow: 0 0 20px rgba(255, 69, 0, 0.5), 0 0 40px rgba(138, 43, 226, 0.3);
+        border-color: rgba(255, 69, 0, 0.6);
+      }
+      50% {
+        box-shadow: 0 0 35px rgba(255, 69, 0, 0.9), 0 0 70px rgba(138, 43, 226, 0.6);
+        border-color: rgba(138, 43, 226, 0.8);
+      }
+    }
+    
+
+  </style>
   <style>@view-transition { navigation: auto; }</style>
   <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
  </head>
- <body class="bg-gray-900 text-white inter h-full"><!-- Floating Bubbles Background -->
-  <div class="bubbles-container">
-   <div class="bubble"></div>
-   <div class="bubble"></div>
-   <div class="bubble"></div>
-   <div class="bubble"></div>
-   <div class="bubble"></div>
-  </div><!-- Main Container -->
-  <div class="min-h-full w-full overflow-auto"><!-- Navigation Header -->
-   <nav class="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-sm border-b border-gray-800">
-    <div class="app-container mx-auto px-4">
-     <div class="flex items-center justify-between h-16">
-      <div class="flex items-center"><a href="/" class="orbitron text-xl font-bold animated-text">Fomology</a>
-      </div>
-      <div class="flex items-center space-x-6"><a href="/" class="text-white hover:bg-gradient-to-r hover:from-orange-500 hover:via-purple-600 hover:to-pink-500 hover:bg-clip-text hover:text-transparent font-medium transition-all duration-300 text-sm sm:text-base">Home</a> <a href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2 rounded-full text-white font-medium text-sm">Join Discord</a>
-      </div>
+ <body class="h-full">
+  <div id="app-wrapper" class="w-full h-full overflow-auto"><!-- Navigation -->
+   <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-gray-900/80 border-b border-purple-500/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex justify-between items-center h-16">
+      <div class="flex items-center gap-3"><span class="orbitron text-2xl font-bold animated-text">Fomology</span>
+      </div><!-- Desktop Menu -->
+      <div class="hidden md:flex items-center gap-6"><a href="#tasks" class="hover:text-purple-400 transition">Tasks</a> <a href="#about" class="hover:text-purple-400 transition">About</a> <a href="#faq" class="hover:text-purple-400 transition">FAQ</a>
+      </div><!-- Mobile Menu Button --> <button onclick="toggleMobileMenu()" class="md:hidden p-2">
+       <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+       </svg></button>
+     </div><!-- Mobile Menu -->
+     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">Tasks</a> <a href="#about" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">About</a> <a href="#faq" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">FAQ</a>
      </div>
     </div>
    </nav><!-- Hero Section -->
-   <section class="relative z-10 pt-32 pb-16 px-4">
-    <div class="app-container mx-auto max-w-6xl">
-     <div class="text-center">
-      <h1 id="page-title" class="orbitron text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 text-white drop-shadow-2xl leading-tight">Partner With <span class="animated-text">Fomology</span></h1>
-      <p id="page-subtitle" class="text-lg sm:text-xl md:text-2xl mb-12 text-gray-200 font-light max-w-4xl mx-auto">Get your project discovered by a growing community of crypto users actively exploring early airdrop and testnet opportunities.</p>
+   <section class="hero-gradient pt-32 pb-20 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+     <h1 id="main-title" class="orbitron text-5xl md:text-7xl font-black mb-6 leading-tight">Discover<br><span class="animated-text">Crypto Airdrops</span><br>
+      With Fomology</h1>
+     <p id="hero-subtitle" class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-10">Fomology brings together consistent research, ecosystem awareness, and careful evaluation to present a seamless way to discover meaningful rewarding opportunities giving users a structured path to informed participation</p>
+     <div class="flex flex-wrap justify-center gap-4"><a href="#tasks" class="btn-primary px-8 py-4 rounded-full text-lg font-medium">Explore Airdrops</a> <button onclick="openModal('airdrop-guide')" class="px-8 py-4 rounded-full text-lg font-medium border border-purple-500 hover:bg-purple-900/30 transition">Learn More</button>
      </div>
     </div>
-   </section><!-- Pricing Section -->
-   <section class="relative z-10 py-16 px-4">
-    <div class="app-container mx-auto max-w-7xl">
-     <div class="text-center mb-16">
-      <h2 id="pricing-title" class="orbitron text-3xl sm:text-4xl md:text-5xl font-bold mb-6">Choose Your <span class="animated-text">Package</span></h2>
-      <p class="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto">Flexible listing options designed to maximize your project's visibility and engagement</p>
-     </div>
-     <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16"><!-- Starter Package -->
-      <div class="pricing-card bg-gray-800 p-8 rounded-2xl border border-gray-700">
-       <div class="mb-6">
-        <h3 class="orbitron text-2xl font-bold mb-2 text-purple-400">Starter Visibility</h3>
-        <div class="flex items-baseline mb-4"><span class="text-5xl font-black text-white">$99</span>
-        </div>
-        <p class="text-gray-300 text-sm">For early-stage testnets and MVP launches</p>
+   </section><!-- About Section (Why Choose Fomology) -->
+   <section id="about" class="py-20 px-4 bg-gradient-to-b from-transparent to-gray-900/30">
+    <div class="max-w-6xl mx-auto">
+     <h2 id="about-title" class="orbitron text-4xl md:text-5xl font-bold text-center mb-6">Why Choose <span class="animated-text">Fomology</span>?</h2>
+     <p class="text-center text-gray-300 text-lg max-w-3xl mx-auto mb-12">We're not just another crypto newsletter. We're your strategic partner in navigating the complex world of airdrops and Web3 opportunities.</p>
+     <div class="grid md:grid-cols-3 gap-8 mb-12">
+      <div class="card rounded-xl p-8 text-center">
+       <div class="text-5xl mb-4">
+        🔍
        </div>
-       <ul class="space-y-4 mb-8">
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Website listing on Fomology</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Community-facing announcement</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Discord visibility</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Campaign exposure for 7 days</span></li>
-       </ul><a href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-6 py-4 rounded-xl font-semibold border-2 border-purple-500 text-white hover:bg-purple-500/10 transition-all duration-300"> Apply Now </a>
-      </div><!-- Growth Package (Featured) -->
-      <div class="pricing-card featured bg-gray-800 p-8 rounded-2xl relative">
-       <div class="mb-6">
-        <h3 class="orbitron text-2xl font-bold mb-2 text-purple-400">Growth Campaign</h3>
-        <div class="flex items-baseline mb-4"><span class="text-5xl font-black text-white">$149</span>
-        </div>
-        <p class="text-gray-300 text-sm">For projects expanding awareness</p>
-       </div>
-       <ul class="space-y-4 mb-8">
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Featured placement on the website</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Dedicated Discord announcement + reminder</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Social amplification where applicable</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Campaign exposure for 14 days</span></li>
-       </ul><a href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="btn-primary block w-full text-center px-6 py-4 rounded-xl text-white font-semibold mb-4"> Apply Now </a>
-       <div class="text-center"><span class="inline-block bg-gradient-to-r from-orange-500 via-purple-600 to-pink-500 px-4 py-2 rounded-full text-white text-xs font-bold shadow-lg shadow-purple-500/50"> ⭐ MOST POPULAR CHOICE ⭐ </span>
-       </div>
-      </div><!-- Ecosystem Package -->
-      <div class="pricing-card bg-gray-800 p-8 rounded-2xl border border-gray-700">
-       <div class="mb-6">
-        <h3 class="orbitron text-2xl font-bold mb-2 text-purple-400">Ecosystem Spotlight</h3>
-        <div class="flex items-baseline mb-4"><span class="text-5xl font-black text-white">$299</span>
-        </div>
-        <p class="text-gray-300 text-sm">For mature testnets or expanding ecosystems</p>
-       </div>
-       <ul class="space-y-4 mb-8">
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Homepage feature placement</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Priority community announcements</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Community sentiment feedback (non-technical)</span></li>
-        <li class="flex items-start text-gray-300"><span class="feature-checkmark">✓</span> <span>Campaign exposure for 30 days</span></li>
-       </ul><a href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-6 py-4 rounded-xl font-semibold border-2 border-purple-500 text-white hover:bg-purple-500 hover:border-purple-600 hover:shadow-lg hover:shadow-purple-500/50 transition-all duration-300"> Apply Now </a>
+       <h3 class="orbitron text-2xl font-bold mb-3">Curated Research</h3>
+       <p class="text-gray-300">Our team researches and vets every opportunity, saving you hours of due diligence while ensuring you never miss legitimate airdrops.</p>
       </div>
-     </div>
-    </div>
-   </section><!-- Why Choose Fomology Section -->
-   <section class="relative z-10 py-16 px-4 bg-gray-800/30">
-    <div class="app-container mx-auto max-w-6xl">
-     <div class="text-center mb-12">
-      <h2 class="orbitron text-3xl sm:text-4xl font-bold mb-6">Why Campaign Managers Choose <span class="animated-text">Fomology</span></h2>
-     </div>
-     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
-       <div class="text-4xl mb-4">
-        🎯
+      <div class="card rounded-xl p-8 text-center">
+       <div class="text-5xl mb-4">
+        ⚡
        </div>
-       <h3 class="orbitron text-xl font-bold mb-3">Relevant Audience</h3>
-       <p class="text-gray-300">Our community consists of users who actively track airdrops, testnets, and early ecosystems — not passive traffic.</p>
+       <h3 class="orbitron text-2xl font-bold mb-3">Early Access</h3>
+       <p class="text-gray-300">Get notified about airdrops before they go mainstream. Our network gives you the competitive edge in the fast-moving crypto space.</p>
       </div>
-      <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
-       <div class="text-4xl mb-4">
-        ✨
-       </div>
-       <h3 class="orbitron text-xl font-bold mb-3">Clean Reputation</h3>
-       <p class="text-gray-300">No bots, no forced engagement, no misleading claims. We maintain trust through transparency.</p>
-      </div>
-      <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
-       <div class="text-4xl mb-4">
+      <div class="card rounded-xl p-8 text-center">
+       <div class="text-5xl mb-4">
         🛡️
        </div>
-       <h3 class="orbitron text-xl font-bold mb-3">Low-Risk Visibility</h3>
-       <p class="text-gray-300">We don't promise outcomes you cannot control, keeping both sides compliant and realistic.</p>
+       <h3 class="orbitron text-2xl font-bold mb-3">Security First</h3>
+       <p class="text-gray-300">We prioritize your safety with comprehensive security guides and red-flag warnings to protect you from scams and malicious projects.</p>
       </div>
-      <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
-       <div class="text-4xl mb-4">
-              
+     </div><!-- Rotating Facts Box -->
+     <div class="relative mt-12 max-w-4xl mx-auto">
+      <div class="card rounded-2xl p-10 relative overflow-hidden" style="background: linear-gradient(135deg, rgba(138, 43, 226, 0.1), rgba(255, 20, 147, 0.1));">
+       <div class="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 rounded-full blur-3xl"></div>
+       <div class="absolute bottom-0 left-0 w-32 h-32 bg-pink-500/10 rounded-full blur-3xl"></div>
+       <div class="relative z-10">
+        <div class="flex items-center justify-center gap-3 mb-8">
+         <div class="text-4xl">
+          💡
+         </div>
+         <h3 class="orbitron text-3xl font-bold animated-text">Did You Know?</h3>
+        </div>
+        <div class="bg-gray-900/60 rounded-xl p-8 border border-purple-500/20 backdrop-blur-sm min-h-32 flex items-center justify-center">
+         <div class="rotating-fact text-gray-100 text-xl text-center font-medium leading-relaxed"><span class="text-purple-400 font-bold">Over $50 billion</span> in crypto has been distributed through airdrops since 2020
+         </div>
+         <div class="rotating-fact text-gray-100 text-xl text-center font-medium leading-relaxed">
+          Early Uniswap users received <span class="text-green-400 font-bold">$12,000+</span> in UNI tokens through retroactive airdrops
+         </div>
+         <div class="rotating-fact text-gray-100 text-xl text-center font-medium leading-relaxed">
+          Aptos airdrop recipients got tokens worth <span class="text-orange-400 font-bold">$1,500+</span> at launch in October 2022
+         </div>
+         <div class="rotating-fact text-gray-100 text-xl text-center font-medium leading-relaxed">
+          Arbitrum's March 2023 airdrop distributed <span class="text-blue-400 font-bold">$1.7 billion</span> to early users
+         </div>
+        </div>
        </div>
-       <h3 class="orbitron text-xl font-bold mb-3">Early-Stage Friendly</h3>
-       <p class="text-gray-300">Ideal for MVPs, testnets, incentive programs, and ecosystem onboarding.</p>
-      </div>
-      <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
-       <div class="text-4xl mb-4">
-        🤝
-       </div>
-       <h3 class="orbitron text-xl font-bold mb-3">Community-Led</h3>
-       <p class="text-gray-300">Independent Web3 discovery initiative focused on awareness, not paid shilling or guarantees.</p>
-      </div>
-      <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
-       <div class="text-4xl mb-4">
-        📍
-       </div>
-       <h3 class="orbitron text-xl font-bold mb-3">Long-Term Credibility</h3>
-       <p class="text-gray-300">Fomology is built for projects that value sustainable growth and community trust.</p>
       </div>
      </div>
     </div>
-   </section><!-- CTA Section -->
-   <section class="relative z-10 py-20 px-4">
-    <div class="app-container mx-auto max-w-4xl text-center">
-     <h2 class="orbitron text-3xl sm:text-4xl md:text-5xl font-bold mb-6">Ready to Gain <span class="animated-text">Visibility</span>?</h2>
-     <p class="text-lg sm:text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get your project discovered by an engaged community actively exploring early Web3 opportunities. Simple, transparent, and community-aligned.</p>
-     <div class="flex flex-col sm:flex-row gap-4 justify-center"><a id="contact-cta" href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-4 rounded-full text-white font-semibold text-lg inline-flex items-center justify-center gap-2"> <span>Contact Us Today</span>
-       <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-       </svg></a> <a href="/" class="px-8 py-4 rounded-full text-white font-semibold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition-all duration-300"> View Active Campaigns </a>
+   </section><!-- Latest Airdrops Section -->
+   <section id="tasks" class="py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+     <div class="text-center mb-12">
+      <h2 class="orbitron text-4xl md:text-5xl font-bold mb-2">Latest <span class="animated-text">Airdrops</span></h2>
+      <p class="text-gray-300"><span id="task-count">5</span> active opportunities</p>
+     </div>
+     <div id="tasks-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"><!-- Task 1: Interlink Labs -->
+      <div class="card rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Interlink Labs</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Simple mobile mining platform where you earn tokens every 4 hours until TGE. No hardware, no cost — just consistent tapping.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Mobile Mining</span> <span class="text-yellow-400 text-xs font-bold">Pre-TGE</span>
+       </div><button onclick="openTaskModal('interlink')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 2: Meta Earth -->
+      <div class="card rounded-lg p-4" style="border-color: #FF4500; border-width: 2px;">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Meta Earth</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Earn daily UBI rewards on a real Layer-1 blockchain. Verify your ME ID and start claiming consistent, protocol-backed rewards.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Daily UBI</span> <span class="text-yellow-400 text-xs font-bold">Layer-1 Ecosystem</span>
+       </div><button onclick="openTaskModal('metaearth')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 3: DeNet -->
+      <div class="card rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Interlink Labs</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Sign up in 10 seconds, complete basic tasks, and activate watcher node to participate in decentralized storage rewards program.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Watcher Node</span> <span class="text-yellow-400 text-xs font-bold">Decentralized Storage</span>
+       </div><button onclick="openTaskModal('denet')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 4: Gradient Network - INACTIVE -->
+      <div class="card inactive rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-gray-400">Gradient Network</h3><span class="inactive-badge">Inactive</span>
+       </div>
+       <p class="text-gray-400 text-xs mb-3">Install browser extension and earn potential airdrop rewards while contributing to decentralized AI infrastructure. Passive earning!</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-gray-700/40 text-gray-500 px-2 py-1 rounded-full text-xs font-medium">Browser Extension</span> <span class="text-gray-500 text-xs font-bold">AI Network</span>
+       </div><button disabled class="w-full py-2 rounded-lg text-xs font-medium bg-gray-700/40 text-gray-500 cursor-not-allowed">View Details</button>
+      </div><!-- Task 5: Silencio -->
+      <div class="card rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Silencio</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-400 text-xs mb-3">Earn rewards by contributing real-world noise data through your phone. Simple measurements unlock passive income!</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Mobile App</span> <span class="text-yellow-400 text-xs font-bold">DePIN</span>
+       </div><button onclick="openTaskModal('silencio')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 6: Bondex -->
+      <div class="card rounded-lg p-4" style="border-color: #FF4500; border-width: 2px;">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Bondex</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Gearing up for Season 2 airdrop! Tap-based + streak-oriented rewards. Consistency is everything for maximum allocation.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Daily Streaks</span> <span class="text-yellow-400 text-xs font-bold">Season 2</span>
+       </div><button onclick="openTaskModal('bondex')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 7: Vultisig - COMING SOON -->
+      <div class="card inactive rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-gray-400">Vultisig</h3><span class="inactive-badge">Coming Soon</span>
+       </div>
+       <p class="text-gray-400 text-xs mb-3">Multi-chain self-custody wallet with airdrop farming. Complete daily tasks and farm tokens across multiple blockchains!</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-gray-700/40 text-gray-500 px-2 py-1 rounded-full text-xs font-medium">Multi-Chain</span> <span class="text-gray-500 text-xs font-bold">Airdrop Farming</span>
+       </div><button disabled class="w-full py-2 rounded-lg text-xs font-medium bg-gray-700/40 text-gray-500 cursor-not-allowed">View Details</button>
+      </div>
+     </div>
+    </div>
+   </section><!-- Trade Your Rewards Section -->
+   <section class="py-20 px-4 bg-gradient-to-b from-gray-900/30 to-transparent">
+    <div class="max-w-6xl mx-auto">
+     <div class="text-center mb-12">
+      <h2 class="orbitron text-4xl md:text-5xl font-bold mb-4">Trade Your <span class="animated-text">Rewards</span></h2>
+      <p class="text-gray-300 text-lg max-w-3xl mx-auto">Convert your airdropped tokens into real value at these trusted exchanges</p>
+     </div>
+     <div class="grid grid-cols-2 md:grid-cols-6 gap-3"><a href="https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&amp;ref=GRO_28502_OR6MF&amp;utm_source=default" target="_blank" rel="noopener noreferrer" class="card rounded-lg p-3 text-center hover:scale-105 transition-transform"> <h3 class="orbitron text-sm font-bold" style="color: #F3BA2F; text-shadow: 0 0 10px rgba(243, 186, 47, 0.5);">Binance</h3><p class="text-gray-400 text-xs mt-1">Largest exchange</p></a> <a href="https://www.kucoin.com/r/af/21P86ax" target="_blank" rel="noopener noreferrer" class="card rounded-lg p-3 text-center hover:scale-105 transition-transform"> <h3 class="orbitron text-sm font-bold" style="color: #24AE8F; text-shadow: 0 0 10px rgba(36, 174, 143, 0.5);">KuCoin</h3><p class="text-gray-400 text-xs mt-1">People's exchange</p></a> <a href="https://app.csrqoa.com/referral/earn-together/invite/VQUSVwoL?ref=VQUSVwoL&amp;ref_type=103&amp;utm_cmp=rXJBDjtJ&amp;activity_id=" target="_blank" rel="noopener noreferrer" class="card rounded-lg p-3 text-center hover:scale-105 transition-transform"> <h3 class="orbitron text-sm font-bold" style="color: #2354E6; text-shadow: 0 0 10px rgba(35, 84, 230, 0.5);">Gate.io</h3><p class="text-gray-400 text-xs mt-1">Comprehensive</p></a> <a href="https://web3.okx.com/join/FOMOLOGY" target="_blank" rel="noopener noreferrer" class="card rounded-lg p-3 text-center hover:scale-105 transition-transform"> <h3 class="orbitron text-sm font-bold" style="color: #00FFF0; text-shadow: 0 0 10px rgba(0, 255, 240, 0.5);">OKX Web3</h3><p class="text-gray-400 text-xs mt-1">Web3 gateway</p></a> <a href="https://www.bitgetapp.com/referral/register?clacCode=WDXJV7R1&amp;from=%2Fevents%2Freferral-all-program&amp;source=events&amp;utmSource=PremierInviter" target="_blank" rel="noopener noreferrer" class="card rounded-lg p-3 text-center hover:scale-105 transition-transform"> <h3 class="orbitron text-sm font-bold" style="color: #00F6FF; text-shadow: 0 0 10px rgba(0, 246, 255, 0.5);">Bitget</h3><p class="text-gray-400 text-xs mt-1">Copy trading</p></a> <a href="https://bingx.pro/invite/YJHQ4Q/" target="_blank" rel="noopener noreferrer" class="card rounded-lg p-3 text-center hover:scale-105 transition-transform"> <h3 class="orbitron text-sm font-bold" style="color: #FF4757; text-shadow: 0 0 10px rgba(255, 71, 87, 0.5);">BingX</h3><p class="text-gray-400 text-xs mt-1">Social trading</p></a>
+     </div>
+    </div>
+   </section><!-- Want to Collab Section -->
+   <section class="py-20 px-4">
+    <div class="max-w-4xl mx-auto">
+     <div class="card rounded-2xl p-12 text-center relative overflow-hidden" style="background: linear-gradient(135deg, rgba(138, 43, 226, 0.1), rgba(255, 20, 147, 0.1));">
+      <div class="absolute top-0 right-0 w-40 h-40 bg-purple-500/10 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-0 left-0 w-40 h-40 bg-pink-500/10 rounded-full blur-3xl"></div>
+      <div class="relative z-10">
+       <div class="text-6xl mb-4">
+        🤝
+       </div>
+       <h2 class="orbitron text-3xl md:text-4xl font-bold mb-4">Want to <span class="animated-text">Collaborate</span></h2>
+       <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">Partner with Fomology to get your project discovered by a growing community of crypto users actively exploring early airdrop and testnet opportunities</p><button onclick="window.open('https://www.fomology.xyz/cwfomo', '_blank')" class="btn-primary px-8 py-4 rounded-full text-lg font-medium"> Get in Touch </button>
+      </div>
      </div>
     </div>
    </section><!-- FAQ Section -->
-   <section class="relative z-10 py-16 px-4 bg-gray-800/30">
-    <div class="app-container mx-auto max-w-4xl">
-     <div class="text-center mb-12">
-      <h2 class="orbitron text-3xl sm:text-4xl font-bold mb-6">Frequently Asked <span class="animated-text">Questions</span></h2>
-     </div>
-     <div class="space-y-4">
-      <div class="bg-gray-800 rounded-xl overflow-hidden"><button onclick="toggleFAQ('faq1')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-700 transition"> <span class="font-bold text-lg">What does collaboration with Fomology include?</span>
-        <svg id="faq1-icon" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+   <section id="faq" class="py-20 px-4">
+    <div class="max-w-4xl mx-auto">
+     <h2 class="orbitron text-4xl md:text-5xl font-bold text-center mb-12">Frequently Asked <span class="animated-text">Questions</span></h2>
+     <div class="overflow-hidden rounded-xl">
+      <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;"><button onclick="toggleFAQ('faq1')" class="w-full flex justify-between items-center text-left"> <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">What is a crypto airdrop?</h3>
+        <svg id="faq1-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
         </svg></button>
-       <div id="faq1-answer" class="faq-answer px-6">
-        <div class="pb-5">
-         <p class="text-gray-300">Collaboration gives your project time-bound visibility in front of a niche audience interested in early Web3 opportunities. It includes discovery, awareness, and clarity — not paid endorsements, guaranteed participation, or user data access.</p>
-        </div>
+       <div id="faq1-answer" class="faq-answer mt-2">
+        <p class="text-gray-300 text-sm">A crypto airdrop is a distribution of free tokens or coins to wallet addresses. Projects use airdrops to increase awareness, reward early users, or distribute governance rights. Think of it as free samples in the crypto world.</p>
        </div>
       </div>
-      <div class="bg-gray-800 rounded-xl overflow-hidden"><button onclick="toggleFAQ('faq2')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-700 transition"> <span class="font-bold text-lg">What information do you need from projects?</span>
-        <svg id="faq2-icon" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;"><button onclick="toggleFAQ('faq2')" class="w-full flex justify-between items-center text-left"> <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">Are airdrops really free?</h3>
+        <svg id="faq2-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
         </svg></button>
-       <div id="faq2-answer" class="faq-answer px-6">
-        <div class="pb-5">
-         <p class="text-gray-300">We need: brief project overview, campaign objective, preferred visibility package, and relevant links (website, docs, socials). After initial contact, we'll provide a detailed application form.</p>
-        </div>
+       <div id="faq2-answer" class="faq-answer mt-2">
+        <p class="text-gray-300 text-sm">Yes, legitimate airdrops are completely free. You should NEVER pay to participate in an airdrop. However, you may need to pay small gas fees when claiming tokens or completing on-chain tasks. Any airdrop requiring payment upfront is likely a scam.</p>
        </div>
       </div>
-      <div class="bg-gray-800 rounded-xl overflow-hidden"><button onclick="toggleFAQ('faq3')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-700 transition"> <span class="font-bold text-lg">Do you review projects before listing?</span>
-        <svg id="faq3-icon" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;"><button onclick="toggleFAQ('faq3')" class="w-full flex justify-between items-center text-left"> <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">How does Fomology make money?</h3>
+        <svg id="faq3-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
         </svg></button>
-       <div id="faq3-answer" class="faq-answer px-6">
-        <div class="pb-5">
-         <p class="text-gray-300">Yes. All campaigns are reviewed for transparency and community relevance before approval. We evaluate projects to ensure they align with our community focus and maintain our trust-based reputation.</p>
-        </div>
+       <div id="faq3-answer" class="faq-answer mt-2">
+        <p class="text-gray-300 text-sm">Fomology may earn referral commissions when you sign up for airdrops through our links. This doesn't cost you anything extra and helps us continue providing free research and resources. We only recommend airdrops we genuinely believe have value.</p>
        </div>
       </div>
-      <div class="bg-gray-800 rounded-xl overflow-hidden"><button onclick="toggleFAQ('faq4')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-700 transition"> <span class="font-bold text-lg">What payment methods do you accept?</span>
-        <svg id="faq4-icon" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;"><button onclick="toggleFAQ('faq4')" class="w-full flex justify-between items-center text-left"> <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">Do I need technical knowledge to participate?</h3>
+        <svg id="faq4-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
         </svg></button>
-       <div id="faq4-answer" class="faq-answer px-6">
-        <div class="pb-5">
-         <p class="text-gray-300">We accept USDT, USDC, and other USD-equivalent cryptocurrencies. Payments are strictly for digital visibility and community outreach services. Payment details will be provided after campaign approval.</p>
-        </div>
+       <div id="faq4-answer" class="faq-answer mt-2">
+        <p class="text-gray-300 text-sm">No! Most airdrops we feature are beginner-friendly. We provide step-by-step guides for each opportunity. Basic tasks usually include signing up, connecting a wallet, or simple social media actions. Check our Crypto Basics guide if you're completely new.</p>
        </div>
       </div>
-      <div class="bg-gray-800 rounded-xl overflow-hidden"><button onclick="toggleFAQ('faq5')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-700 transition"> <span class="font-bold text-lg">Do you guarantee participation or results?</span>
-        <svg id="faq5-icon" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;"><button onclick="toggleFAQ('faq5')" class="w-full flex justify-between items-center text-left"> <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">How do I know if an airdrop is legitimate?</h3>
+        <svg id="faq5-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
         </svg></button>
-       <div id="faq5-answer" class="faq-answer px-6">
-        <div class="pb-5">
-         <p class="text-gray-300">No. We do not guarantee user actions, participation volume, token outcomes, or financial results. We provide visibility and discovery services only. Our focus is on awareness, not performance guarantees.</p>
-        </div>
+       <div id="faq5-answer" class="faq-answer mt-2">
+        <p class="text-gray-300 text-sm">We thoroughly research every airdrop before featuring it. Red flags include: requests for private keys/seed phrases, requiring payment, unrealistic promises, poor website quality, and anonymous teams. Check our Airdrop Guide for detailed warning signs.</p>
        </div>
       </div>
-      <div class="bg-gray-800 rounded-xl overflow-hidden"><button onclick="toggleFAQ('faq6')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-700 transition"> <span class="font-bold text-lg">Do you collect or share user data?</span>
-        <svg id="faq6-icon" class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      <div class="card rounded-none p-3" style="margin: 0;"><button onclick="toggleFAQ('faq6')" class="w-full flex justify-between items-center text-left"> <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">When will I receive my airdrop tokens?</h3>
+        <svg id="faq6-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
         </svg></button>
-       <div id="faq6-answer" class="faq-answer px-6">
-        <div class="pb-5">
-         <p class="text-gray-300">No. We do not collect, process, or share user data with projects. We operate as an independent discovery platform focused on awareness and visibility, not lead generation or data access.</p>
-        </div>
+       <div id="faq6-answer" class="faq-answer mt-2">
+        <p class="text-gray-300 text-sm">Distribution timelines vary by project. Some airdrops distribute immediately, while others may take weeks or months. Retroactive airdrops typically announce and distribute at the same time. Always check the project's official channels for distribution dates and claim periods.</p>
        </div>
       </div>
      </div>
     </div>
-   </section><!-- Footer -->
-   <footer class="relative z-10 bg-gray-800 py-12 px-4">
-    <div class="app-container mx-auto max-w-6xl">
-     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+   </section><!-- Floating Resources Menu -->
+   <div class="fixed bottom-8 right-8 z-40"><button onclick="toggleResourcesMenu()" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full p-4 shadow-lg hover:shadow-xl transition-all duration-300">
+     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+     </svg></button>
+    <div id="resources-menu" class="hidden absolute bottom-16 right-0 bg-gray-800 rounded-xl shadow-2xl border border-purple-500/30 overflow-hidden w-64"><button onclick="openModal('airdrop-guide'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700">
+      <div class="flex items-center gap-3"><span class="text-2xl">📖</span>
+       <div>
+        <div class="font-bold">
+         Airdrop Guide
+        </div>
+        <div class="text-xs text-gray-400">
+         Complete participation guide
+        </div>
+       </div>
+      </div></button> <button onclick="openModal('crypto-basics'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700">
+      <div class="flex items-center gap-3"><span class="text-2xl">🎓</span>
+       <div>
+        <div class="font-bold">
+         Crypto Basics
+        </div>
+        <div class="text-xs text-gray-400">
+         Learn the fundamentals
+        </div>
+       </div>
+      </div></button> <button onclick="openModal('security-tips'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors">
+      <div class="flex items-center gap-3"><span class="text-2xl">🔒</span>
+       <div>
+        <div class="font-bold">
+         Security Tips
+        </div>
+        <div class="text-xs text-gray-400">
+         Keep your assets safe
+        </div>
+       </div>
+      </div></button>
+    </div>
+   </div><!-- Footer -->
+   <footer class="bg-gray-900/80 border-t border-purple-500/30 py-12 px-4">
+    <div class="max-w-6xl mx-auto">
+     <div class="grid md:grid-cols-4 gap-8 mb-8">
       <div>
-       <h3 class="orbitron text-xl font-bold mb-4"><span class="animated-text">Fomology</span></h3>
-       <p class="text-gray-400 text-sm">Your trusted partner for crypto airdrop marketing and community engagement.</p>
+       <div class="flex items-center gap-2 mb-4"><span class="orbitron text-xl font-bold animated-text">Fomology</span>
+       </div>
+       <p class="text-gray-400 text-sm">Your trusted source for crypto airdrop opportunities and education.</p>
       </div>
       <div>
-       <h4 class="font-semibold mb-4">Quick Links</h4>
-       <ul class="space-y-2 text-sm">
-        <li><a href="/" class="text-gray-400 hover:text-purple-400 transition">Home</a></li>
-        <li><a href="/#airdrops" class="text-gray-400 hover:text-purple-400 transition">Active Airdrops</a></li>
-        <li><a href="/#about" class="text-gray-400 hover:text-purple-400 transition">About Us</a></li>
+       <h4 class="font-bold mb-4">Quick Links</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="#tasks" class="hover:text-purple-400 transition">Active Tasks</a></li>
+        <li><a href="#about" class="hover:text-purple-400 transition">About Us</a></li>
+        <li><a href="#faq" class="hover:text-purple-400 transition">FAQ</a></li>
        </ul>
       </div>
       <div>
-       <h4 class="font-semibold mb-4">Community</h4>
-       <ul class="space-y-2 text-sm">
-        <li><a href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-purple-400 transition">Discord</a></li>
-        <li><a href="https://x.com/FomologyHQ?t=8qTSr5qMvpOzEulaS9q3XQ&amp;s=09" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-purple-400 transition">X (Twitter)</a></li>
-        <li><a href="https://www.instagram.com/fomology.xyz?igsh=MTR4a3V4cnplNjQ5aQ==" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-purple-400 transition">Instagram</a></li>
+       <h4 class="font-bold mb-4">Resources</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><button onclick="openModal('airdrop-guide')" class="hover:text-purple-400 transition">Airdrop Guide</button></li>
+        <li><button onclick="openModal('crypto-basics')" class="hover:text-purple-400 transition">Crypto Basics</button></li>
+        <li><button onclick="openModal('security-tips')" class="hover:text-purple-400 transition">Security Tips</button></li>
        </ul>
       </div>
       <div>
-       <h4 class="font-semibold mb-4">Contact</h4>
-       <p class="text-gray-400 text-sm mb-4">Ready to list your project?</p><a href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2 rounded-lg text-white font-medium text-sm inline-block">Get in Touch</a>
+       <h4 class="font-bold mb-4">Community</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Linktree</a></li>
+        <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Twitter</a></li>
+        <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Telegram</a></li>
+       </ul>
       </div>
      </div>
-     <div class="border-t border-gray-700 mt-8 pt-8 text-center">
-      <p class="text-gray-400 text-sm">© 2025 Fomology. All rights reserved.</p>
+     <div class="border-t border-gray-800 pt-8 text-center">
+      <p id="footer-copyright" class="text-gray-400">© 2025 Fomology. All rights reserved. | <span class="text-xs">Not financial advice. Always do your own research.</span></p>
      </div>
     </div>
-   </footer>
+   </footer><!-- CoinGecko Price Widget -->
+   <div class="bg-gray-900/90 border-t border-purple-500/30 py-4">
+    <script src="https://widgets.coingecko.com/gecko-coin-price-marquee-widget.js"></script><gecko-coin-price-marquee-widget locale="en" dark-mode="true" outlined="true" coin-ids="" initial-currency="usd"></gecko-coin-price-marquee-widget>
+   </div><!-- Resource Modals -->
+   <div id="airdrop-guide-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Airdrop Guide</h2><button onclick="closeModal('airdrop-guide')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-2xl font-bold mb-3">What Are Crypto Airdrops?</h3>
+       <p class="text-gray-300">Crypto airdrops are free distributions of tokens or coins to wallet addresses, typically used by blockchain projects to increase awareness, reward early adopters, or distribute governance rights.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div id="crypto-basics-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Crypto Basics</h2><button onclick="closeModal('crypto-basics')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-2xl font-bold mb-3">What is Cryptocurrency?</h3>
+       <p class="text-gray-300">Cryptocurrency is a digital or virtual currency secured by cryptography, making it nearly impossible to counterfeit.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div id="security-tips-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Security Tips</h2><button onclick="closeModal('security-tips')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-2xl font-bold mb-3">Essential Crypto Security Practices</h3>
+       <p class="text-gray-300">In the crypto world, you are your own bank. This means security is entirely in your hands.</p>
+      </div>
+     </div>
+    </div>
+   </div><!-- Task Modals -->
+   <div id="gradient-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Gradient Network</h2><button onclick="closeTaskModal('gradient')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Airdrop</h3>
+       <p class="text-gray-300 mb-4">Gradient Network is building decentralized AI infrastructure. By installing their browser extension, you can earn potential airdrop rewards while contributing to their network.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          One-time setup
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-green-400">
+          Easy
+         </div>
+        </div>
+       </div>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Step-by-Step Guide</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Sign Up</h4>
+          <p class="text-gray-300 text-sm">Visit the Gradient Network website using the link below and create your account.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Install Extension</h4>
+          <p class="text-gray-300 text-sm">Download and install the Gradient browser extension from the Chrome Web Store or Firefox Add-ons.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Connect &amp; Activate</h4>
+          <p class="text-gray-300 text-sm">Log in to the extension with your account and activate it. The extension will run in the background.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Earn Rewards</h4>
+          <p class="text-gray-300 text-sm">Keep the extension active to accumulate points. Check your dashboard regularly for updates and potential airdrop announcements.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• Keep the extension enabled for maximum rewards</li>
+        <li>• Check the dashboard weekly for bonus opportunities</li>
+        <li>• Join their Discord for latest updates</li>
+       </ul>
+      </div>
+      <div class="pt-4"><a href="https://app.gradient.network/signup?code=DTWYVY" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Get Started Now → </a>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div id="metaearth-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Meta Earth</h2><button onclick="closeTaskModal('metaearth')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
+       <p class="text-gray-300 mb-4">Meta Earth is delivering UBI on a real Layer-1 blockchain. Early participants are already earning daily rewards through a sustainable, protocol-backed system. This isn't a typical airdrop — it's an ecosystem designed for long-term user benefit.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          5 minutes setup
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-green-400">
+          Easy
+         </div>
+        </div>
+       </div>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> How to Get Started</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Open the Link</h4>
+          <p class="text-gray-300 text-sm">Click the link below to access Meta Earth with your referral code already applied.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Verify Your ME ID</h4>
+          <p class="text-gray-300 text-sm">Complete the verification process to unlock the ecosystem. This decentralized identity system enables equal access for all participants.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Claim Your Daily UBI</h4>
+          <p class="text-gray-300 text-sm">Start receiving consistent, protocol-backed rewards every day. These aren't empty promises — they're network economics at work.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Receive Monthly Rewards</h4>
+          <p class="text-gray-300 text-sm">As the network grows, so do your rewards. Benefit from the expanding ecosystem over time.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          5
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Explore More Opportunities</h4>
+          <p class="text-gray-300 text-sm">Access additional earning opportunities supported by Meta Earth's incentive model.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Why Meta Earth Stands Out</h4>
+       <ul class="text-gray-300 text-sm space-y-2">
+        <li>• <span class="font-bold">Layer-1 Infrastructure</span> designed around fairness</li>
+        <li>• <span class="font-bold">Decentralized Identity System (ME ID)</span> enabling equal access</li>
+        <li>• <span class="font-bold">Sustainable UBI Mechanism</span> backed by network economics</li>
+        <li>• <span class="font-bold">Reward Cycle</span> that strengthens as the community expands</li>
+       </ul>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔥</span> Don't Miss This</h4>
+       <p class="text-gray-300 text-sm">This is a rare opportunity to participate early in a system designed for long-term user benefit. Stay ahead. Earn consistently. Don't miss what others will regret overlooking.</p>
+      </div>
+      <div class="pt-4"><a href="https://i.mec.me/?c=pj6q6zk9" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Earning Now → </a>
+      </div>
+     </div>
+    </div>
+   </div><!-- Interlink Labs Modal -->
+   <div id="interlink-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Interlink Labs Mobile Mining</h2><button onclick="closeTaskModal('interlink')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Airdrop</h3>
+       <p class="text-gray-300 mb-4">Interlink Labs is a simple mobile mining platform where you earn tokens every 4 hours until TGE. No hardware, no cost — just consistent tapping. Great early-stage opportunity for Fomonauts.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          5 min setup, then 4hr cycles
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-green-400">
+          Easy
+         </div>
+        </div>
+       </div>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> How to Start Mining</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Join Interlink</h4>
+          <p class="text-gray-300 text-sm">Click the link below to access Interlink Labs with the referral code already applied.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Create ID</h4>
+          <p class="text-gray-300 text-sm">Set a username + passcode. Use Community Code: <span class="text-purple-400 font-bold">377420</span> for boosted rewards.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Authenticate</h4>
+          <p class="text-gray-300 text-sm">Log in via Face ID or Gmail for quick and secure access.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Go to Dashboard</h4>
+          <p class="text-gray-300 text-sm">You'll land on the mining home screen where you can start your mining journey.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          5
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Tap "Mine"</h4>
+          <p class="text-gray-300 text-sm">Activate your first 4-hour mining cycle. It's that simple!</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          6
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Continue Mining</h4>
+          <p class="text-gray-300 text-sm">Come back every 4 hours and hit Mine to keep accumulating tokens until TGE.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          7
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Track Progress</h4>
+          <p class="text-gray-300 text-sm">Check dashboard for your balance and next activation time to stay on top of your mining.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important Notes</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• This is a pre-TGE opportunity – rewards are not guaranteed but this is how early users usually position themselves</li>
+        <li>• Not financial advice. Always do your own research</li>
+        <li>• Don't share your password or full security details with anyone</li>
+       </ul>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• Set a reminder every 4 hours to maximize your mining</li>
+        <li>• Use the Community Code 377420 for bonus rewards</li>
+        <li>• Consistency is key - don't miss your mining cycles</li>
+        <li>• Early positioning often pays off in crypto</li>
+       </ul>
+      </div>
+      <div class="pt-4"><a href="https://interlinklabs.ai/377420" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Mining Now → </a>
+      </div>
+     </div>
+    </div>
+   </div><!-- DeNet Modal -->
+   <div id="denet-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">DeNet</h2><button onclick="closeTaskModal('denet')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Airdrop</h3>
+       <p class="text-gray-300 mb-4">DeNet is a decentralized storage network. Lock in your progress by completing basic tasks and running a watcher node. Early movers always win in crypto!</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          10 seconds
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-green-400">
+          Easy
+         </div>
+        </div>
+       </div>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Step-by-Step Guide</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Visit DeNet</h4>
+          <p class="text-gray-300 text-sm">Click the link below to access DeNet's mobile platform with your referral code already applied.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Sign In</h4>
+          <p class="text-gray-300 text-sm">Create your account using email, Google, or X (Twitter). Takes only 10 seconds. No wallet required for signup!</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Complete Basic Tasks</h4>
+          <p class="text-gray-300 text-sm">Inside DeNet, finish the simple basic tasks. They're super quick and super worth it!</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Activate Watcher Node</h4>
+          <p class="text-gray-300 text-sm">Keep your watcher node active to be eligible for potential rewards. This is crucial for earning!</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important</h4>
+       <p class="text-gray-300 text-sm">Your watcher node needs to be active to be eligible for potential rewards. Don't be the one who shows up later crying "did I miss it?" - Fomology already told you!</p>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• Early movers always win in crypto</li>
+        <li>• Keep your watcher node running consistently</li>
+        <li>• Complete all tasks as soon as possible</li>
+        <li>• Check back regularly for new opportunities</li>
+       </ul>
+      </div>
+      <div class="pt-4"><a href="https://links.denet.app/mobile?referrer=0x362d8669346d0ced68a8933eb99622439a077b66" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Get Started Now → </a>
+      </div>
+     </div>
+    </div>
+   </div><!-- Bondex Modal -->
+   <div id="bondex-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Bondex</h2><button onclick="closeTaskModal('bondex')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
+       <p class="text-gray-300 mb-4">Bondex is gearing up for its next airdrop season. This task is tap-based + streak-oriented, so consistency matters. Daily engagement and profile completion are key factors for Season 2 allocations.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          Daily check-ins
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-green-400">
+          Easy
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> CRITICAL - Join Via Fomology Link Only</h4>
+       <p class="text-gray-300 text-sm">You MUST join ONLY via the Fomology link below to be eligible for the joining reward. Downloading from the app store directly will NOT count!</p>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Task Steps (Follow in Order)</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Install &amp; Register</h4>
+          <p class="text-gray-300 text-sm">Open the Fomology link below on your phone, download the Bondex App, and complete basic registration.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Complete Your Profile</h4>
+          <p class="text-gray-300 text-sm">Add profile details (name, photo, info) and create/upload your resume inside the app. Make sure profile shows fully completed.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Connect Wallet</h4>
+          <p class="text-gray-300 text-sm">Go to the Wallet section in the app, connect your preferred wallet, and confirm connection is successful.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Daily Tap &amp; Leave (Streak Critical)</h4>
+          <p class="text-gray-300 text-sm mb-2">Open the app daily and tap on available tasks/actions. Some actions require tap once &amp; return after ~8–12 hours. Re-open the app later to keep the streak active.</p>
+          <p class="text-red-400 text-sm font-bold">⚠️ Missing days may affect rewards — consistency is key.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          5
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Network Activity</h4>
+          <p class="text-gray-300 text-sm">Add at least 3 connections, interact lightly (profile views/follows), and stay active inside the app ecosystem.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>📌</span> Best Practices</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• Open the app at least once daily</li>
+        <li>• Do NOT uninstall the app</li>
+        <li>• Keep notifications ON</li>
+        <li>• Watch for new tasks inside the app</li>
+        <li>• Maintain your streak - missing days can hurt rewards</li>
+       </ul>
+      </div>
+      <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🎯</span> Why This Matters</h4>
+       <p class="text-gray-300 text-sm">Bondex rewards early, consistent, and active users. Streaks + engagement may play a major role in Season 2 allocations. More updates will be shared as Bondex releases official confirmations.</p>
+       <p class="text-purple-400 text-sm font-bold mt-2">Stay active. Stay early.</p>
+      </div>
+      <div class="pt-4"><a href="https://bondex.page.link/pQ29B4AebcXArj4v9?inviteCode=H4UCW1F" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Join via Fomology Link → </a>
+      </div>
+     </div>
+    </div>
+   </div><!-- Vultisig Modal -->
+   <div id="vultisig-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Vultisig</h2><button onclick="closeTaskModal('vultisig')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
+       <p class="text-gray-300 mb-4">Vultisig is a multi-chain self-custody wallet that enables airdrop farming across multiple blockchains. Complete daily tasks, farm tokens, and position yourself for potential airdrops by actively using the platform.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          Daily check-ins
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-yellow-400">
+          Medium
+         </div>
+        </div>
+       </div>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Getting Started</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Download Vultisig Wallet</h4>
+          <p class="text-gray-300 text-sm">Visit the official Vultisig website and download the wallet app for your device (iOS, Android, or Desktop).</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Create Your Wallet</h4>
+          <p class="text-gray-300 text-sm">Set up your self-custody wallet. IMPORTANT: Securely back up your seed phrase - never share it with anyone!</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Explore Multi-Chain Features</h4>
+          <p class="text-gray-300 text-sm">Familiarize yourself with the multi-chain capabilities. Vultisig supports multiple blockchains for comprehensive airdrop farming.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Complete Daily Tasks</h4>
+          <p class="text-gray-300 text-sm">Check the app daily for tasks and farming opportunities. Consistent activity increases your chances for future airdrops.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          5
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Farm Tokens</h4>
+          <p class="text-gray-300 text-sm">Participate in token farming activities across different chains. More engagement = better positioning for rewards.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔒</span> Security Reminder</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• NEVER share your seed phrase with anyone</li>
+        <li>• Vultisig is a self-custody wallet - you control your funds</li>
+        <li>• Store your backup phrase in a secure, offline location</li>
+        <li>• Double-check all transaction details before confirming</li>
+       </ul>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• Daily engagement is key for airdrop farming</li>
+        <li>• Explore all supported chains to maximize opportunities</li>
+        <li>• Join the Vultisig community for updates and strategies</li>
+        <li>• Keep the app updated to access latest features</li>
+       </ul>
+      </div>
+      <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🎯</span> Why This Matters</h4>
+       <p class="text-gray-300 text-sm">Multi-chain wallets with active user bases often reward early adopters. By farming daily and engaging with the platform, you position yourself for potential future airdrops and rewards.</p>
+      </div>
+      <div class="pt-4"><a href="https://vultisig.com" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Get Started with Vultisig → </a>
+      </div>
+     </div>
+    </div>
+   </div><!-- Silencio Modal -->
+   <div id="silencio-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Silencio</h2><button onclick="closeTaskModal('silencio')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
+       <p class="text-gray-300 mb-4">Silencio rewards users for contributing real-world noise data through a simple mobile app. Follow the steps exactly to ensure your account links correctly to the Fomology team and unlock your surprise reward for joining through our official link.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          5 minutes
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-green-400">
+          Easy
+         </div>
+        </div>
+       </div>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> How to Enroll &amp; Start Earning</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Click the Referral Link (Mandatory)</h4>
+          <p class="text-gray-300 text-sm mb-2">Use the link below to unlock your reward. Do NOT search manually on the App Store or Play Store. The link automatically detects your device (iOS/Android) and redirects correctly.</p>
+          <p class="text-purple-400 text-sm font-bold">This step is critical to link your account to Fomology!</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Download the Silencio App</h4>
+          <p class="text-gray-300 text-sm">Tap Install/Get on the store page. After installation, open the app.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Create Your Account</h4>
+          <p class="text-gray-300 text-sm">Select Sign Up/Register. Referral is auto-applied through the link—no manual code needed. Complete registration using Email or Google, then set your username and profile details.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Grant Permissions</h4>
+          <p class="text-gray-300 text-sm">Allow Microphone Access (required for measurement) and Location Access if prompted.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          5
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Start Earning</h4>
+          <p class="text-gray-300 text-sm">On the map screen, tap Measure to submit your first noise contribution and activate earning!</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Critical Reminder</h4>
+       <p class="text-gray-300 text-sm">You MUST use the official Fomology referral link below. Downloading directly from the App Store or Play Store will NOT unlock your surprise reward and will NOT link your account to the Fomology team!</p>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• Take measurements regularly to maximize your earnings</li>
+        <li>• Contribute data from different locations for bonus rewards</li>
+        <li>• Keep location and microphone permissions enabled</li>
+        <li>• Join the Silencio community for updates and tips</li>
+       </ul>
+      </div>
+      <div class="pt-4"><a href="https://silencio.go.link/aVSc3" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Earning Now → </a>
+      </div>
+     </div>
+    </div>
+   </div>
   </div>
   <script>
-        // Default configuration
-        const defaultConfig = {
-            page_title: "Partner With Fomology",
-            page_subtitle: "Get your project discovered by a growing community of crypto users actively exploring early airdrop and testnet opportunities.",
-            pricing_title: "Choose Your Package",
-            contact_cta: "Contact Us Today",
-            background_color: "#111827",
-            primary_color: "#FF4500",
-            text_color: "#ffffff",
-            font_family: "Inter",
-            font_size: 16
-        };
+    // Default configuration
+    const defaultConfig = {
+      main_title: "Discover\nCrypto Airdrops\nWith Fomology",
+      hero_subtitle: "Fomology brings together consistent research, ecosystem awareness, and careful evaluation to present a seamless way to discover meaningful rewarding opportunities giving users a structured path to informed participation",
+      about_title: "Why Choose Fomology?",
+      footer_text: "© 2025 Fomology. All rights reserved. | Not financial advice. Always do your own research.",
+      background_color: "#111827",
+      primary_color: "#FF4500",
+      secondary_color: "#8A2BE2",
+      text_color: "#ffffff",
+      accent_color: "#FF1493",
+      font_family: "Inter",
+      font_size: 16
+    };
 
-        // Initialize Element SDK
-        if (window.elementSdk) {
-            window.elementSdk.init({
-                defaultConfig: defaultConfig,
-                onConfigChange: async (config) => {
-                    // Update text content
-                    const pageTitle = document.getElementById('page-title');
-                    if (pageTitle) {
-                        const titleText = config.page_title || defaultConfig.page_title;
-                        pageTitle.innerHTML = titleText.replace('Fomology', '<span class="animated-text">Fomology</span>');
-                    }
+    // Initialize Element SDK
+    async function initializeApp() {
+      if (window.elementSdk) {
+        window.elementSdk.init({
+          defaultConfig: defaultConfig,
+          onConfigChange: async (config) => {
+            // Update text content
+            const mainTitle = document.getElementById('main-title');
+            if (mainTitle) {
+              const titleText = (config.main_title || defaultConfig.main_title).replace(/\n/g, '<br>');
+              mainTitle.innerHTML = titleText.replace('Crypto Airdrops', '<span class="animated-text">Crypto Airdrops</span>');
+            }
 
-                    const pageSubtitle = document.getElementById('page-subtitle');
-                    if (pageSubtitle) {
-                        pageSubtitle.textContent = config.page_subtitle || defaultConfig.page_subtitle;
-                    }
+            const heroSubtitle = document.getElementById('hero-subtitle');
+            if (heroSubtitle) {
+              heroSubtitle.textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+            }
 
-                    const pricingTitle = document.getElementById('pricing-title');
-                    if (pricingTitle) {
-                        const pricingText = config.pricing_title || defaultConfig.pricing_title;
-                        pricingTitle.innerHTML = pricingText.replace('Package', '<span class="animated-text">Package</span>');
-                    }
+            const aboutTitle = document.getElementById('about-title');
+            if (aboutTitle) {
+              const aboutText = (config.about_title || defaultConfig.about_title).replace('Fomology', '<span class="animated-text">Fomology</span>');
+              aboutTitle.innerHTML = aboutText;
+            }
 
-                    const contactCTA = document.getElementById('contact-cta');
-                    if (contactCTA) {
-                        const ctaSpan = contactCTA.querySelector('span');
-                        if (ctaSpan) {
-                            ctaSpan.textContent = config.contact_cta || defaultConfig.contact_cta;
-                        }
-                    }
+            const footerCopyright = document.getElementById('footer-copyright');
+            if (footerCopyright) {
+              const footerText = config.footer_text || defaultConfig.footer_text;
+              const parts = footerText.split(' | ');
+              footerCopyright.innerHTML = `${parts[0]} | <span class="text-xs">${parts[1] || 'Not financial advice. Always do your own research.'}</span>`;
+            }
 
-                    // Update colors
-                    const backgroundColor = config.background_color || defaultConfig.background_color;
-                    const textColor = config.text_color || defaultConfig.text_color;
+            // Update colors
+            const backgroundColor = config.background_color || defaultConfig.background_color;
+            const primaryColor = config.primary_color || defaultConfig.primary_color;
+            const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
+            const textColor = config.text_color || defaultConfig.text_color;
+            const accentColor = config.accent_color || defaultConfig.accent_color;
 
-                    document.body.style.backgroundColor = backgroundColor;
-                    document.body.style.color = textColor;
+            document.body.style.backgroundColor = backgroundColor;
+            document.getElementById('app-wrapper').style.backgroundColor = backgroundColor;
+            document.body.style.color = textColor;
 
-                    // Update font
-                    const customFont = config.font_family || defaultConfig.font_family;
-                    const baseSize = config.font_size || defaultConfig.font_size;
-                    
-                    document.body.style.fontFamily = `${customFont}, Arial, sans-serif`;
-                    document.body.style.fontSize = `${baseSize}px`;
-                },
-                mapToCapabilities: (config) => ({
-                    recolorables: [
-                        {
-                            get: () => config.background_color || defaultConfig.background_color,
-                            set: (value) => {
-                                config.background_color = value;
-                                window.elementSdk.setConfig({ background_color: value });
-                            }
-                        },
-                        {
-                            get: () => config.primary_color || defaultConfig.primary_color,
-                            set: (value) => {
-                                config.primary_color = value;
-                                window.elementSdk.setConfig({ primary_color: value });
-                            }
-                        },
-                        {
-                            get: () => config.text_color || defaultConfig.text_color,
-                            set: (value) => {
-                                config.text_color = value;
-                                window.elementSdk.setConfig({ text_color: value });
-                            }
-                        }
-                    ],
-                    borderables: [],
-                    fontEditable: {
-                        get: () => config.font_family || defaultConfig.font_family,
-                        set: (value) => {
-                            config.font_family = value;
-                            window.elementSdk.setConfig({ font_family: value });
-                        }
-                    },
-                    fontSizeable: {
-                        get: () => config.font_size || defaultConfig.font_size,
-                        set: (value) => {
-                            config.font_size = value;
-                            window.elementSdk.setConfig({ font_size: value });
-                        }
-                    }
-                }),
-                mapToEditPanelValues: (config) => new Map([
-                    ["page_title", config.page_title || defaultConfig.page_title],
-                    ["page_subtitle", config.page_subtitle || defaultConfig.page_subtitle],
-                    ["pricing_title", config.pricing_title || defaultConfig.pricing_title],
-                    ["contact_cta", config.contact_cta || defaultConfig.contact_cta]
-                ])
+            document.querySelectorAll('.btn-primary').forEach(el => {
+              el.style.background = `linear-gradient(135deg, ${primaryColor}, ${accentColor})`;
             });
-        }
 
-        // FAQ toggle functionality
-        function toggleFAQ(faqId) {
-            const answer = document.getElementById(faqId + '-answer');
-            const icon = document.getElementById(faqId + '-icon');
-            
-            if (answer.classList.contains('active')) {
-                answer.classList.remove('active');
-                answer.style.maxHeight = null;
-                icon.style.transform = 'rotate(0deg)';
-            } else {
-                // Close all other FAQs
-                document.querySelectorAll('.faq-answer').forEach(faq => {
-                    faq.classList.remove('active');
-                    faq.style.maxHeight = null;
-                });
-                document.querySelectorAll('[id$="-icon"]').forEach(iconEl => {
-                    iconEl.style.transform = 'rotate(0deg)';
-                });
-                
-                // Open clicked FAQ
-                answer.classList.add('active');
-                answer.style.maxHeight = answer.scrollHeight + 'px';
-                icon.style.transform = 'rotate(180deg)';
-            }
-        }
+            document.querySelectorAll('.card').forEach(el => {
+              el.style.borderColor = `${secondaryColor}50`;
+            });
 
-        // FAQ answer styling
-        const style = document.createElement('style');
-        style.textContent = `
-            .faq-answer {
-                max-height: 0;
-                overflow: hidden;
-                transition: max-height 0.3s ease-out;
-                opacity: 0;
-            }
+            document.querySelectorAll('.step-number').forEach(el => {
+              el.style.background = `linear-gradient(135deg, ${secondaryColor}, ${accentColor})`;
+            });
+
+            // Update font
+            const customFont = config.font_family || defaultConfig.font_family;
+            const baseSize = config.font_size || defaultConfig.font_size;
             
-            .faq-answer.active {
-                opacity: 1;
+            document.body.style.fontFamily = `${customFont}, Arial, sans-serif`;
+            document.body.style.fontSize = `${baseSize}px`;
+
+            document.querySelectorAll('h1').forEach(el => el.style.fontSize = `${baseSize * 2.5}px`);
+            document.querySelectorAll('h2').forEach(el => el.style.fontSize = `${baseSize * 2}px`);
+            document.querySelectorAll('h3').forEach(el => el.style.fontSize = `${baseSize * 1.5}px`);
+          },
+          mapToCapabilities: (config) => ({
+            recolorables: [
+              {
+                get: () => config.background_color || defaultConfig.background_color,
+                set: (value) => {
+                  config.background_color = value;
+                  window.elementSdk.setConfig({ background_color: value });
+                }
+              },
+              {
+                get: () => config.primary_color || defaultConfig.primary_color,
+                set: (value) => {
+                  config.primary_color = value;
+                  window.elementSdk.setConfig({ primary_color: value });
+                }
+              },
+              {
+                get: () => config.secondary_color || defaultConfig.secondary_color,
+                set: (value) => {
+                  config.secondary_color = value;
+                  window.elementSdk.setConfig({ secondary_color: value });
+                }
+              },
+              {
+                get: () => config.text_color || defaultConfig.text_color,
+                set: (value) => {
+                  config.text_color = value;
+                  window.elementSdk.setConfig({ text_color: value });
+                }
+              },
+              {
+                get: () => config.accent_color || defaultConfig.accent_color,
+                set: (value) => {
+                  config.accent_color = value;
+                  window.elementSdk.setConfig({ accent_color: value });
+                }
+              }
+            ],
+            borderables: [],
+            fontEditable: {
+              get: () => config.font_family || defaultConfig.font_family,
+              set: (value) => {
+                config.font_family = value;
+                window.elementSdk.setConfig({ font_family: value });
+              }
+            },
+            fontSizeable: {
+              get: () => config.font_size || defaultConfig.font_size,
+              set: (value) => {
+                config.font_size = value;
+                window.elementSdk.setConfig({ font_size: value });
+              }
             }
-        `;
-        document.head.appendChild(style);
-    </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b472aa6b0847a30',t:'MTc2NjgyMTE5My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+          }),
+          mapToEditPanelValues: (config) => new Map([
+            ["main_title", config.main_title || defaultConfig.main_title],
+            ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+            ["about_title", config.about_title || defaultConfig.about_title],
+            ["footer_text", config.footer_text || defaultConfig.footer_text]
+          ])
+        });
+      }
+    }
+
+    // Modal functions
+    function openModal(modalId) {
+      document.getElementById(modalId + '-modal').style.display = 'block';
+      document.body.style.overflow = 'hidden';
+    }
+    
+    function closeModal(modalId) {
+      document.getElementById(modalId + '-modal').style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+
+    function openTaskModal(taskId) {
+      document.getElementById(taskId + '-modal').style.display = 'block';
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeTaskModal(taskId) {
+      document.getElementById(taskId + '-modal').style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+
+    window.onclick = function(event) {
+      if (event.target.classList.contains('modal')) {
+        event.target.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    // FAQ toggle
+    function toggleFAQ(faqId) {
+      const answer = document.getElementById(faqId + '-answer');
+      const icon = document.getElementById(faqId + '-icon');
+      
+      if (answer.classList.contains('active')) {
+        answer.classList.remove('active');
+        answer.style.maxHeight = null;
+        icon.style.transform = 'rotate(0deg)';
+      } else {
+        document.querySelectorAll('.faq-answer').forEach(faq => {
+          faq.classList.remove('active');
+          faq.style.maxHeight = null;
+        });
+        document.querySelectorAll('[id$="-icon"]').forEach(iconEl => {
+          iconEl.style.transform = 'rotate(0deg)';
+        });
+        
+        answer.classList.add('active');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        icon.style.transform = 'rotate(180deg)';
+      }
+    }
+
+    // Mobile menu
+    function toggleMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
+      }
+    }
+    
+    function closeMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      
+      mobileMenu.classList.add('hidden');
+      menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
+    }
+
+    // Toggle resources menu
+    function toggleResourcesMenu() {
+      const menu = document.getElementById('resources-menu');
+      menu.classList.toggle('hidden');
+    }
+    
+    // Close resources menu when clicking outside
+    document.addEventListener('click', function(event) {
+      const menu = document.getElementById('resources-menu');
+      const button = event.target.closest('button');
+      
+      if (!menu.contains(event.target) && button?.onclick?.toString().indexOf('toggleResourcesMenu') === -1 && !menu.classList.contains('hidden')) {
+        menu.classList.add('hidden');
+      }
+    });
+
+    // Rotating facts
+    document.addEventListener('DOMContentLoaded', function() {
+      const facts = document.querySelectorAll('.rotating-fact');
+      let currentFact = 0;
+      
+      if (facts.length > 0) {
+        facts[0].classList.add('active');
+      }
+      
+      setInterval(() => {
+        if (facts.length > 0) {
+          facts[currentFact].classList.remove('active');
+          currentFact = (currentFact + 1) % facts.length;
+          facts[currentFact].classList.add('active');
+        }
+      }, 5000);
+
+      // Initialize app
+      initializeApp();
+    });
+
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b4ad1b5421c7a01',t:'MTc2Njg1OTQ5My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
