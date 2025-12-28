@@ -10,8 +10,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Inter:wght@300;400;600;700&amp;family=Monoton&amp;display=swap" rel="stylesheet">
   <style>
+    html {
+      margin: 0;
+      padding: 0;
+      background-color: #111827;
+      height: 100%;
+    }
+    
     body {
       box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      background-color: #111827;
+      color: #ffffff;
+      height: 100%;
     }
     
     .orbitron {
@@ -201,14 +213,12 @@
         border-color: rgba(138, 43, 226, 0.8);
       }
     }
-    
-
   </style>
   <style>@view-transition { navigation: auto; }</style>
   <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
  </head>
  <body class="h-full">
-  <div id="app-wrapper" class="w-full h-full overflow-auto"><!-- Navigation -->
+  <div id="app-wrapper" class="w-full h-full overflow-auto" style="background-color: #111827;"><!-- Navigation -->
    <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-gray-900/80 border-b border-purple-500/30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
      <div class="flex justify-between items-center h-16">
@@ -313,7 +323,7 @@
       </div><!-- Task 3: DeNet -->
       <div class="card rounded-lg p-4">
        <div class="flex justify-between items-start mb-2">
-        <h3 class="orbitron text-lg font-bold text-purple-400">Interlink Labs</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+        <h3 class="orbitron text-lg font-bold text-purple-400">DeNet</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
        </div>
        <p class="text-gray-300 text-xs mb-3">Sign up in 10 seconds, complete basic tasks, and activate watcher node to participate in decentralized storage rewards program.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Watcher Node</span> <span class="text-yellow-400 text-xs font-bold">Decentralized Storage</span>
@@ -341,7 +351,7 @@
        </div>
        <p class="text-gray-300 text-xs mb-3">Gearing up for Season 2 airdrop! Tap-based + streak-oriented rewards. Consistency is everything for maximum allocation.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Daily Streaks</span> <span class="text-yellow-400 text-xs font-bold">Season 2</span>
-       </div><button onclick="openTaskModal('bondex')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+       </div><button onclick="openTaskModal('bondex')" class="w-full py-2 rounded-full text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
       </div><!-- Task 7: Vultisig - COMING SOON -->
       <div class="card inactive rounded-lg p-4">
        <div class="flex justify-between items-start mb-2">
@@ -1523,5 +1533,5 @@
       });
     });
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b4ad1b5421c7a01',t:'MTc2Njg1OTQ5My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b517d39552d7a07',t:'MTc2NjkyOTQzMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
