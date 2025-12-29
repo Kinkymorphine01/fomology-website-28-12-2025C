@@ -228,16 +228,16 @@
      <div class="flex justify-between items-center h-16">
       <div class="flex items-center gap-3"><span class="orbitron text-2xl font-bold animated-text">Fomology</span>
       </div><!-- Desktop Menu -->
-      <div class="hidden md:flex items-center gap-6"><a href="#tasks" class="hover:text-purple-400 transition">Tasks</a> <a href="#about" class="hover:text-purple-400 transition">About</a> <a href="#faq" class="hover:text-purple-400 transition">FAQ</a>
+      <div class="hidden md:flex items-center gap-6"><a href="#tasks" class="hover:text-purple-400 transition">Tasks</a> <a href="#hero" class="hover:text-purple-400 transition">About</a> <a href="#faq" class="hover:text-purple-400 transition">FAQ</a>
       </div><!-- Mobile Menu Button --> <button onclick="toggleMobileMenu()" class="md:hidden p-2">
        <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
        </svg></button>
      </div><!-- Mobile Menu -->
-     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">Tasks</a> <a href="#about" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">About</a> <a href="#faq" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">FAQ</a>
+     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">Tasks</a> <a href="#hero" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">About</a> <a href="#faq" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">FAQ</a>
      </div>
     </div>
    </nav><!-- Hero Section -->
-   <section class="hero-gradient pt-32 pb-20 px-4">
+   <section id="hero" class="hero-gradient pt-32 pb-20 px-4">
     <div class="max-w-6xl mx-auto text-center">
      <h1 id="main-title" class="orbitron text-5xl md:text-7xl font-black mb-6">Discover<br><span class="animated-text">Crypto Airdrops</span><br>
       With Fomology</h1>
@@ -306,7 +306,7 @@
     <div class="max-w-6xl mx-auto">
      <div class="text-center mb-12">
       <h2 class="orbitron text-4xl md:text-5xl font-bold mb-2">Latest <span class="animated-text">Airdrops</span></h2>
-      <p class="text-gray-300"><span id="task-count">5</span> active opportunities</p>
+      <p class="text-gray-300"><span id="task-count">6</span> active opportunities</p>
      </div>
      <div id="tasks-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"><!-- Task 1: Interlink Labs -->
       <div class="card rounded-lg p-4">
@@ -355,7 +355,15 @@
        </div>
        <p class="text-gray-300 text-xs mb-3">Gearing up for Season 2 airdrop! Tap-based + streak-oriented rewards. Consistency is everything for maximum allocation.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Daily Streaks</span> <span class="text-yellow-400 text-xs font-bold">Season 2</span>
-       </div><button onclick="openTaskModal('bondex')" class="w-full py-2 rounded-full text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+       </div><button onclick="openTaskModal('bondex')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 7: Immutable X -->
+      <div class="card rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Immutable X</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Layer-2 NFT platform with quests and rewards. Complete beginner-friendly tasks to earn points and qualify for future incentives.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Web3 Gaming</span> <span class="text-yellow-400 text-xs font-bold">NFT &amp; Web3 Gaming</span>
+       </div><button onclick="openTaskModal('immutablex')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
       </div><!-- Task 7: Vultisig - COMING SOON -->
       <div class="card inactive rounded-lg p-4">
        <div class="flex justify-between items-start mb-2">
@@ -490,7 +498,7 @@
        <h4 class="font-bold mb-4">Quick Links</h4>
        <ul class="space-y-2 text-gray-400">
         <li><a href="#tasks" class="hover:text-purple-400 transition">Active Tasks</a></li>
-        <li><a href="#about" class="hover:text-purple-400 transition">About Us</a></li>
+        <li><a href="#hero" class="hover:text-purple-400 transition">About Us</a></li>
         <li><a href="#faq" class="hover:text-purple-400 transition">FAQ</a></li>
        </ul>
       </div>
@@ -507,7 +515,7 @@
        <ul class="space-y-2 text-gray-400">
         <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Linktree</a></li>
         <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Twitter</a></li>
-        <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Telegram</a></li>
+        <li><a href="https://discord.gg/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Discord</a></li>
        </ul>
       </div>
      </div>
@@ -1265,6 +1273,129 @@
       </div>
      </div>
     </div>
+   </div><!-- Immutable X Modal -->
+   <div id="immutablex-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-center mb-6">
+      <h2 class="orbitron text-3xl font-bold animated-text">Immutable X</h2><button onclick="closeTaskModal('immutablex')" class="text-gray-400 hover:text-white transition">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+       </svg></button>
+     </div>
+     <div class="space-y-6">
+      <div>
+       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
+       <p class="text-gray-300 mb-4">Immutable X is a Layer-2 blockchain platform focused on NFTs and Web3 gaming. By participating through the Fomology link, you can explore reward opportunities tied to collectibles, quests, and ecosystem engagement — with minimal barriers to entry and no upfront investment required.</p>
+       <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Time Required
+         </div>
+         <div class="font-bold text-orange-400">
+          10-20 minutes
+         </div>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg">
+         <div class="text-xs text-gray-400 mb-1">
+          Difficulty
+         </div>
+         <div class="font-bold text-green-400">
+          Beginner
+         </div>
+        </div>
+       </div>
+      </div>
+      <div>
+       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Step-by-Step Guide</h3>
+       <div class="space-y-4">
+        <div class="flex gap-4">
+         <div class="step-number">
+          1
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Start with the Fomology Referral Link</h4>
+          <p class="text-gray-300 text-sm mb-2">Click the button below to access Immutable X with Fomology's referral tracking applied. This ensures your participation is tracked through Fomology, qualifying you for community tracking and future guidance.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          2
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Create or Connect Your Wallet</h4>
+          <p class="text-gray-300 text-sm mb-2">Immutable X supports Ethereum wallets. For beginners, we recommend:</p>
+          <ul class="text-gray-300 text-sm space-y-1 ml-4">
+           <li>• <span class="font-bold">MetaMask</span> (browser extension)</li>
+           <li>• <span class="font-bold">WalletConnect</span> (mobile wallets like Rainbow, Trust Wallet, Coinbase Wallet)</li>
+          </ul>
+          <p class="text-gray-300 text-sm mt-2">Install MetaMask or your preferred wallet, fund it with a small amount of ETH (only required if minting/trading; not needed for quests), and connect your wallet when prompted on Immutable X.</p>
+          <p class="text-purple-400 text-sm font-bold mt-2">Note: You do not need to spend crypto unless you choose to mint or trade — many tasks are free (gas-free on Immutable X).</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          3
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Complete Your Profile &amp; Immutable Passport</h4>
+          <p class="text-gray-300 text-sm">After connecting your wallet, complete basic profile setup (username, email if requested) and generate your Immutable Passport if offered — this can help track eligibility for future rewards across the ecosystem.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          4
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Explore Available Quests &amp; Games</h4>
+          <p class="text-gray-300 text-sm mb-2">Once inside, navigate to the Quests / Missions / Rewards section. Look for beginner-friendly tasks like:</p>
+          <ul class="text-gray-300 text-sm space-y-1 ml-4">
+           <li>• Visiting specific pages</li>
+           <li>• Connecting profile elements</li>
+           <li>• Following social links</li>
+          </ul>
+          <p class="text-gray-300 text-sm mt-2">These tasks often unlock points or status needed for future incentive windows.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          5
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Track Your Activity</h4>
+          <p class="text-gray-300 text-sm">Regularly check your Quests tab, reward balance/status, and notification prompts. Participation tracking increases your chance of qualifying for future rewards or eligibility events.</p>
+         </div>
+        </div>
+        <div class="flex gap-4">
+         <div class="step-number">
+          6
+         </div>
+         <div class="flex-1">
+          <h4 class="font-bold mb-2">Stay Updated</h4>
+          <p class="text-gray-300 text-sm">Immutable X and related Web3 projects frequently announce new incentive opportunities. Bookmark their official site and follow official social channels.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Important Notes</h4>
+       <ul class="text-gray-300 text-sm space-y-2">
+        <li>• <span class="font-bold">No Financial Commitment Required:</span> You are not required to buy or trade any NFTs unless you choose to, and only if you understand the risks.</li>
+        <li>• <span class="font-bold">Reward Eligibility Is Not Guaranteed:</span> Blockchain incentive programs evolve and eligibility criteria change.</li>
+        <li>• <span class="font-bold">Educational Purpose:</span> This task is provided for learning and participation, not financial advice.</li>
+       </ul>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🎮</span> Why Immutable X Stands Out</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• <span class="font-bold">Layer-2 Solution:</span> Gas-free NFT minting and trading</li>
+        <li>• <span class="font-bold">Web3 Gaming Focus:</span> Partnered with major gaming titles</li>
+        <li>• <span class="font-bold">Quest System:</span> Earn rewards through simple tasks</li>
+        <li>• <span class="font-bold">Beginner-Friendly:</span> No technical expertise required</li>
+       </ul>
+      </div>
+      <div class="pt-4"><a href="https://play.immutable.com/referral/share/DcxLCP?utm_source=referral" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Exploring Now → </a>
+      </div>
+     </div>
+    </div>
    </div>
   </div>
   <script>
@@ -1537,5 +1668,5 @@
       });
     });
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b532a6d87b394b0',t:'MTc2Njk0NzAxMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b583ce012227a16',t:'MTc2NzAwMDE5Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
