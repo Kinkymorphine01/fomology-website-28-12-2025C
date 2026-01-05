@@ -250,7 +250,7 @@
        <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
        </svg></button>
      </div><!-- Mobile Menu -->
-     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">Tasks</a> <a href="#hero" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">About</a> <a href="#faq" onclick="closeMobileMenu()" class="block py-2 hover:text-purple-400 transition">FAQ</a>
+     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" class="block py-2 hover:text-purple-400 transition mobile-link">Tasks</a> <a href="#hero" class="block py-2 hover:text-purple-400 transition mobile-link">About</a> <a href="#faq" class="block py-2 hover:text-purple-400 transition mobile-link">FAQ</a>
      </div>
     </div>
    </nav><!-- Hero Section -->
@@ -284,7 +284,7 @@
       </div>
       <div class="card rounded-xl p-8 text-center">
        <div class="text-5xl mb-4">
-        🛡️
+             
        </div>
        <h3 class="orbitron text-2xl font-bold mb-3">Security First</h3>
        <p class="text-gray-300">We prioritize your safety with comprehensive security guides and red-flag warnings to protect you from scams and malicious projects.</p>
@@ -492,7 +492,7 @@
         </div>
        </div>
       </div></button> <button onclick="openModal('security-tips'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700">
-      <div class="flex items-center gap-3"><span class="text-2xl">  </span>
+      <div class="flex items-center gap-3"><span class="text-2xl">🔒</span>
        <div>
         <div class="font-bold">
          Security Tips
@@ -501,14 +501,14 @@
          Keep your assets safe
         </div>
        </div>
-      </div></button> <button onclick="openModal('privacy-policy'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors">
+      </div></button> <button onclick="openModal('terms'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors">
       <div class="flex items-center gap-3"><span class="text-2xl">📄</span>
        <div>
         <div class="font-bold">
-         Privacy Policy
+         Terms &amp; Conditions
         </div>
         <div class="text-xs text-gray-400">
-         How we protect your data
+         Platform terms of use
         </div>
        </div>
       </div></button>
@@ -536,7 +536,7 @@
         <li><button onclick="openModal('airdrop-guide')" class="hover:text-purple-400 transition">Airdrop Guide</button></li>
         <li><button onclick="openModal('crypto-basics')" class="hover:text-purple-400 transition">Crypto Basics</button></li>
         <li><button onclick="openModal('security-tips')" class="hover:text-purple-400 transition">Security Tips</button></li>
-        <li><button onclick="openModal('privacy-policy')" class="hover:text-purple-400 transition">Privacy Policy</button></li>
+        <li><button onclick="openModal('terms')" class="hover:text-purple-400 transition">Terms &amp; Conditions</button></li>
        </ul>
       </div>
       <div>
@@ -555,1247 +555,630 @@
    </footer><!-- CoinGecko Price Widget -->
    <div class="bg-gray-900/90 border-t border-purple-500/30 py-4">
     <script src="https://widgets.coingecko.com/gecko-coin-price-marquee-widget.js"></script><gecko-coin-price-marquee-widget locale="en" dark-mode="true" outlined="true" coin-ids="" initial-currency="usd"></gecko-coin-price-marquee-widget>
-   </div><!-- Resource Modals -->
+   </div><!-- Airdrop Guide Modal -->
    <div id="airdrop-guide-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Airdrop Guide</h2><button onclick="closeModal('airdrop-guide')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Complete Airdrop Guide 📖</h2><button onclick="closeModal('airdrop-guide')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-6">
-      <div>
-       <h3 class="text-2xl font-bold mb-3">What Are Crypto Airdrops?</h3>
-       <p class="text-gray-300 mb-4">Crypto airdrops are free distributions of tokens or coins to wallet addresses. They're marketing strategies used by blockchain projects to:</p>
-       <ul class="text-gray-300 space-y-2 ml-6">
-        <li>• Increase awareness and adoption</li>
-        <li>• Reward early adopters and loyal community members</li>
-        <li>• Distribute governance rights for decentralized protocols</li>
-        <li>• Build an active user base before launch</li>
-       </ul>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Types of Airdrops</h3>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">What Are Crypto Airdrops?</h3>
+       <p class="text-gray-300 mb-4">Airdrops are distributions of free cryptocurrency tokens or coins sent directly to wallet addresses. Projects use airdrops as a marketing strategy to increase awareness, reward early adopters, and distribute governance tokens to their community.</p>
+       <p class="text-gray-300">Think of it like receiving free samples at a store, but instead of physical products, you're receiving digital assets that can have real monetary value.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Types of Airdrops</h3>
        <div class="space-y-3">
-        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2">🎁 Standard Airdrops</h4>
-         <p class="text-gray-300 text-sm">Simply sign up, provide your wallet address, and receive tokens. Usually requires social media engagement.</p>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🎁 Standard Airdrops</h4>
+         <p class="text-gray-300 text-sm">Simply sign up and provide your wallet address. No complex tasks required.</p>
         </div>
-        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2">⏮️ Retroactive Airdrops</h4>
-         <p class="text-gray-300 text-sm">Rewards for users who interacted with a protocol before its token launch. Examples: Uniswap, Arbitrum, Aptos.</p>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">⚡ Bounty Airdrops</h4>
+         <p class="text-gray-300 text-sm">Complete specific tasks like social media engagement, content creation, or community participation to earn tokens.</p>
         </div>
-        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2">💎 Holder Airdrops</h4>
-         <p class="text-gray-300 text-sm">Distributed to holders of specific tokens or NFTs as a reward for loyalty.</p>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🔄 Holder Airdrops</h4>
+         <p class="text-gray-300 text-sm">Automatically receive tokens for holding specific cryptocurrencies in your wallet at a snapshot date.</p>
         </div>
-        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2">🎯 Task-Based Airdrops</h4>
-         <p class="text-gray-300 text-sm">Complete specific tasks like testing features, providing feedback, or completing quests to earn tokens.</p>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🎯 Retroactive Airdrops</h4>
+         <p class="text-gray-300 text-sm">Rewards for users who previously used a protocol before its token launch. Examples: Uniswap, Aptos, Arbitrum.</p>
         </div>
        </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">How to Participate Safely</h3>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">How to Participate Safely</h3>
        <div class="space-y-2">
-        <div class="flex gap-3 items-start">
-         <div class="text-2xl">
-          ✅
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
          </div>
          <div>
-          <h4 class="font-bold">Set Up a Crypto Wallet</h4>
-          <p class="text-gray-300 text-sm">Use MetaMask, Trust Wallet, or another reputable wallet. Never share your recovery phrase.</p>
+          <h4 class="font-bold">Set Up a Secure Wallet</h4>
+          <p class="text-gray-300 text-sm">Use a reputable wallet like MetaMask, Trust Wallet, or Phantom. Consider using a separate wallet specifically for airdrops.</p>
          </div>
         </div>
-        <div class="flex gap-3 items-start">
-         <div class="text-2xl">
-          ✅
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
          </div>
          <div>
           <h4 class="font-bold">Research the Project</h4>
-          <p class="text-gray-300 text-sm">Check the team, whitepaper, social media presence, and community feedback before participating.</p>
+          <p class="text-gray-300 text-sm">Check the project's website, social media, whitepaper, and team. Look for red flags like anonymous teams or unrealistic promises.</p>
          </div>
         </div>
-        <div class="flex gap-3 items-start">
-         <div class="text-2xl">
-          ✅
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
          </div>
          <div>
-          <h4 class="font-bold">Follow Instructions Carefully</h4>
-          <p class="text-gray-300 text-sm">Complete all required tasks as specified. Missing steps may disqualify you.</p>
+          <h4 class="font-bold">Complete Required Tasks</h4>
+          <p class="text-gray-300 text-sm">Follow the project's instructions carefully. This might include social follows, wallet connections, or testnet interactions.</p>
          </div>
         </div>
-        <div class="flex gap-3 items-start">
-         <div class="text-2xl">
-          ✅
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
          </div>
          <div>
-          <h4 class="font-bold">Be Patient</h4>
-          <p class="text-gray-300 text-sm">Some airdrops distribute immediately, others take weeks or months. Check official channels for updates.</p>
+          <h4 class="font-bold">Track Your Participation</h4>
+          <p class="text-gray-300 text-sm">Keep a spreadsheet of airdrops you've joined, dates, and wallet addresses used. Set reminders for claim dates.</p>
          </div>
         </div>
        </div>
-      </div>
-      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🚨</span> Red Flags - Avoid These Scams</h4>
-       <ul class="text-gray-300 text-sm space-y-2">
-        <li>• <span class="font-bold">Asking for private keys or recovery phrases</span> - NEVER share these!</li>
-        <li>• <span class="font-bold">Requiring upfront payment</span> - Legitimate airdrops are free</li>
-        <li>• <span class="font-bold">Too good to be true promises</span> - "Guaranteed 100x returns"</li>
-        <li>• <span class="font-bold">Suspicious URLs or phishing sites</span> - Always verify official links</li>
-        <li>• <span class="font-bold">No visible team or project details</span> - Legitimate projects are transparent</li>
-        <li>• <span class="font-bold">Pressure tactics</span> - "Act now or miss out forever!"</li>
-       </ul>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Maximizing Your Airdrop Success</h3>
-       <ul class="text-gray-300 space-y-2 ml-6">
-        <li>• <span class="font-bold">Start early:</span> Early participants often receive larger allocations</li>
-        <li>• <span class="font-bold">Stay consistent:</span> Regular engagement shows genuine interest</li>
-        <li>• <span class="font-bold">Diversify:</span> Participate in multiple airdrops to increase your chances</li>
-        <li>• <span class="font-bold">Join communities:</span> Discord and Telegram often have exclusive opportunities</li>
-        <li>• <span class="font-bold">Track your participation:</span> Keep a spreadsheet of airdrops you've joined</li>
-        <li>• <span class="font-bold">Use Fomology:</span> We curate and verify opportunities for you!</li>
-       </ul>
-      </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-red-400">🚨 Red Flags to Watch For</h3>
+       <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4 space-y-2">
+        <p class="text-red-300">❌ Asking for your private keys or seed phrase</p>
+        <p class="text-red-300">❌ Requiring payment to participate</p>
+        <p class="text-red-300">❌ Unrealistic promises ("guaranteed 1000x returns")</p>
+        <p class="text-red-300">❌ Poor website quality or copied content</p>
+        <p class="text-red-300">❌ Anonymous team with no verifiable information</p>
+        <p class="text-red-300">❌ Pressure to act immediately without research time</p>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Tax Considerations</h3>
+       <p class="text-gray-300 text-sm">In most jurisdictions, airdropped tokens are considered taxable income at their fair market value when received. Consult with a tax professional familiar with cryptocurrency regulations in your country. Keep detailed records of all airdrops received, dates, and values.</p>
+      </section>
      </div>
     </div>
-   </div>
+   </div><!-- Crypto Basics Modal -->
    <div id="crypto-basics-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Crypto Basics</h2><button onclick="closeModal('crypto-basics')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Crypto Basics 🎓</h2><button onclick="closeModal('crypto-basics')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-6">
-      <div>
-       <h3 class="text-2xl font-bold mb-3">What is Cryptocurrency?</h3>
-       <p class="text-gray-300 mb-4">Cryptocurrency is digital or virtual money secured by cryptography, making it nearly impossible to counterfeit. Unlike traditional currencies controlled by governments (fiat), cryptocurrencies are typically decentralized and run on blockchain technology.</p>
-       <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
-        <p class="text-gray-300 text-sm"><span class="font-bold">Think of it like this:</span> Regular money is controlled by banks and governments. Cryptocurrency is controlled by code and mathematics, allowing peer-to-peer transactions without intermediaries.</p>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Setting Up Your First Wallet</h3>
-       <p class="text-gray-300 mb-4">A crypto wallet is where you store, send, and receive cryptocurrency. It's like a digital bank account, but YOU are in full control.</p>
-       <div class="space-y-4">
-        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2 flex items-center gap-2"><span>    </span> MetaMask (Recommended for Beginners)</h4>
-         <p class="text-gray-300 text-sm mb-3">MetaMask is a browser extension and mobile app wallet that's perfect for airdrops and Web3 applications.</p>
-         <div class="space-y-2 text-sm">
-          <p class="text-gray-300"><span class="font-bold">Step 1:</span> Visit metamask.io and click "Download"</p>
-          <p class="text-gray-300"><span class="font-bold">Step 2:</span> Add the extension to your browser (Chrome, Firefox, etc.)</p>
-          <p class="text-gray-300"><span class="font-bold">Step 3:</span> Click "Create a new wallet"</p>
-          <p class="text-gray-300"><span class="font-bold">Step 4:</span> Create a strong password</p>
-          <p class="text-gray-300"><span class="font-bold">Step 5:</span> CRITICALLY IMPORTANT - Write down your recovery phrase!</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-red-900/30 border border-red-500/50 rounded-lg p-6">
-       <h3 class="text-2xl font-bold mb-3 flex items-center gap-2"><span>🚨</span> Recovery Phrase - THE MOST IMPORTANT THING</h3>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Essential Terminology</h3>
        <div class="space-y-3">
-        <p class="text-gray-300"><span class="font-bold">Your recovery phrase (also called "seed phrase" or "secret phrase") is a list of 12-24 words that gives COMPLETE access to your wallet.</span></p>
-        <div class="bg-red-900/40 rounded-lg p-4">
-         <h4 class="font-bold text-red-400 mb-2">⛔ NEVER SHARE YOUR RECOVERY PHRASE</h4>
-         <ul class="text-gray-300 text-sm space-y-2">
-          <li>• <span class="font-bold">No legitimate company will EVER ask for your recovery phrase</span></li>
-          <li>• <span class="font-bold">Not MetaMask support</span></li>
-          <li>• <span class="font-bold">Not any crypto exchange</span></li>
-          <li>• <span class="font-bold">Not any airdrop project</span></li>
-          <li>• <span class="font-bold">Not Fomology</span></li>
-          <li>• <span class="font-bold">NOBODY legitimate needs this information</span></li>
-         </ul>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🔑 Wallet</h4>
+         <p class="text-gray-300 text-sm">A digital tool that stores your cryptocurrency and allows you to send/receive tokens. Your wallet address is like your bank account number - safe to share. Your private key/seed phrase is like your password - NEVER share.</p>
         </div>
-        <div class="bg-yellow-900/30 rounded-lg p-4">
-         <h4 class="font-bold text-yellow-400 mb-2">⚠️ If Someone Asks for Your Recovery Phrase:</h4>
-         <p class="text-gray-300 text-sm font-bold">IT IS A SCAM. No exceptions. Block them immediately.</p>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">⛓️ Blockchain</h4>
+         <p class="text-gray-300 text-sm">A distributed digital ledger that records all transactions across a network. Think of it as a public accounting book that everyone can view but no one can alter.</p>
         </div>
-        <div class="bg-green-900/30 rounded-lg p-4">
-         <h4 class="font-bold text-green-400 mb-2">✅ How to Protect Your Recovery Phrase:</h4>
-         <ul class="text-gray-300 text-sm space-y-2">
-          <li>• Write it down on physical paper</li>
-          <li>• Store it in a secure location (safe, safety deposit box)</li>
-          <li>• NEVER take screenshots or save digitally</li>
-          <li>• NEVER store it in email, cloud storage, or notes apps</li>
-          <li>• Consider making multiple copies in separate secure locations</li>
-          <li>• Never enter it on any website claiming to "verify" your wallet</li>
-         </ul>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">⛽ Gas Fees</h4>
+         <p class="text-gray-300 text-sm">Transaction fees paid to process operations on a blockchain. Like paying a shipping fee, gas fees compensate network validators for processing your transaction.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🪙 Tokens vs Coins</h4>
+         <p class="text-gray-300 text-sm">Coins (Bitcoin, Ethereum) operate on their own blockchain. Tokens (USDT, LINK) are built on existing blockchains and represent assets or utilities.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">    DeFi (Decentralized Finance)</h4>
+         <p class="text-gray-300 text-sm">Financial services (lending, borrowing, trading) built on blockchain without traditional intermediaries like banks.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🎨 NFT (Non-Fungible Token)</h4>
+         <p class="text-gray-300 text-sm">Unique digital assets that represent ownership of specific items like art, collectibles, or virtual real estate. Unlike cryptocurrencies, each NFT is one-of-a-kind.</p>
         </div>
        </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Understanding Gas Fees</h3>
-       <p class="text-gray-300 mb-4">Gas fees are transaction costs paid to blockchain network validators. Think of them as shipping costs for your crypto transactions.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Setting Up Your First Wallet</h3>
        <div class="space-y-3">
-        <div class="bg-gray-800/50 rounded-lg p-4">
-         <h4 class="font-bold mb-2">💡 Key Points About Gas:</h4>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• Gas fees vary based on network congestion</li>
-          <li>• Ethereum gas fees can be expensive ($5-50+ per transaction)</li>
-          <li>• Layer-2 networks (Arbitrum, Polygon) have much cheaper fees</li>
-          <li>• Some airdrops cover gas fees for claiming</li>
-          <li>• Always keep some native tokens (ETH, MATIC, etc.) for gas</li>
-         </ul>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Common Blockchain Terms</h3>
-       <div class="grid md:grid-cols-2 gap-3">
-        <div class="bg-gray-800/50 rounded-lg p-3">
-         <h4 class="font-bold text-purple-400 mb-1">Wallet Address</h4>
-         <p class="text-gray-300 text-sm">Your public identifier (like 0x123...). Safe to share for receiving funds.</p>
-        </div>
-        <div class="bg-gray-800/50 rounded-lg p-3">
-         <h4 class="font-bold text-purple-400 mb-1">Private Key</h4>
-         <p class="text-gray-300 text-sm">Secret code controlling your wallet. NEVER share this!</p>
-        </div>
-        <div class="bg-gray-800/50 rounded-lg p-3">
-         <h4 class="font-bold text-purple-400 mb-1">Token</h4>
-         <p class="text-gray-300 text-sm">Digital assets built on blockchains (like ERC-20 tokens on Ethereum).</p>
-        </div>
-        <div class="bg-gray-800/50 rounded-lg p-3">
-         <h4 class="font-bold text-purple-400 mb-1">Smart Contract</h4>
-         <p class="text-gray-300 text-sm">Self-executing code on the blockchain. Powers DeFi and airdrops.</p>
-        </div>
-        <div class="bg-gray-800/50 rounded-lg p-3">
-         <h4 class="font-bold text-purple-400 mb-1">DeFi</h4>
-         <p class="text-gray-300 text-sm">Decentralized Finance - financial services without traditional banks.</p>
-        </div>
-        <div class="bg-gray-800/50 rounded-lg p-3">
-         <h4 class="font-bold text-purple-400 mb-1">Web3</h4>
-         <p class="text-gray-300 text-sm">The decentralized internet powered by blockchain technology.</p>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Your First Steps in Crypto</h3>
-       <div class="space-y-2">
-        <div class="flex gap-3 items-start">
-         <div class="step-number text-sm">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
           1
          </div>
          <div>
-          <h4 class="font-bold">Set up MetaMask wallet</h4>
-          <p class="text-gray-300 text-sm">Follow the steps above and SECURE your recovery phrase!</p>
+          <h4 class="font-bold">Choose a Wallet Type</h4>
+          <p class="text-gray-300 text-sm mb-2">Popular options:</p>
+          <ul class="text-gray-300 text-sm space-y-1 ml-4">
+           <li>• <strong>MetaMask</strong> - Browser extension for Ethereum and EVM chains</li>
+           <li>• <strong>Trust Wallet</strong> - Mobile app supporting multiple blockchains</li>
+           <li>• <strong>Phantom</strong> - Best for Solana ecosystem</li>
+           <li>• <strong>Keplr</strong> - For Cosmos ecosystem</li>
+          </ul>
          </div>
         </div>
-        <div class="flex gap-3 items-start">
-         <div class="step-number text-sm">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
           2
          </div>
          <div>
-          <h4 class="font-bold">Start with testnet</h4>
-          <p class="text-gray-300 text-sm">Practice transactions on test networks before using real funds.</p>
+          <h4 class="font-bold">Download from Official Source</h4>
+          <p class="text-gray-300 text-sm">Only download wallets from official websites or verified app stores. Fake wallet apps are a common scam vector.</p>
          </div>
         </div>
-        <div class="flex gap-3 items-start">
-         <div class="step-number text-sm">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
           3
          </div>
          <div>
-          <h4 class="font-bold">Explore Fomology's beginner-friendly airdrops</h4>
-          <p class="text-gray-300 text-sm">Start with simple, no-cost opportunities to learn.</p>
+          <h4 class="font-bold">Secure Your Seed Phrase</h4>
+          <p class="text-gray-300 text-sm">Write down your 12-24 word recovery phrase on paper. Store it securely offline. NEVER take screenshots or store digitally. This phrase can restore your wallet if you lose access.</p>
          </div>
         </div>
-        <div class="flex gap-3 items-start">
-         <div class="step-number text-sm">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
           4
          </div>
          <div>
-          <h4 class="font-bold">Join crypto communities</h4>
-          <p class="text-gray-300 text-sm">Learn from others in Discord, Telegram, and Twitter.</p>
-         </div>
-        </div>
-        <div class="flex gap-3 items-start">
-         <div class="step-number text-sm">
-          5
-         </div>
-         <div>
-          <h4 class="font-bold">Stay curious and cautious</h4>
-          <p class="text-gray-300 text-sm">Research everything, verify sources, and never rush into decisions.</p>
+          <h4 class="font-bold">Fund Your Wallet</h4>
+          <p class="text-gray-300 text-sm">Start with a small amount to practice. You'll need native blockchain currency (ETH, SOL, MATIC) to pay for transaction fees.</p>
          </div>
         </div>
        </div>
-      </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Common Blockchain Networks</h3>
+       <div class="grid md:grid-cols-2 gap-3">
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Ethereum (ETH)</h4>
+         <p class="text-gray-300 text-sm">Most popular smart contract platform. High security but can have expensive gas fees.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Binance Smart Chain (BSC)</h4>
+         <p class="text-gray-300 text-sm">Fast and low-cost alternative to Ethereum with broad DeFi ecosystem.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Solana (SOL)</h4>
+         <p class="text-gray-300 text-sm">Ultra-fast blockchain with extremely low fees. Popular for NFTs and gaming.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Polygon (MATIC)</h4>
+         <p class="text-gray-300 text-sm">Ethereum Layer-2 solution offering faster and cheaper transactions.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Arbitrum &amp; Optimism</h4>
+         <p class="text-gray-300 text-sm">Ethereum Layer-2 scaling solutions with lower fees while maintaining security.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Cosmos (ATOM)</h4>
+         <p class="text-gray-300 text-sm">Network of interconnected blockchains focused on interoperability.</p>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Tips for Beginners</h3>
+       <div class="space-y-2">
+        <p class="text-gray-300">✅ Start small and learn as you go</p>
+        <p class="text-gray-300">✅ Always verify smart contract addresses before interacting</p>
+        <p class="text-gray-300">✅ Use testnets (practice networks) before mainnet transactions</p>
+        <p class="text-gray-300">✅ Join community Discord/Telegram channels for support</p>
+        <p class="text-gray-300">✅ Keep learning - the space evolves rapidly</p>
+        <p class="text-gray-300">✅ Consider hardware wallets (Ledger, Trezor) for large holdings</p>
+       </div>
+      </section>
      </div>
     </div>
-   </div>
+   </div><!-- Security Tips Modal -->
    <div id="security-tips-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Security Tips</h2><button onclick="closeModal('security-tips')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Security Tips 🔒</h2><button onclick="closeModal('security-tips')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-6">
-      <div class="bg-red-900/30 border border-red-500/50 rounded-lg p-6">
-       <h3 class="text-2xl font-bold mb-3 flex items-center gap-2"><span>🔐</span> The Golden Rule of Crypto Security</h3>
-       <div class="bg-red-900/50 rounded-lg p-4 mb-4">
-        <p class="text-xl font-bold text-center mb-3">NEVER SHARE YOUR RECOVERY PHRASE OR PRIVATE KEYS</p>
-        <p class="text-gray-300 text-center text-sm">Not with support staff, not with projects, not with anyone. If someone asks for this, they are trying to steal your funds. Period.</p>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-red-400">🚨 Critical Security Rules</h3>
+       <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4 space-y-3">
+        <div>
+         <h4 class="font-bold text-lg mb-1">NEVER Share Your Seed Phrase</h4>
+         <p class="text-gray-300 text-sm">Your 12-24 word recovery phrase is the master key to your wallet. No legitimate project, support team, or person will EVER ask for it. If someone asks for your seed phrase, it's 100% a scam.</p>
+        </div>
+        <div>
+         <h4 class="font-bold text-lg mb-1">NEVER Share Your Private Keys</h4>
+         <p class="text-gray-300 text-sm">Private keys give complete access to your wallet. Keep them offline and secure. Treat them like your most valuable password.</p>
+        </div>
+        <div>
+         <h4 class="font-bold text-lg mb-1">Verify ALL Website URLs</h4>
+         <p class="text-gray-300 text-sm">Scammers create fake websites that look identical to real ones. Always double-check the URL. Bookmark legitimate sites to avoid phishing.</p>
+        </div>
        </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Wallet Security Best Practices</h3>
+       <div class="space-y-3">
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🎯 Use Multiple Wallets</h4>
+         <ul class="text-gray-300 text-sm space-y-1">
+          <li>• <strong>Hot Wallet</strong>: Small amounts for daily transactions and airdrops</li>
+          <li>• <strong>Cold Wallet</strong>: Large holdings stored offline (hardware wallet)</li>
+          <li>• <strong>Burner Wallet</strong>: Separate wallet for testing new/unverified projects</li>
+         </ul>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🔐 Enable All Security Features</h4>
+         <ul class="text-gray-300 text-sm space-y-1">
+          <li>• Use strong, unique passwords for each account</li>
+          <li>• Enable 2FA (Two-Factor Authentication) everywhere possible</li>
+          <li>• Use biometric locks on mobile wallets</li>
+          <li>• Set transaction signing approvals</li>
+         </ul>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">📝 Secure Seed Phrase Storage</h4>
+         <ul class="text-gray-300 text-sm space-y-1">
+          <li>• Write on paper or metal plates (fire/water resistant)</li>
+          <li>• Store in multiple secure physical locations</li>
+          <li>• Consider splitting into parts stored separately</li>
+          <li>• NEVER store digitally or in cloud services</li>
+          <li>• NEVER take photos or screenshots</li>
+         </ul>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Common Scams to Avoid</h3>
+       <div class="space-y-3">
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">🎭 Fake Support Scams</h4>
+         <p class="text-gray-300 text-sm">Scammers impersonate support staff on Discord/Telegram. Official support NEVER DMs first and NEVER asks for sensitive information.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">🎣 Phishing Websites</h4>
+         <p class="text-gray-300 text-sm">Fake websites that look identical to real ones (opensea.io vs opensea.lo). Always verify URLs carefully before connecting your wallet.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">💰 "Send to Receive" Scams</h4>
+         <p class="text-gray-300 text-sm">Any offer asking you to send crypto to receive more back is a scam. Legitimate airdrops NEVER require payment.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">🔓 Malicious Smart Contracts</h4>
+         <p class="text-gray-300 text-sm">Some contracts request unlimited spending approval. Always review permissions before signing and only approve what's necessary.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">🎪 Rug Pulls</h4>
+         <p class="text-gray-300 text-sm">Projects that abandon and steal investor funds. Research team, tokenomics, and liquidity locks before investing.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">📧 Email/SMS Phishing</h4>
+         <p class="text-gray-300 text-sm">Fake emails claiming urgent action needed. Legitimate projects won't ask for sensitive info via email.</p>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Transaction Safety Checklist</h3>
        <div class="space-y-2">
-        <p class="text-gray-300 text-sm">🚫 <span class="font-bold">MetaMask support will NEVER ask for your seed phrase</span></p>
-        <p class="text-gray-300 text-sm">🚫 <span class="font-bold">No cryptocurrency exchange will ask for your private keys</span></p>
-        <p class="text-gray-300 text-sm">🚫 <span class="font-bold">No airdrop project needs your recovery phrase</span></p>
-        <p class="text-gray-300 text-sm">🚫 <span class="font-bold">No "verification" or "wallet validation" requires your seed phrase</span></p>
-        <p class="text-gray-300 text-sm">🚫 <span class="font-bold">No tech support person should ever ask for this information</span></p>
+        <p class="text-gray-300">✅ Verify the contract address on official documentation</p>
+        <p class="text-gray-300">✅ Check what permissions you're granting before signing</p>
+        <p class="text-gray-300">✅ Start with small test transactions for new protocols</p>
+        <p class="text-gray-300">✅ Review transaction details carefully before confirming</p>
+        <p class="text-gray-300">✅ Use blockchain explorers to verify transactions</p>
+        <p class="text-gray-300">✅ Revoke unnecessary token approvals regularly</p>
+        <p class="text-gray-300">✅ Be extra cautious with "urgent" or "limited time" offers</p>
        </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Essential Security Practices</h3>
-       <div class="space-y-3">
-        <div class="bg-gray-800/50 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔒</span> Protect Your Recovery Phrase</h4>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• Write it down on physical paper only</li>
-          <li>• Store in a safe or safety deposit box</li>
-          <li>• Never take screenshots or save digitally</li>
-          <li>• Never store in email, cloud storage, or notes apps</li>
-          <li>• Consider metal backup plates for fire/water protection</li>
-          <li>• Make multiple copies in separate secure locations</li>
-         </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Tools for Enhanced Security</h3>
+       <div class="space-y-2">
+        <div class="flex items-start gap-3"><span class="text-2xl">🛡️</span>
+         <div>
+          <h4 class="font-bold">Hardware Wallets</h4>
+          <p class="text-gray-300 text-sm">Ledger, Trezor - Store private keys offline for maximum security</p>
+         </div>
         </div>
-        <div class="bg-gray-800/50 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2 flex items-center gap-2"><span>🌐</span> Browser &amp; Extension Security</h4>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• Only install MetaMask from the official website (metamask.io)</li>
-          <li>• Verify browser extension authenticity before installing</li>
-          <li>• Use a dedicated browser profile for crypto activities</li>
-          <li>• Keep your browser and extensions updated</li>
-          <li>• Disable MetaMask on untrusted websites</li>
-          <li>• Clear cache regularly to remove stored data</li>
-         </ul>
+        <div class="flex items-start gap-3"><span class="text-2xl">🔍</span>
+         <div>
+          <h4 class="font-bold">Security Scanners</h4>
+          <p class="text-gray-300 text-sm">Fire.com, Revoke.cash - Check and revoke token approvals</p>
+         </div>
         </div>
-        <div class="bg-gray-800/50 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔗</span> Avoid Phishing Attacks</h4>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• Always double-check website URLs before connecting wallet</li>
-          <li>• Bookmark legitimate sites and use bookmarks only</li>
-          <li>• Watch for fake support accounts on social media</li>
-          <li>• Never click links in unsolicited DMs or emails</li>
-          <li>• Verify project links through official sources only</li>
-          <li>• Be suspicious of urgent messages creating time pressure</li>
-         </ul>
+        <div class="flex items-start gap-3"><span class="text-2xl">🌐</span>
+         <div>
+          <h4 class="font-bold">Browser Extensions</h4>
+          <p class="text-gray-300 text-sm">Pocket Universe, Fire - Warn about malicious transactions</p>
+         </div>
         </div>
-        <div class="bg-gray-800/50 border border-purple-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2 flex items-center gap-2"><span>✍️</span> Smart Contract Interactions</h4>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• Always review transaction details before signing</li>
-          <li>• Understand what permissions you're granting</li>
-          <li>• Use tools like Etherscan to verify contracts</li>
-          <li>• Start with small amounts when testing new platforms</li>
-          <li>• Revoke unnecessary token approvals regularly</li>
-          <li>• Never sign transactions you don't fully understand</li>
-         </ul>
+        <div class="flex items-start gap-3"><span class="text-2xl">📱</span>
+         <div>
+          <h4 class="font-bold">2FA Authenticators</h4>
+          <p class="text-gray-300 text-sm">Google Authenticator, Authy - Secure your exchange accounts</p>
+         </div>
         </div>
        </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Common Scams to Avoid</h3>
-       <div class="space-y-3">
-        <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-         <h4 class="font-bold text-red-400 mb-2">🚨 Fake Support Scams</h4>
-         <p class="text-gray-300 text-sm mb-2">Scammers impersonate customer support on social media and direct you to phishing sites or request seed phrases.</p>
-         <p class="text-green-400 text-sm font-bold">Protection: Real support never DMs first and never asks for private keys.</p>
-        </div>
-        <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-         <h4 class="font-bold text-red-400 mb-2">🚨 Phishing Websites</h4>
-         <p class="text-gray-300 text-sm mb-2">Fake websites that look identical to legitimate platforms, designed to steal your credentials or seed phrase.</p>
-         <p class="text-green-400 text-sm font-bold">Protection: Always verify URLs and bookmark legitimate sites.</p>
-        </div>
-        <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-         <h4 class="font-bold text-red-400 mb-2">🚨 Fake Airdrops</h4>
-         <p class="text-gray-300 text-sm mb-2">Scam airdrops that ask for payment upfront or require connecting to malicious smart contracts.</p>
-         <p class="text-green-400 text-sm font-bold">Protection: Never pay for airdrops. Verify through Fomology or official project channels.</p>
-        </div>
-        <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-         <h4 class="font-bold text-red-400 mb-2">🚨 Social Engineering</h4>
-         <p class="text-gray-300 text-sm mb-2">Scammers build trust over time before making their move, often in Discord or Telegram communities.</p>
-         <p class="text-green-400 text-sm font-bold">Protection: Be skeptical of anyone offering "exclusive" opportunities or asking for personal help.</p>
-        </div>
-        <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-         <h4 class="font-bold text-red-400 mb-2">🚨 Rug Pulls</h4>
-         <p class="text-gray-300 text-sm mb-2">Projects that disappear after collecting user funds, leaving worthless tokens behind.</p>
-         <p class="text-green-400 text-sm font-bold">Protection: Research teams, check audits, and start with small amounts.</p>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-2xl font-bold mb-3">Advanced Security Measures</h3>
-       <div class="space-y-3">
-        <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2">🔐 Hardware Wallets (Highly Recommended)</h4>
-         <p class="text-gray-300 text-sm mb-2">Physical devices that store your private keys offline, protecting them from online threats.</p>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• <span class="font-bold">Ledger Nano X/S:</span> Popular and user-friendly</li>
-          <li>• <span class="font-bold">Trezor Model T:</span> Open-source with large touchscreen</li>
-          <li>• Best for storing significant holdings long-term</li>
-          <li>• Can be used with MetaMask for enhanced security</li>
-         </ul>
-        </div>
-        <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2">🎯 Multiple Wallet Strategy</h4>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• <span class="font-bold">Hot Wallet:</span> For daily transactions and airdrops (small amounts)</li>
-          <li>• <span class="font-bold">Cold Wallet:</span> For long-term storage (large amounts)</li>
-          <li>• <span class="font-bold">Testing Wallet:</span> For trying new platforms with minimal funds</li>
-          <li>• Never keep all funds in one wallet</li>
-         </ul>
-        </div>
-        <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
-         <h4 class="font-bold mb-2">✅ Transaction Verification</h4>
-         <ul class="text-gray-300 text-sm space-y-1">
-          <li>• Use block explorers (Etherscan, etc.) to verify transactions</li>
-          <li>• Check contract addresses against official sources</li>
-          <li>• Review gas fees before confirming (unusually high = red flag)</li>
-          <li>• Understand the function you're calling in smart contracts</li>
-         </ul>
-        </div>
-       </div>
-      </div>
-      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-       <h3 class="font-bold mb-3">📝 Security Checklist</h3>
-       <div class="space-y-1 text-sm">
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Recovery phrase written down and stored securely offline</span>
-        </div>
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Strong, unique password for wallet</span>
-        </div>
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Two-factor authentication enabled on exchanges</span>
-        </div>
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Bookmarks saved for frequently used crypto sites</span>
-        </div>
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Browser extensions verified and up-to-date</span>
-        </div>
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Multiple wallets for different purposes</span>
-        </div>
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Regular token approval revocations</span>
-        </div>
-        <div class="flex items-start gap-2"><span>☐</span> <span class="text-gray-300">Understanding of common scam patterns</span>
-        </div>
-       </div>
-      </div>
-      <div class="bg-green-900/20 border border-green-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2">✅ Remember: You Are Your Own Bank</h4>
-       <p class="text-gray-300 text-sm">In crypto, there's no customer service to call if something goes wrong. Your security is entirely in your hands. Take these precautions seriously, and never rush into transactions you don't fully understand.</p>
-      </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-green-400">✅ Remember</h3>
+       <p class="text-gray-300">In crypto, YOU are your own bank. This means you have complete control, but also complete responsibility. Take security seriously - it only takes one mistake to lose everything. When in doubt, don't rush. Research thoroughly and ask trusted community members for help.</p>
+      </section>
      </div>
     </div>
-   </div>
-   <div id="privacy-policy-modal" class="modal">
+   </div><!-- Terms & Conditions Modal -->
+   <div id="terms-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Privacy Policy</h2><button onclick="closeModal('privacy-policy')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
-     </div>
-     <div class="space-y-6 text-gray-300">
-      <p class="text-sm text-gray-400">Last Updated: January 2026</p>
-      <div>
-       <p class="mb-4">This Privacy Policy explains how Fomology ("we," "our," or "us") operates and clarifies our approach to user privacy, data handling, and transparency. Fomology is a community-focused informational platform designed to help users discover and participate in Web3 opportunities without requiring upfront payments or personal data submission.</p>
-       <p>By accessing or using www.fomology.xyz, you acknowledge and agree to the terms outlined in this Privacy Policy.</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">1. Data Collection</h3>
-       <p class="mb-3">Fomology does not collect, store, process, sell, or share any personal or non-personal user data.</p>
-       <p class="mb-2 font-bold">Specifically:</p>
-       <ul class="space-y-2 ml-6">
-        <li>• No user accounts are created</li>
-        <li>• No email addresses are collected</li>
-        <li>• No names, phone numbers, or identifiers are requested</li>
-        <li>• No wallet addresses, private keys, or credentials are collected</li>
-        <li>• No cookies are deployed by us for tracking or profiling purposes</li>
-       </ul>
-       <p class="mt-3">Our platform is designed to function without requiring any form of user data submission.</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">2. Analytics and Technical Information</h3>
-       <p class="mb-3">Fomology does not operate proprietary analytics systems or tracking tools.</p>
-       <p class="mb-2">However, limited technical information (such as IP address, browser type, or device information) may be automatically processed by third-party infrastructure providers (including website hosting or content delivery services) as part of standard internet operations. This information is:</p>
-       <ul class="space-y-2 ml-6">
-        <li>• Not accessed by Fomology directly</li>
-        <li>• Not stored or analyzed by us</li>
-        <li>• Governed by the respective third-party providers' privacy policies</li>
-       </ul>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">3. Referral Links and External Platforms</h3>
-       <p class="mb-3">Fomology uses referral links to third-party platforms and applications.</p>
-       <p class="mb-2">These referral links:</p>
-       <ul class="space-y-2 ml-6">
-        <li>• Help sustain and operate the project without charging users</li>
-        <li>• Do not increase participation costs for users</li>
-        <li>• Are optional and entirely user-controlled</li>
-        <li>• Redirect users to external websites governed by their own terms and privacy policies</li>
-       </ul>
-       <p class="mt-3">Fomology does not control, audit, or assume responsibility for the privacy practices, security measures, or content of third-party platforms. Users are encouraged to review the terms and privacy policies of any external service before participating.</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">4. No Financial Services or Advice</h3>
-       <p class="mb-2">Fomology does not provide:</p>
-       <ul class="space-y-2 ml-6">
-        <li>• Financial advice</li>
-        <li>• Investment recommendations</li>
-        <li>• Guarantees of rewards, earnings, or outcomes</li>
-       </ul>
-       <p class="mt-3">All content shared on the platform is for informational and educational purposes only. Participation in any third-party platform or opportunity is undertaken entirely at the user's discretion and risk.</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">5. No Custody of Funds or Assets</h3>
-       <p class="mb-2">Fomology does not:</p>
-       <ul class="space-y-2 ml-6">
-        <li>• Hold, manage, or custody user funds</li>
-        <li>• Facilitate financial transactions</li>
-        <li>• Access or control user wallets</li>
-       </ul>
-       <p class="mt-3">All interactions involving digital assets occur directly between the user and the respective third-party platform.</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">6. Security and User Responsibility</h3>
-       <p class="mb-3">While Fomology aims to share curated and researched information, we do not guarantee the security, legitimacy, availability, or performance of external platforms.</p>
-       <p class="mb-2">Users are solely responsible for:</p>
-       <ul class="space-y-2 ml-6">
-        <li>• Conducting their own due diligence</li>
-        <li>• Understanding associated risks</li>
-        <li>• Safeguarding their digital assets, wallets, and credentials</li>
-       </ul>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">7. Age Restriction and Children's Privacy</h3>
-       <p class="mb-3">Fomology is intended for individuals who are 18 years of age or older.</p>
-       <p>By accessing or using this website, you confirm that you are at least 18 years old or that you are accessing the content under the supervision of a parent or legal guardian, where permitted by applicable law. Fomology does not knowingly target, engage with, or collect information from minors.</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">8. Policy Updates</h3>
-       <p class="mb-3">This Privacy Policy may be updated periodically to reflect operational, legal, or regulatory changes.</p>
-       <p>Any updates will be published on this page with a revised "Last Updated" date. Continued use of the website constitutes acceptance of the updated policy.</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-3">9. Contact</h3>
-       <p>For questions or clarifications regarding this Privacy Policy, users may contact Fomology through the official communication channels listed on www.fomology.xyz.</p>
-       <p class="mt-3 font-bold">Fomology remains committed to transparency, community-first principles, and user autonomy.</p>
-      </div>
-     </div>
-    </div>
-   </div><!-- Task Modals (Gradient, MetaEarth, Interlink, DeNet, Bondex, Silencio, ImmutableX remain unchanged) -->
-   <div id="gradient-modal" class="modal">
-    <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Gradient Network</h2><button onclick="closeTaskModal('gradient')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Terms &amp; Conditions 📄</h2><button onclick="closeModal('terms')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-6">
-      <div>
-       <h3 class="text-xl font-bold mb-3">About This Airdrop</h3>
-       <p class="text-gray-300 mb-4">Gradient Network is building decentralized AI infrastructure. By installing their browser extension, you can earn potential airdrop rewards while contributing to their network.</p>
-       <div class="grid grid-cols-2 gap-4 mb-6">
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Time Required
-         </div>
-         <div class="font-bold text-orange-400">
-          One-time setup
-         </div>
-        </div>
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Difficulty
-         </div>
-         <div class="font-bold text-green-400">
-          Easy
-         </div>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Step-by-Step Guide</h3>
-       <div class="space-y-4">
-        <div class="flex gap-4">
-         <div class="step-number">
-          1
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Sign Up</h4>
-          <p class="text-gray-300 text-sm">Visit the Gradient Network website using the link below with Fomology's code applied and create your account.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          2
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Install Extension</h4>
-          <p class="text-gray-300 text-sm">Download and install the Gradient browser extension from the Chrome Web Store or Firefox Add-ons.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          3
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Connect &amp; Activate</h4>
-          <p class="text-gray-300 text-sm">Log in to the extension with your account and activate it. The extension will run in the background.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          4
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Earn Rewards</h4>
-          <p class="text-gray-300 text-sm">Keep the extension active to accumulate points. Check your dashboard regularly for updates and potential airdrop announcements.</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
-       <ul class="text-gray-300 text-sm space-y-1">
-        <li>• Keep the extension enabled for maximum rewards</li>
-        <li>• Check the dashboard weekly for bonus opportunities</li>
-        <li>• Join their Discord for latest updates</li>
+      <p class="text-gray-400 text-sm mb-4"><strong>Last Updated:</strong> 01/2026</p>
+      <p class="text-gray-300">These Terms &amp; Conditions ("Terms") govern your access to and use of www.fomology.xyz ("Fomology," "we," "our," or "us"). By accessing or using the website, you agree to be bound by these Terms. If you do not agree, you should discontinue use of the website.</p>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">1. Purpose of the Platform</h3>
+       <p class="text-gray-300 mb-3">Fomology is an educational and informational platform focused on helping users understand how Web3 ecosystems, crypto airdrops, and early protocol participation have historically functioned.</p>
+       <p class="text-gray-300 mb-2"><strong>Fomology:</strong></p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Exists to educate, not to speculate</li>
+        <li>• Provides structured guidance, not guarantees</li>
+        <li>• Encourages learning through understanding ecosystems, not capital deployment</li>
        </ul>
-      </div>
-      <div class="pt-4"><a href="https://app.gradient.network/signup?code=DTWYVY" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Get Started Now → </a>
-      </div>
+       <p class="text-gray-300">The platform does not operate as a financial service, investment platform, brokerage, exchange, custodian, or advisory entity of any kind.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">2. What Fomology Does</h3>
+       <p class="text-gray-300 mb-2">Fomology may:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Publish educational content related to Web3 participation</li>
+        <li>• Share publicly available information about blockchain ecosystems</li>
+        <li>• Provide step-by-step learning-oriented guides for interacting with third-party platforms</li>
+        <li>• Share referral links to external services to support platform sustainability</li>
+        <li>• Maintain community channels for discussion and learning</li>
+       </ul>
+       <p class="text-gray-300">All content is provided for informational and educational purposes only.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">3. What Fomology Does Not Do</h3>
+       <p class="text-gray-300 mb-2">For absolute clarity, Fomology does not:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Provide financial, investment, legal, or tax advice</li>
+        <li>• Guarantee airdrops, tokens, rewards, profits, or eligibility</li>
+        <li>• Custody, manage, or handle user funds</li>
+        <li>• Require or request wallet private keys or seed phrases</li>
+        <li>• Conduct KYC, AML, or identity verification</li>
+        <li>• Collect or store personal user data</li>
+        <li>• Act on behalf of users on any blockchain or platform</li>
+        <li>• Control, operate, or influence third-party protocols or their reward mechanisms</li>
+       </ul>
+       <p class="text-gray-300">Any participation in external platforms is self-directed and independent.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">4. User Responsibility and Assumption of Risk</h3>
+       <p class="text-gray-300 mb-2">By using Fomology, you acknowledge and agree that:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Web3 protocols are experimental and subject to change</li>
+        <li>• Airdrops and rewards are discretionary and not guaranteed</li>
+        <li>• Smart contracts and blockchain interactions carry inherent risks</li>
+        <li>• Third-party platforms may modify, delay, restrict, or cancel programs at any time</li>
+       </ul>
+       <p class="text-gray-300 mb-2">You are solely responsible for:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Your wallet security</li>
+        <li>• Your transactions</li>
+        <li>• Your compliance with local laws</li>
+        <li>• Any outcomes resulting from your actions</li>
+       </ul>
+       <p class="text-gray-300">Fomology is not responsible for losses, missed rewards, technical failures, or protocol decisions.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">5. Third-Party Platforms and Referral Links</h3>
+       <p class="text-gray-300 mb-2">Fomology may include links or referrals to third-party websites, applications, or protocols.</p>
+       <p class="text-gray-300 mb-2">You understand that:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Third-party platforms operate independently</li>
+        <li>• Their terms, policies, and practices are not controlled by Fomology</li>
+        <li>• Referral links do not imply endorsement, partnership, or control unless explicitly stated</li>
+        <li>• Any interaction with third-party services is entirely at your own discretion and risk</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">6. No Custody, No Agency, No Partnership</h3>
+       <p class="text-gray-300 mb-2">Fomology:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Does not act as an agent, intermediary, or representative</li>
+        <li>• Does not form partnerships unless explicitly announced</li>
+        <li>• Does not accept responsibility for third-party actions</li>
+       </ul>
+       <p class="text-gray-300">Use of the platform does not create any fiduciary, advisory, or contractual relationship beyond these Terms.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">7. Eligibility and Age Considerations</h3>
+       <p class="text-gray-300 mb-2">Fomology does not knowingly target individuals under the age of 18.</p>
+       <p class="text-gray-300 mb-2">Because the platform does not collect personal data or require registration:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• We do not verify user age</li>
+        <li>• Users are responsible for ensuring they are legally permitted to access crypto-related content in their jurisdiction</li>
+        <li>• Parents or guardians should supervise minors where applicable</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">8. Intellectual Property</h3>
+       <p class="text-gray-300 mb-2">All original content on Fomology, including text, branding, and design, is owned by or licensed to Fomology unless otherwise stated.</p>
+       <p class="text-gray-300 mb-2">You may:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-2">
+        <li>• View and share content for personal, non-commercial use</li>
+       </ul>
+       <p class="text-gray-300 mb-2">You may not:</p>
+       <ul class="text-gray-300 space-y-1 ml-6">
+        <li>• Republish, sell, or exploit content for commercial purposes without permission</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">9. Limitation of Liability</h3>
+       <p class="text-gray-300 mb-2">To the maximum extent permitted by law:</p>
+       <p class="text-gray-300 mb-2">Fomology shall not be liable for:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Financial losses</li>
+        <li>• Missed opportunities or rewards</li>
+        <li>• Technical errors or downtime</li>
+        <li>• Smart contract vulnerabilities</li>
+        <li>• Wallet misuse or compromise</li>
+        <li>• Actions taken based on informational content</li>
+       </ul>
+       <p class="text-gray-300">Use of the platform is entirely at your own risk.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">10. Indemnification</h3>
+       <p class="text-gray-300 mb-2">You agree to indemnify and hold harmless Fomology from any claims, damages, or liabilities arising from:</p>
+       <ul class="text-gray-300 space-y-1 ml-6">
+        <li>• Your use of the website</li>
+        <li>• Your interactions with third-party platforms</li>
+        <li>• Your violation of applicable laws or regulations</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">11. Modifications to the Platform or Terms</h3>
+       <p class="text-gray-300 mb-2">Fomology may update these Terms at any time to reflect:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Regulatory developments</li>
+        <li>• Platform updates</li>
+        <li>• Operational changes</li>
+       </ul>
+       <p class="text-gray-300">Continued use of the website after updates constitutes acceptance of the revised Terms.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">12. Governing Principles</h3>
+       <p class="text-gray-300 mb-3">Fomology operates as an informational platform without custodial or advisory responsibilities. Users are expected to exercise independent judgment and due diligence.</p>
+       <p class="text-gray-300">These Terms are intended to be interpreted in a manner consistent with the platform's educational purpose.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">13. Contact</h3>
+       <p class="text-gray-300">For questions regarding these Terms, users may refer to official Fomology communication channels listed on the website.</p>
+      </section>
+     </div>
+    </div>
+   </div><!-- Task Modals -->
+   <div id="interlink-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Interlink Labs</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('interlink')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-4">
+      <p class="text-gray-300">Simple mobile mining platform where you earn tokens every 4 hours until TGE. No hardware, no cost — just consistent tapping.</p>
+      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold mb-2">How to Participate:</h4>
+       <ol class="text-gray-300 text-sm space-y-2">
+        <li>1. Download the Interlink app from official sources</li>
+        <li>2. Create your account and verify your identity</li>
+        <li>3. Tap to mine every 4 hours until TGE</li>
+        <li>4. Refer friends for bonus mining power</li>
+       </ol>
+      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Start Mining →</a>
      </div>
     </div>
    </div>
    <div id="metaearth-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Meta Earth</h2><button onclick="closeTaskModal('metaearth')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Meta Earth</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('metaearth')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
-     <div class="space-y-6">
-      <div>
-       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
-       <p class="text-gray-300 mb-4">Meta Earth is delivering UBI on a real Layer-1 blockchain. Early participants are already earning daily rewards through a sustainable, protocol-backed system. This isn't a typical airdrop — it's an ecosystem designed for long-term user benefit.</p>
-       <div class="grid grid-cols-2 gap-4 mb-6">
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Time Required
-         </div>
-         <div class="font-bold text-orange-400">
-          5 minutes setup
-         </div>
-        </div>
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Difficulty
-         </div>
-         <div class="font-bold text-green-400">
-          Easy
-         </div>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> How to Get Started</h3>
-       <div class="space-y-4">
-        <div class="flex gap-4">
-         <div class="step-number">
-          1
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Open the Link</h4>
-          <p class="text-gray-300 text-sm">Click the link below to access Meta Earth with Fomology's code applied.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          2
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Verify Your ME ID</h4>
-          <p class="text-gray-300 text-sm">Complete the verification process to unlock the ecosystem. This decentralized identity system enables equal access for all participants.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          3
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Claim Your Daily UBI</h4>
-          <p class="text-gray-300 text-sm">Start receiving consistent, protocol-backed rewards every day. These aren't empty promises — they're network economics at work.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          4
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Receive Monthly Rewards</h4>
-          <p class="text-gray-300 text-sm">As the network grows, so do your rewards. Benefit from the expanding ecosystem over time.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          5
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Explore More Opportunities</h4>
-          <p class="text-gray-300 text-sm">Access additional earning opportunities supported by Meta Earth's incentive model.</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Why Meta Earth Stands Out</h4>
-       <ul class="text-gray-300 text-sm space-y-2">
-        <li>• <span class="font-bold">Layer-1 Infrastructure</span> designed around fairness</li>
-        <li>• <span class="font-bold">Decentralized Identity System (ME ID)</span> enabling equal access</li>
-        <li>• <span class="font-bold">Sustainable UBI Mechanism</span> backed by network economics</li>
-        <li>• <span class="font-bold">Reward Cycle</span> that strengthens as the community expands</li>
-       </ul>
-      </div>
-      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔥</span> Don't Miss This</h4>
-       <p class="text-gray-300 text-sm">This is a rare opportunity to participate early in a system designed for long-term user benefit. Stay ahead. Earn consistently. Don't miss what others will regret overlooking.</p>
-      </div>
-      <div class="pt-4"><a href="https://i.mec.me/?c=pj6q6zk9" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Earning Now → </a>
-      </div>
+     <div class="space-y-4">
+      <p class="text-gray-300">Earn daily UBI rewards on a real Layer-1 blockchain. Verify your ME ID and start claiming consistent, protocol-backed rewards.</p>
+      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold mb-2">How to Participate:</h4>
+       <ol class="text-gray-300 text-sm space-y-2">
+        <li>1. Visit Meta Earth official website</li>
+        <li>2. Complete ME ID verification process</li>
+        <li>3. Claim your daily UBI rewards</li>
+        <li>4. Hold tokens for potential future benefits</li>
+       </ol>
+      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Join Meta Earth →</a>
      </div>
     </div>
-   </div><!-- Interlink Labs Modal -->
-   <div id="interlink-modal" class="modal">
-    <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Interlink Labs Mobile Mining</h2><button onclick="closeTaskModal('interlink')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
-     </div>
-     <div class="space-y-6">
-      <div>
-       <h3 class="text-xl font-bold mb-3">About This Airdrop</h3>
-       <p class="text-gray-300 mb-4">Interlink Labs is a simple mobile mining platform where you earn tokens every 4 hours until TGE. No hardware, no cost — just consistent tapping. Great early-stage opportunity for Fomonauts.</p>
-       <div class="grid grid-cols-2 gap-4 mb-6">
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Time Required
-         </div>
-         <div class="font-bold text-orange-400">
-          5 min setup, then 4hr cycles
-         </div>
-        </div>
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Difficulty
-         </div>
-         <div class="font-bold text-green-400">
-          Easy
-         </div>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> How to Start Mining</h3>
-       <div class="space-y-4">
-        <div class="flex gap-4">
-         <div class="step-number">
-          1
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Join Interlink</h4>
-          <p class="text-gray-300 text-sm">Click the link below to access Interlink Labs with Fomology's code applied.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          2
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Create ID</h4>
-          <p class="text-gray-300 text-sm">Set a username + passcode. Use Community Code: <span class="text-purple-400 font-bold">377420</span> for boosted rewards.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          3
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Authenticate</h4>
-          <p class="text-gray-300 text-sm">Log in via Face ID or Gmail for quick and secure access.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          4
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Go to Dashboard</h4>
-          <p class="text-gray-300 text-sm">You'll land on the mining home screen where you can start your mining journey.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          5
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Tap "Mine"</h4>
-          <p class="text-gray-300 text-sm">Activate your first 4-hour mining cycle. It's that simple!</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          6
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Continue Mining</h4>
-          <p class="text-gray-300 text-sm">Come back every 4 hours and hit Mine to keep accumulating tokens until TGE.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          7
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Track Progress</h4>
-          <p class="text-gray-300 text-sm">Check dashboard for your balance and next activation time to stay on top of your mining.</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important Notes</h4>
-       <ul class="text-gray-300 text-sm space-y-1">
-        <li>• This is a pre-TGE opportunity – rewards are not guaranteed but this is how early users usually position themselves</li>
-        <li>• Not financial advice. Always do your own research</li>
-        <li>• Don't share your password or full security details with anyone</li>
-       </ul>
-      </div>
-      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
-       <ul class="text-gray-300 text-sm space-y-1">
-        <li>• Set a reminder every 4 hours to maximize your mining</li>
-        <li>• Use the Community Code 377420 for bonus rewards</li>
-        <li>• Consistency is key - don't miss your mining cycles</li>
-        <li>• Early positioning often pays off in crypto</li>
-       </ul>
-      </div>
-      <div class="pt-4"><a href="https://interlinklabs.ai/377420" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Mining Now → </a>
-      </div>
-     </div>
-    </div>
-   </div><!-- DeNet Modal -->
+   </div>
    <div id="denet-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">DeNet</h2><button onclick="closeTaskModal('denet')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">DeNet</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('denet')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
-     <div class="space-y-6">
-      <div>
-       <h3 class="text-xl font-bold mb-3">About This Airdrop</h3>
-       <p class="text-gray-300 mb-4">DeNet is a decentralized storage network. Lock in your progress by completing basic tasks and running a watcher node. Early movers always win in crypto!</p>
-       <div class="grid grid-cols-2 gap-4 mb-6">
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Time Required
-         </div>
-         <div class="font-bold text-orange-400">
-          10 seconds
-         </div>
-        </div>
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Difficulty
-         </div>
-         <div class="font-bold text-green-400">
-          Easy
-         </div>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Step-by-Step Guide</h3>
-       <div class="space-y-4">
-        <div class="flex gap-4">
-         <div class="step-number">
-          1
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Visit DeNet</h4>
-          <p class="text-gray-300 text-sm">Click the link below to access DeNet's mobile platform with Fomology's code applied.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          2
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Sign In</h4>
-          <p class="text-gray-300 text-sm">Create your account using email, Google, or X (Twitter). Takes only 10 seconds. No wallet required for signup!</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          3
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Complete Basic Tasks</h4>
-          <p class="text-gray-300 text-sm">Inside DeNet, finish the simple basic tasks. They're super quick and super worth it!</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          4
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Activate Watcher Node</h4>
-          <p class="text-gray-300 text-sm">Keep your watcher node active to be eligible for potential rewards. This is crucial for earning!</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important</h4>
-       <p class="text-gray-300 text-sm">Your watcher node needs to be active to be eligible for potential rewards. Don't be the one who shows up later crying "did I miss it?" - Fomology already told you!</p>
-      </div>
-      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
-       <ul class="text-gray-300 text-sm space-y-1">
-        <li>• Early movers always win in crypto</li>
-        <li>• Keep your watcher node running consistently</li>
-        <li>• Complete all tasks as soon as possible</li>
-        <li>• Check back regularly for new opportunities</li>
-       </ul>
-      </div>
-      <div class="pt-4"><a href="https://links.denet.app/mobile?referrer=0x362d8669346d0ced68a8933eb99622439a077b66" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Get Started Now → </a>
-      </div>
+     <div class="space-y-4">
+      <p class="text-gray-300">Sign up in 10 seconds, complete basic tasks, and activate watcher node to participate in decentralized storage rewards program.</p>
+      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold mb-2">How to Participate:</h4>
+       <ol class="text-gray-300 text-sm space-y-2">
+        <li>1. Visit DeNet website and create account</li>
+        <li>2. Complete simple onboarding tasks</li>
+        <li>3. Activate your watcher node</li>
+        <li>4. Earn rewards for network participation</li>
+       </ol>
+      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Start with DeNet →</a>
      </div>
     </div>
-   </div><!-- Bondex Modal -->
-   <div id="bondex-modal" class="modal">
-    <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Bondex</h2><button onclick="closeTaskModal('bondex')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
-     </div>
-     <div class="space-y-6">
-      <div>
-       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
-       <p class="text-gray-300 mb-4">Bondex is gearing up for its next airdrop season. This task is tap-based + streak-oriented, so consistency matters. Daily engagement and profile completion are key factors for Season 2 allocations.</p>
-       <div class="grid grid-cols-2 gap-4 mb-6">
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Time Required
-         </div>
-         <div class="font-bold text-orange-400">
-          Daily check-ins
-         </div>
-        </div>
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Difficulty
-         </div>
-         <div class="font-bold text-green-400">
-          Easy
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> CRITICAL - Join Via Fomology Link Only</h4>
-       <p class="text-gray-300 text-sm">You MUST join ONLY via the Fomology link below to be eligible for the joining reward. Downloading from the app store directly will NOT count!</p>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Task Steps (Follow in Order)</h3>
-       <div class="space-y-4">
-        <div class="flex gap-4">
-         <div class="step-number">
-          1
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Install &amp; Register</h4>
-          <p class="text-gray-300 text-sm">Open the Fomology link below on your phone, download the Bondex App, and complete basic registration.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          2
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Complete Your Profile</h4>
-          <p class="text-gray-300 text-sm">Add profile details (name, photo, info) and create/upload your resume inside the app. Make sure profile shows fully completed.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          3
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Connect Wallet</h4>
-          <p class="text-gray-300 text-sm">Go to the Wallet section in the app, connect your preferred wallet, and confirm connection is successful.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          4
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Daily Tap &amp; Leave (Streak Critical)</h4>
-          <p class="text-gray-300 text-sm mb-2">Open the app daily and tap on available tasks/actions. Some actions require tap once &amp; return after ~8–12 hours. Re-open the app later to keep the streak active.</p>
-          <p class="text-red-400 text-sm font-bold">⚠️ Missing days may affect rewards — consistency is key.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          5
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Network Activity</h4>
-          <p class="text-gray-300 text-sm">Add at least 3 connections, interact lightly (profile views/follows), and stay active inside the app ecosystem.</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>📌</span> Best Practices</h4>
-       <ul class="text-gray-300 text-sm space-y-1">
-        <li>• Open the app at least once daily</li>
-        <li>• Do NOT uninstall the app</li>
-        <li>• Keep notifications ON</li>
-        <li>• Watch for new tasks inside the app</li>
-        <li>• Maintain your streak - missing days can hurt rewards</li>
-       </ul>
-      </div>
-      <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🎯</span> Why This Matters</h4>
-       <p class="text-gray-300 text-sm">Bondex rewards early, consistent, and active users. Streaks + engagement may play a major role in Season 2 allocations. More updates will be shared as Bondex releases official confirmations.</p>
-       <p class="text-purple-400 text-sm font-bold mt-2">Stay active. Stay early.</p>
-      </div>
-      <div class="pt-4"><a href="https://bondex.page.link/pQ29B4AebcXArj4v9?inviteCode=H4UCW1F" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Join via Fomology Link → </a>
-      </div>
-     </div>
-    </div>
-   </div><!-- Silencio Modal -->
+   </div>
    <div id="silencio-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Silencio</h2><button onclick="closeTaskModal('silencio')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Silencio</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('silencio')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
-     <div class="space-y-6">
-      <div>
-       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
-       <p class="text-gray-300 mb-4">Silencio rewards users for contributing real-world noise data through a simple mobile app. Follow the steps exactly to ensure your account links correctly to the Fomology team and unlock your surprise reward for joining through our official link.</p>
-       <div class="grid grid-cols-2 gap-4 mb-6">
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Time Required
-         </div>
-         <div class="font-bold text-orange-400">
-          5 minutes
-         </div>
-        </div>
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Difficulty
-         </div>
-         <div class="font-bold text-green-400">
-          Easy
-         </div>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> How to Enroll &amp; Start Earning</h3>
-       <div class="space-y-4">
-        <div class="flex gap-4">
-         <div class="step-number">
-          1
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Click the Referral Link (Mandatory)</h4>
-          <p class="text-gray-300 text-sm mb-2">Use the link below to unlock your reward. Do NOT search manually on the App Store or Play Store. The link automatically detects your device (iOS/Android) and redirects correctly.</p>
-          <p class="text-purple-400 text-sm font-bold">This step is critical to link your account to Fomology!</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          2
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Download the Silencio App</h4>
-          <p class="text-gray-300 text-sm">Tap Install/Get on the store page. After installation, open the app.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          3
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Create Your Account</h4>
-          <p class="text-gray-300 text-sm">Select Sign Up/Register. Referral is auto-applied through the link—no manual code needed. Complete registration using Email or Google, then set your username and profile details.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          4
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Grant Permissions</h4>
-          <p class="text-gray-300 text-sm">Allow Microphone Access (required for measurement) and Location Access if prompted.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          5
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Start Earning</h4>
-          <p class="text-gray-300 text-sm">On the map screen, tap Measure to submit your first noise contribution and activate earning!</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Critical Reminder</h4>
-       <p class="text-gray-300 text-sm">You MUST use the official Fomology referral link below. Downloading directly from the App Store or Play Store will NOT unlock your surprise reward and will NOT link your account to the Fomology team!</p>
-      </div>
-      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Pro Tips</h4>
-       <ul class="text-gray-300 text-sm space-y-1">
-        <li>• Take measurements regularly to maximize your earnings</li>
-        <li>• Contribute data from different locations for bonus rewards</li>
-        <li>• Keep location and microphone permissions enabled</li>
-        <li>• Join the Silencio community for updates and tips</li>
-       </ul>
-      </div>
-      <div class="pt-4"><a href="https://silencio.go.link/aVSc3" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Earning Now → </a>
-      </div>
+     <div class="space-y-4">
+      <p class="text-gray-300">Earn rewards by contributing real-world noise data through your phone. Simple measurements unlock passive income!</p>
+      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold mb-2">How to Participate:</h4>
+       <ol class="text-gray-300 text-sm space-y-2">
+        <li>1. Download Silencio app from app stores</li>
+        <li>2. Allow microphone permissions for noise mapping</li>
+        <li>3. Walk around and contribute noise data</li>
+        <li>4. Earn tokens for your contributions</li>
+       </ol>
+      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Download Silencio →</a>
      </div>
     </div>
-   </div><!-- Immutable X Modal -->
+   </div>
+   <div id="bondex-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Bondex</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('bondex')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-4">
+      <p class="text-gray-300">Gearing up for Season 2 airdrop! Tap-based + streak-oriented rewards. Consistency is everything for maximum allocation.</p>
+      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold mb-2">How to Participate:</h4>
+       <ol class="text-gray-300 text-sm space-y-2">
+        <li>1. Download Bondex Origin app</li>
+        <li>2. Complete daily tap missions</li>
+        <li>3. Maintain your streak for bonus multipliers</li>
+        <li>4. Build your network for referral rewards</li>
+       </ol>
+      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Join Bondex →</a>
+     </div>
+    </div>
+   </div>
    <div id="immutablex-modal" class="modal">
     <div class="modal-content">
-     <div class="flex justify-between items-center mb-6">
-      <h2 class="orbitron text-3xl font-bold animated-text">Immutable X</h2><button onclick="closeTaskModal('immutablex')" class="text-gray-400 hover:text-white transition">
-       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-       </svg></button>
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Immutable X</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('immutablex')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
-     <div class="space-y-6">
-      <div>
-       <h3 class="text-xl font-bold mb-3">About This Opportunity</h3>
-       <p class="text-gray-300 mb-4">Immutable X is a Layer-2 blockchain platform focused on NFTs and Web3 gaming. By participating through the Fomology link, you can explore reward opportunities tied to collectibles, quests, and ecosystem engagement — with minimal barriers to entry and no upfront investment required.</p>
-       <div class="grid grid-cols-2 gap-4 mb-6">
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Time Required
-         </div>
-         <div class="font-bold text-orange-400">
-          10-20 minutes
-         </div>
-        </div>
-        <div class="bg-gray-800/50 p-4 rounded-lg">
-         <div class="text-xs text-gray-400 mb-1">
-          Difficulty
-         </div>
-         <div class="font-bold text-green-400">
-          Beginner
-         </div>
-        </div>
-       </div>
-      </div>
-      <div>
-       <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><span>📋</span> Step-by-Step Guide</h3>
-       <div class="space-y-4">
-        <div class="flex gap-4">
-         <div class="step-number">
-          1
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Start with the Fomology Referral Link</h4>
-          <p class="text-gray-300 text-sm mb-2">Click the button below to access Immutable X with Fomology's referral tracking applied. This ensures your participation is tracked through Fomology, qualifying you for community tracking and future guidance.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          2
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Create or Connect Your Wallet</h4>
-          <p class="text-gray-300 text-sm mb-2">Immutable X supports Ethereum wallets. For beginners, we recommend:</p>
-          <ul class="text-gray-300 text-sm space-y-1 ml-4">
-           <li>• <span class="font-bold">MetaMask</span> (browser extension)</li>
-           <li>• <span class="font-bold">WalletConnect</span> (mobile wallets like Rainbow, Trust Wallet, Coinbase Wallet)</li>
-          </ul>
-          <p class="text-gray-300 text-sm mt-2">Install MetaMask or your preferred wallet, fund it with a small amount of ETH (only required if minting/trading; not needed for quests), and connect your wallet when prompted on Immutable X.</p>
-          <p class="text-purple-400 text-sm font-bold mt-2">Note: You do not need to spend crypto unless you choose to mint or trade — many tasks are free (gas-free on Immutable X).</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          3
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Complete Your Profile &amp; Immutable Passport</h4>
-          <p class="text-gray-300 text-sm">After connecting your wallet, complete basic profile setup (username, email if requested) and generate your Immutable Passport if offered — this can help track eligibility for future rewards across the ecosystem.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          4
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Explore Available Quests &amp; Games</h4>
-          <p class="text-gray-300 text-sm mb-2">Once inside, navigate to the Quests / Missions / Rewards section. Look for beginner-friendly tasks like:</p>
-          <ul class="text-gray-300 text-sm space-y-1 ml-4">
-           <li>• Visiting specific pages</li>
-           <li>• Connecting profile elements</li>
-           <li>• Following social links</li>
-          </ul>
-          <p class="text-gray-300 text-sm mt-2">These tasks often unlock points or status needed for future incentive windows.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          5
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Track Your Activity</h4>
-          <p class="text-gray-300 text-sm">Regularly check your Quests tab, reward balance/status, and notification prompts. Participation tracking increases your chance of qualifying for future rewards or eligibility events.</p>
-         </div>
-        </div>
-        <div class="flex gap-4">
-         <div class="step-number">
-          6
-         </div>
-         <div class="flex-1">
-          <h4 class="font-bold mb-2">Stay Updated</h4>
-          <p class="text-gray-300 text-sm">Immutable X and related Web3 projects frequently announce new incentive opportunities. Bookmark their official site and follow official social channels.</p>
-         </div>
-        </div>
-       </div>
-      </div>
-      <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Important Notes</h4>
-       <ul class="text-gray-300 text-sm space-y-2">
-        <li>• <span class="font-bold">No Financial Commitment Required:</span> You are not required to buy or trade any NFTs unless you choose to, and only if you understand the risks.</li>
-        <li>• <span class="font-bold">Reward Eligibility Is Not Guaranteed:</span> Blockchain incentive programs evolve and eligibility criteria change.</li>
-        <li>• <span class="font-bold">Educational Purpose:</span> This task is provided for learning and participation, not financial advice.</li>
-       </ul>
-      </div>
-      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
-       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🎮</span> Why Immutable X Stands Out</h4>
-       <ul class="text-gray-300 text-sm space-y-1">
-        <li>• <span class="font-bold">Layer-2 Solution:</span> Gas-free NFT minting and trading</li>
-        <li>• <span class="font-bold">Web3 Gaming Focus:</span> Partnered with major gaming titles</li>
-        <li>• <span class="font-bold">Quest System:</span> Earn rewards through simple tasks</li>
-        <li>• <span class="font-bold">Beginner-Friendly:</span> No technical expertise required</li>
-       </ul>
-      </div>
-      <div class="pt-4"><a href="https://play.immutable.com/referral/share/DcxLCP?utm_source=referral" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 rounded-full text-lg font-medium inline-block"> Start Exploring Now → </a>
-      </div>
+     <div class="space-y-4">
+      <p class="text-gray-300">Layer-2 NFT platform with quests and rewards. Complete beginner-friendly tasks to earn points and qualify for future incentives.</p>
+      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold mb-2">How to Participate:</h4>
+       <ol class="text-gray-300 text-sm space-y-2">
+        <li>1. Visit Immutable X website and connect wallet</li>
+        <li>2. Complete onboarding quests</li>
+        <li>3. Interact with ecosystem games and dApps</li>
+        <li>4. Earn points for activities and transactions</li>
+       </ol>
+      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Explore Immutable X →</a>
      </div>
     </div>
    </div>
@@ -1822,7 +1205,6 @@
         window.elementSdk.init({
           defaultConfig: defaultConfig,
           onConfigChange: async (config) => {
-            // Update text content
             const mainTitle = document.getElementById('main-title');
             if (mainTitle) {
               const titleText = (config.main_title || defaultConfig.main_title).replace(/\n/g, '<br>');
@@ -1847,7 +1229,6 @@
               footerCopyright.innerHTML = `${parts[0]} | <span class="text-xs">${parts[1] || 'Not financial advice. Always do your own research.'}</span>`;
             }
 
-            // Update colors
             const backgroundColor = config.background_color || defaultConfig.background_color;
             const primaryColor = config.primary_color || defaultConfig.primary_color;
             const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
@@ -1870,7 +1251,6 @@
               el.style.background = `linear-gradient(135deg, ${secondaryColor}, ${accentColor})`;
             });
 
-            // Update font
             const customFont = config.font_family || defaultConfig.font_family;
             const baseSize = config.font_size || defaultConfig.font_size;
             
@@ -1945,7 +1325,6 @@
       }
     }
 
-    // Modal functions
     function openModal(modalId) {
       document.getElementById(modalId + '-modal').style.display = 'block';
       document.body.style.overflow = 'hidden';
@@ -1973,7 +1352,6 @@
       }
     }
 
-    // FAQ toggle
     function toggleFAQ(faqId) {
       const answer = document.getElementById(faqId + '-answer');
       const icon = document.getElementById(faqId + '-icon');
@@ -1997,7 +1375,6 @@
       }
     }
 
-    // Mobile menu
     function toggleMobileMenu() {
       const mobileMenu = document.getElementById('mobile-menu');
       const menuIcon = document.getElementById('mobile-menu-icon');
@@ -2019,13 +1396,11 @@
       menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
     }
 
-    // Toggle resources menu
     function toggleResourcesMenu() {
       const menu = document.getElementById('resources-menu');
       menu.classList.toggle('hidden');
     }
     
-    // Close resources menu when clicking outside
     document.addEventListener('click', function(event) {
       const menu = document.getElementById('resources-menu');
       const button = event.target.closest('button');
@@ -2035,7 +1410,6 @@
       }
     });
 
-    // Rotating facts
     document.addEventListener('DOMContentLoaded', function() {
       const facts = document.querySelectorAll('.rotating-fact');
       let currentFact = 0;
@@ -2052,12 +1426,23 @@
         }
       }, 5000);
 
-      // Initialize app
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            closeMobileMenu();
+          }
+        });
+      });
+
       initializeApp();
     });
 
-    // Smooth scrolling
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    document.querySelectorAll('a[href^="#"]:not(.mobile-link)').forEach(anchor => {
       anchor.addEventListener('click', function (e) {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
@@ -2070,5 +1455,5 @@
       });
     });
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b7a2342531e7a30',t:'MTc2NzM1NTY2NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b951cb702a07a30',t:'MTc2NzYzODUxMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
