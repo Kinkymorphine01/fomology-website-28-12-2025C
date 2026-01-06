@@ -245,12 +245,12 @@
      <div class="flex justify-between items-center h-16">
       <div class="flex items-center gap-3"><span class="orbitron text-2xl font-bold animated-text">Fomology</span>
       </div><!-- Desktop Menu -->
-      <div class="hidden md:flex items-center gap-6"><a href="#tasks" class="hover:text-purple-400 transition">Tasks</a> <a href="#hero" class="hover:text-purple-400 transition">About</a> <a href="#faq" class="hover:text-purple-400 transition">FAQ</a>
-      </div><!-- Mobile Menu Button --> <button onclick="toggleMobileMenu()" class="md:hidden p-2">
+      <div class="hidden md:flex items-center gap-6"><a href="#tasks" class="nav-link hover:text-purple-400 transition">Tasks</a> <a href="#hero" class="nav-link hover:text-purple-400 transition">About</a> <a href="#faq" class="nav-link hover:text-purple-400 transition">FAQ</a>
+      </div><!-- Mobile Menu Button --> <button id="mobile-menu-button" class="md:hidden p-2">
        <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
        </svg></button>
      </div><!-- Mobile Menu -->
-     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" class="block py-2 hover:text-purple-400 transition mobile-link">Tasks</a> <a href="#hero" class="block py-2 hover:text-purple-400 transition mobile-link">About</a> <a href="#faq" class="block py-2 hover:text-purple-400 transition mobile-link">FAQ</a>
+     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" class="mobile-link block py-2 hover:text-purple-400 transition">Tasks</a> <a href="#hero" class="mobile-link block py-2 hover:text-purple-400 transition">About</a> <a href="#faq" class="mobile-link block py-2 hover:text-purple-400 transition">FAQ</a>
      </div>
     </div>
    </nav><!-- Hero Section -->
@@ -259,7 +259,7 @@
      <h1 id="main-title" class="orbitron text-6xl md:text-8xl font-black mb-6">Discover<br><span class="animated-text">Crypto Airdrops</span><br>
       With Fomology</h1>
      <p id="hero-subtitle" class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-10">Fomology brings together consistent research, ecosystem awareness, and careful evaluation to present a seamless way to discover meaningful rewarding opportunities giving users a structured path to informed participation</p>
-     <div class="flex flex-wrap justify-center gap-4"><a href="#tasks" class="btn-primary px-8 py-4 rounded-full text-lg font-medium">Explore Airdrops</a> <button onclick="openModal('airdrop-guide')" class="px-8 py-4 rounded-full text-lg font-medium border border-purple-500 hover:bg-purple-900/30 transition">Learn More</button>
+     <div class="flex flex-wrap justify-center gap-4"><a href="#tasks" class="explore-airdrops-btn btn-primary px-8 py-4 rounded-full text-lg font-medium">Explore Airdrops</a> <button id="learn-more-btn" class="px-8 py-4 rounded-full text-lg font-medium border border-purple-500 hover:bg-purple-900/30 transition">Learn More</button>
      </div>
     </div>
    </section><!-- About Section (Why Choose Fomology) -->
@@ -270,7 +270,7 @@
      <div class="grid md:grid-cols-3 gap-8 mb-12">
       <div class="card rounded-xl p-8 text-center">
        <div class="text-5xl mb-4">
-        🔍
+          
        </div>
        <h3 class="orbitron text-2xl font-bold mb-3">Curated Research</h3>
        <p class="text-gray-300">Our team researches and vets every opportunity, saving you hours of due diligence while ensuring you never miss legitimate airdrops.</p>
@@ -284,7 +284,7 @@
       </div>
       <div class="card rounded-xl p-8 text-center">
        <div class="text-5xl mb-4">
-             
+        🛡️
        </div>
        <h3 class="orbitron text-2xl font-bold mb-3">Security First</h3>
        <p class="text-gray-300">We prioritize your safety with comprehensive security guides and red-flag warnings to protect you from scams and malicious projects.</p>
@@ -323,9 +323,25 @@
     <div class="max-w-6xl mx-auto">
      <div class="text-center mb-12">
       <h2 class="orbitron text-4xl md:text-5xl font-bold mb-2">Latest <span class="animated-text">Airdrops</span></h2>
-      <p class="text-gray-300"><span id="task-count">6</span> active opportunities</p>
+      <p class="text-gray-300"><span id="task-count">9</span> opportunities</p>
      </div>
-     <div id="tasks-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"><!-- Task 1: Interlink Labs -->
+     <div id="tasks-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"><!-- Task 1: EtherMail -->
+      <div class="card rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">EtherMail</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Connect your wallet, complete simple tasks, and earn EMC tokens. No spam—just gains. More EMC = More Flex.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Web3 Email</span> <span class="text-yellow-400 text-xs font-bold">EMC Rewards</span>
+       </div><button onclick="openTaskModal('ethermail')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 2: DeNet -->
+      <div class="card rounded-lg p-4" style="border-color: #FF4500; border-width: 2px;">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">DeNet</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Sign in with email/Google/X in 10 seconds. Activate your watcher node for potential rewards. Early movers always win.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Watcher Node</span> <span class="text-yellow-400 text-xs font-bold">Decentralized Storage</span>
+       </div><button onclick="openTaskModal('denet')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div><!-- Task 3: Interlink Labs -->
       <div class="card rounded-lg p-4">
        <div class="flex justify-between items-start mb-2">
         <h3 class="orbitron text-lg font-bold text-purple-400">Interlink Labs</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
@@ -333,7 +349,7 @@
        <p class="text-gray-300 text-xs mb-3">Simple mobile mining platform where you earn tokens every 4 hours until TGE. No hardware, no cost — just consistent tapping.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Mobile Mining</span> <span class="text-yellow-400 text-xs font-bold">Pre-TGE</span>
        </div><button onclick="openTaskModal('interlink')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
-      </div><!-- Task 2: Meta Earth -->
+      </div><!-- Task 4: Meta Earth -->
       <div class="card rounded-lg p-4" style="border-color: #FF4500; border-width: 2px;">
        <div class="flex justify-between items-start mb-2">
         <h3 class="orbitron text-lg font-bold text-purple-400">Meta Earth</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
@@ -341,32 +357,16 @@
        <p class="text-gray-300 text-xs mb-3">Earn daily UBI rewards on a real Layer-1 blockchain. Verify your ME ID and start claiming consistent, protocol-backed rewards.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Daily UBI</span> <span class="text-yellow-400 text-xs font-bold">Layer-1 Ecosystem</span>
        </div><button onclick="openTaskModal('metaearth')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
-      </div><!-- Task 3: DeNet -->
-      <div class="card rounded-lg p-4">
-       <div class="flex justify-between items-start mb-2">
-        <h3 class="orbitron text-lg font-bold text-purple-400">DeNet</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
-       </div>
-       <p class="text-gray-300 text-xs mb-3">Sign up in 10 seconds, complete basic tasks, and activate watcher node to participate in decentralized storage rewards program.</p>
-       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Watcher Node</span> <span class="text-yellow-400 text-xs font-bold">Decentralized Storage</span>
-       </div><button onclick="openTaskModal('denet')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
-      </div><!-- Task 4: Gradient Network - INACTIVE -->
-      <div class="card inactive rounded-lg p-4">
-       <div class="flex justify-between items-start mb-2">
-        <h3 class="orbitron text-lg font-bold text-gray-400">Gradient Network</h3><span class="inactive-badge">Inactive</span>
-       </div>
-       <p class="text-gray-400 text-xs mb-3">Install browser extension and earn potential airdrop rewards while contributing to decentralized AI infrastructure. Passive earning!</p>
-       <div class="flex items-center gap-2 mb-3"><span class="bg-gray-700/40 text-gray-500 px-2 py-1 rounded-full text-xs font-medium">Browser Extension</span> <span class="text-gray-500 text-xs font-bold">AI Network</span>
-       </div><button disabled class="w-full py-2 rounded-lg text-xs font-medium bg-gray-700/40 text-gray-500 cursor-not-allowed">View Details</button>
       </div><!-- Task 5: Silencio -->
       <div class="card rounded-lg p-4">
        <div class="flex justify-between items-start mb-2">
         <h3 class="orbitron text-lg font-bold text-purple-400">Silencio</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
        </div>
-       <p class="text-gray-400 text-xs mb-3">Earn rewards by contributing real-world noise data through your phone. Simple measurements unlock passive income!</p>
+       <p class="text-gray-300 text-xs mb-3">Earn rewards by contributing real-world noise data through your phone. Use Fomology link for surprise reward!</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Mobile App</span> <span class="text-yellow-400 text-xs font-bold">DePIN</span>
        </div><button onclick="openTaskModal('silencio')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
       </div><!-- Task 6: Bondex -->
-      <div class="card rounded-lg p-4" style="border-color: #FF4500; border-width: 2px;">
+      <div class="card rounded-lg p-4">
        <div class="flex justify-between items-start mb-2">
         <h3 class="orbitron text-lg font-bold text-purple-400">Bondex</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
        </div>
@@ -378,17 +378,25 @@
        <div class="flex justify-between items-start mb-2">
         <h3 class="orbitron text-lg font-bold text-purple-400">Immutable X</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
        </div>
-       <p class="text-gray-300 text-xs mb-3">Layer-2 NFT platform with quests and rewards. Complete beginner-friendly tasks to earn points and qualify for future incentives.</p>
-       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Web3 Gaming</span> <span class="text-yellow-400 text-xs font-bold">NFT &amp; Web3 Gaming</span>
+       <p class="text-gray-300 text-xs mb-3">Layer-2 Web3 gaming platform with gas-free interactions. Complete quests to position yourself for future campaigns.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Web3 Gaming</span> <span class="text-yellow-400 text-xs font-bold">Beginner-Friendly</span>
        </div><button onclick="openTaskModal('immutablex')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
-      </div><!-- Task 8: Coming Soon -->
-      <div class="card rounded-lg p-4">
+      </div><!-- Task 8: Gradient Network (Inactive) -->
+      <div class="card inactive rounded-lg p-4">
        <div class="flex justify-between items-start mb-2">
-        <h3 class="orbitron text-lg font-bold text-gray-400">New Opportunity</h3><span class="coming-soon-badge px-2 py-1 rounded-full text-xs font-bold">Coming Soon</span>
+        <h3 class="orbitron text-lg font-bold text-gray-400">Gradient Network</h3><span class="inactive-badge">Inactive</span>
        </div>
-       <p class="text-gray-400 text-xs mb-3">An exciting new airdrop opportunity is being prepared. Stay tuned for the official announcement!</p>
-       <div class="flex items-center gap-2 mb-3"><span class="bg-gray-700/40 text-gray-500 px-2 py-1 rounded-full text-xs font-medium">TBA</span> <span class="text-gray-500 text-xs font-bold">Announcement Soon</span>
-       </div><button disabled class="w-full py-2 rounded-lg text-xs font-medium bg-gray-700/40 text-gray-500 cursor-not-allowed">Coming Soon</button>
+       <p class="text-gray-400 text-xs mb-3">Browser extension that rewards you for unused bandwidth. Extension paused temporarily—check back for updates.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-gray-700/40 text-gray-500 px-2 py-1 rounded-full text-xs font-medium">Browser Extension</span> <span class="text-gray-500 text-xs font-bold">Paused</span>
+       </div><button disabled class="w-full py-2 rounded-lg text-xs font-medium bg-gray-700/40 text-gray-500 cursor-not-allowed">Currently Inactive</button>
+      </div><!-- Task 9: Coming Soon -->
+      <div class="card rounded-lg p-4" style="border-color: #FFD700; border-width: 2px;">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-yellow-400">New Opportunity</h3><span class="coming-soon-badge px-2 py-1 rounded-full text-xs font-bold">Coming Soon</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">We're in talks with an exciting new project. Stay tuned for details—this could be your next big opportunity!</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-yellow-500/20 text-yellow-400 px-2 py-1 rounded-full text-xs font-medium">In Discussion</span> <span class="text-yellow-400 text-xs font-bold">🔥 Watch This Space</span>
+       </div><button disabled class="w-full py-2 rounded-lg text-xs font-medium bg-yellow-600/40 text-yellow-200 cursor-not-allowed">Details Coming Soon</button>
       </div>
      </div>
     </div>
@@ -468,10 +476,10 @@
      </div>
     </div>
    </section><!-- Floating Resources Menu -->
-   <div class="fixed bottom-8 right-8 z-40"><button onclick="toggleResourcesMenu()" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full p-4 shadow-lg hover:shadow-xl transition-all duration-300">
+   <div class="fixed bottom-8 right-8 z-40"><button id="resources-button" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full p-4 shadow-lg hover:shadow-xl transition-all duration-300">
      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
      </svg></button>
-    <div id="resources-menu" class="hidden absolute bottom-16 right-0 bg-gray-800 rounded-xl shadow-2xl border border-purple-500/30 overflow-hidden w-64"><button onclick="openModal('airdrop-guide'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700">
+    <div id="resources-menu" class="hidden absolute bottom-16 right-0 bg-gray-800 rounded-xl shadow-2xl border border-purple-500/30 overflow-hidden w-64"><button class="resource-menu-item w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700" data-modal="airdrop-guide">
       <div class="flex items-center gap-3"><span class="text-2xl">📖</span>
        <div>
         <div class="font-bold">
@@ -481,7 +489,7 @@
          Complete participation guide
         </div>
        </div>
-      </div></button> <button onclick="openModal('crypto-basics'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700">
+      </div></button> <button class="resource-menu-item w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700" data-modal="crypto-basics">
       <div class="flex items-center gap-3"><span class="text-2xl">🎓</span>
        <div>
         <div class="font-bold">
@@ -491,7 +499,7 @@
          Learn the fundamentals
         </div>
        </div>
-      </div></button> <button onclick="openModal('security-tips'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700">
+      </div></button> <button class="resource-menu-item w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors border-b border-gray-700" data-modal="security-tips">
       <div class="flex items-center gap-3"><span class="text-2xl">🔒</span>
        <div>
         <div class="font-bold">
@@ -501,7 +509,7 @@
          Keep your assets safe
         </div>
        </div>
-      </div></button> <button onclick="openModal('terms'); toggleResourcesMenu();" class="w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors">
+      </div></button> <button class="resource-menu-item w-full text-left px-6 py-4 hover:bg-purple-900/30 transition-colors" data-modal="terms">
       <div class="flex items-center gap-3"><span class="text-2xl">📄</span>
        <div>
         <div class="font-bold">
@@ -525,18 +533,18 @@
       <div>
        <h4 class="font-bold mb-4">Quick Links</h4>
        <ul class="space-y-2 text-gray-400">
-        <li><a href="#tasks" class="hover:text-purple-400 transition">Active Tasks</a></li>
-        <li><a href="#hero" class="hover:text-purple-400 transition">About Us</a></li>
-        <li><a href="#faq" class="hover:text-purple-400 transition">FAQ</a></li>
+        <li><a href="#tasks" class="nav-link hover:text-purple-400 transition">Active Tasks</a></li>
+        <li><a href="#hero" class="nav-link hover:text-purple-400 transition">About Us</a></li>
+        <li><a href="#faq" class="nav-link hover:text-purple-400 transition">FAQ</a></li>
        </ul>
       </div>
       <div>
        <h4 class="font-bold mb-4">Resources</h4>
        <ul class="space-y-2 text-gray-400">
-        <li><button onclick="openModal('airdrop-guide')" class="hover:text-purple-400 transition">Airdrop Guide</button></li>
-        <li><button onclick="openModal('crypto-basics')" class="hover:text-purple-400 transition">Crypto Basics</button></li>
-        <li><button onclick="openModal('security-tips')" class="hover:text-purple-400 transition">Security Tips</button></li>
-        <li><button onclick="openModal('terms')" class="hover:text-purple-400 transition">Terms &amp; Conditions</button></li>
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="airdrop-guide">Airdrop Guide</button></li>
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="crypto-basics">Crypto Basics</button></li>
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="security-tips">Security Tips</button></li>
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="terms">Terms &amp; Conditions</button></li>
        </ul>
       </div>
       <div>
@@ -673,7 +681,7 @@
          <p class="text-gray-300 text-sm">Coins (Bitcoin, Ethereum) operate on their own blockchain. Tokens (USDT, LINK) are built on existing blockchains and represent assets or utilities.</p>
         </div>
         <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
-         <h4 class="font-bold text-lg mb-2">    DeFi (Decentralized Finance)</h4>
+         <h4 class="font-bold text-lg mb-2">🏦 DeFi (Decentralized Finance)</h4>
          <p class="text-gray-300 text-sm">Financial services (lending, borrowing, trading) built on blockchain without traditional intermediaries like banks.</p>
         </div>
         <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
@@ -831,7 +839,7 @@
        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Common Scams to Avoid</h3>
        <div class="space-y-3">
         <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
-         <h4 class="font-bold mb-1">🎭 Fake Support Scams</h4>
+         <h4 class="font-bold mb-1">👤 Fake Support Scams</h4>
          <p class="text-gray-300 text-sm">Scammers impersonate support staff on Discord/Telegram. Official support NEVER DMs first and NEVER asks for sensitive information.</p>
         </div>
         <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
@@ -940,7 +948,7 @@
        <p class="text-gray-300 mb-2">For absolute clarity, Fomology does not:</p>
        <ul class="text-gray-300 space-y-1 ml-6 mb-3">
         <li>• Provide financial, investment, legal, or tax advice</li>
-        <li>• Guarantee airdrops, tokens, rewards, profits, or eligibility</li>
+        <li>    Guarantee airdrops, tokens, rewards, profits, or eligibility</li>
         <li>• Custody, manage, or handle user funds</li>
         <li>• Require or request wallet private keys or seed phrases</li>
         <li>• Conduct KYC, AML, or identity verification</li>
@@ -1055,49 +1063,68 @@
       </section>
      </div>
     </div>
-   </div><!-- Task Modals -->
-   <div id="interlink-modal" class="modal">
+   </div><!-- TASK MODALS - ALL 7 NEW TASKS --> <!-- EtherMail Modal -->
+   <div id="ethermail-modal" class="modal">
     <div class="modal-content">
      <div class="flex justify-between items-start mb-6">
       <div>
-       <h2 class="orbitron text-3xl font-bold mb-2">Interlink Labs</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
-      </div><button onclick="closeTaskModal('interlink')" class="text-4xl hover:text-purple-400 transition">×</button>
+       <h2 class="orbitron text-3xl font-bold mb-2">EtherMail</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('ethermail')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-4">
-      <p class="text-gray-300">Simple mobile mining platform where you earn tokens every 4 hours until TGE. No hardware, no cost — just consistent tapping.</p>
-      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
-       <h4 class="font-bold mb-2">How to Participate:</h4>
-       <ol class="text-gray-300 text-sm space-y-2">
-        <li>1. Download the Interlink app from official sources</li>
-        <li>2. Create your account and verify your identity</li>
-        <li>3. Tap to mine every 4 hours until TGE</li>
-        <li>4. Refer friends for bonus mining power</li>
-       </ol>
-      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Start Mining →</a>
+      <p class="text-gray-300 text-lg">Connect your wallet, complete simple tasks, and earn EMC tokens. No spam—just gains. More EMC = More Flex. 💸</p>
+      <div class="bg-gray-800/50 p-6 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold text-xl mb-4">📋 How to Participate:</h4>
+       <div class="space-y-4">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Click the Magic Link</h5>
+          <p class="text-gray-300 text-sm">Use the Fomology referral link to access EtherMail</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Enter Your Email</h5>
+          <p class="text-gray-300 text-sm">No spam—just gains. Provide your email to get started</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Connect Your Wallet</h5>
+          <p class="text-gray-300 text-sm">Link your Web3 wallet like a real degen</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Complete Simple Tasks</h5>
+          <p class="text-gray-300 text-sm">Finish a few dead-simple tasks. Boom. EMC in your pocket. 💸</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔥</span> Key Points</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• More EMC = More Flex</li>
+        <li>• Get in. Get paid. Stay FOMO-free.</li>
+        <li>• Simple Web3 email rewards system</li>
+       </ul>
+      </div><a href="https://ethermail.io/?afid=66cda04705223d52d71027a9" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Start Earning EMC → </a>
      </div>
     </div>
-   </div>
-   <div id="metaearth-modal" class="modal">
-    <div class="modal-content">
-     <div class="flex justify-between items-start mb-6">
-      <div>
-       <h2 class="orbitron text-3xl font-bold mb-2">Meta Earth</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
-      </div><button onclick="closeTaskModal('metaearth')" class="text-4xl hover:text-purple-400 transition">×</button>
-     </div>
-     <div class="space-y-4">
-      <p class="text-gray-300">Earn daily UBI rewards on a real Layer-1 blockchain. Verify your ME ID and start claiming consistent, protocol-backed rewards.</p>
-      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
-       <h4 class="font-bold mb-2">How to Participate:</h4>
-       <ol class="text-gray-300 text-sm space-y-2">
-        <li>1. Visit Meta Earth official website</li>
-        <li>2. Complete ME ID verification process</li>
-        <li>3. Claim your daily UBI rewards</li>
-        <li>4. Hold tokens for potential future benefits</li>
-       </ol>
-      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Join Meta Earth →</a>
-     </div>
-    </div>
-   </div>
+   </div><!-- DeNet Modal -->
    <div id="denet-modal" class="modal">
     <div class="modal-content">
      <div class="flex justify-between items-start mb-6">
@@ -1106,19 +1133,215 @@
       </div><button onclick="closeTaskModal('denet')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-4">
-      <p class="text-gray-300">Sign up in 10 seconds, complete basic tasks, and activate watcher node to participate in decentralized storage rewards program.</p>
-      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
-       <h4 class="font-bold mb-2">How to Participate:</h4>
-       <ol class="text-gray-300 text-sm space-y-2">
-        <li>1. Visit DeNet website and create account</li>
-        <li>2. Complete simple onboarding tasks</li>
-        <li>3. Activate your watcher node</li>
-        <li>4. Earn rewards for network participation</li>
-       </ol>
-      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Start with DeNet →</a>
+      <p class="text-gray-300 text-lg">If you haven't smashed this yet… you're literally leaving free value on the table. 👀</p>
+      <div class="bg-gray-800/50 p-6 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold text-xl mb-4">📋 How to Lock In Your DeNet Progress:</h4>
+       <div class="space-y-4">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Hit the Link</h5>
+          <p class="text-gray-300 text-sm">Click the Fomology referral link below</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Sign In Quick</h5>
+          <p class="text-gray-300 text-sm">Use your email / Google / X. Takes 10 seconds. No wallet drama.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Complete Basic Tasks</h5>
+          <p class="text-gray-300 text-sm">Finish the simple tasks inside DeNet. Super simple. Super quick. Super worth it.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important Notice</h4>
+       <p class="text-gray-300 text-sm">Your watcher node needs to be active to be eligible for potential rewards.</p>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔥</span> Why This Matters</h4>
+       <p class="text-gray-300 text-sm">Early movers always win. Don't be the one who shows up later crying "did I miss it?" Fomology already told you. Get in. Stay ahead.</p>
+      </div><a href="https://links.denet.app/mobile?referrer=0x362d8669346d0ced68a8933eb99622439a077b66" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Join DeNet Now → </a>
      </div>
     </div>
-   </div>
+   </div><!-- Interlink Labs Modal -->
+   <div id="interlink-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Interlink Labs</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('interlink')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-4">
+      <p class="text-gray-300 text-lg">Interlink Labs is a simple mobile mining platform where you earn tokens every 4 hours until TGE. No hardware, no cost — just consistent tapping. Great early-stage opportunity for Fomonauts.</p>
+      <div class="bg-gray-800/50 p-6 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold text-xl mb-4">📋 How to Start Mining:</h4>
+       <div class="space-y-4">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Join Interlink</h5>
+          <p class="text-gray-300 text-sm">Click the Fomology referral link below</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Create ID</h5>
+          <p class="text-gray-300 text-sm">Set a username + passcode. Use Community Code: <strong class="text-purple-400">377420</strong> for boosted rewards.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Authenticate</h5>
+          <p class="text-gray-300 text-sm">Log in via Face ID or Gmail</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Go to Dashboard</h5>
+          <p class="text-gray-300 text-sm">You'll land on the mining home screen</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          5
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Tap "Mine"</h5>
+          <p class="text-gray-300 text-sm">Activate your first 4-hour cycle</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          6
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Continue Mining</h5>
+          <p class="text-gray-300 text-sm">Come back every 4 hours and hit Mine to keep accumulating until TGE</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          7
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Track Progress</h5>
+          <p class="text-gray-300 text-sm">Check dashboard for balance + next activation time</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important Notes</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• This is a pre-TGE opportunity – rewards are not guaranteed but this is how early users usually position themselves</li>
+        <li>• Not financial advice. Always do your own research</li>
+        <li>• Don't share your password or full security details with anyone</li>
+       </ul>
+      </div><a href="https://interlinklabs.ai/377420" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Start Mining Now → </a>
+     </div>
+    </div>
+   </div><!-- Meta Earth Modal -->
+   <div id="metaearth-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Meta Earth</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div><button onclick="closeTaskModal('metaearth')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-4">
+      <p class="text-gray-300 text-lg">You might be overlooking one of the strongest ecosystem opportunities right now. Meta Earth is delivering UBI on a real Layer-1, and early participants are already earning daily rewards. Don't ignore this.</p>
+      <div class="bg-gray-800/50 p-6 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold text-xl mb-4">📋 How to Get Started Immediately:</h4>
+       <div class="space-y-4">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Open the Link</h5>
+          <p class="text-gray-300 text-sm">Click the Fomology referral link below</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Verify Your ME ID</h5>
+          <p class="text-gray-300 text-sm">Complete verification to unlock the ecosystem</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Claim Your Daily UBI</h5>
+          <p class="text-gray-300 text-sm">Consistent, protocol-backed rewards</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Receive Monthly Rewards</h5>
+          <p class="text-gray-300 text-sm">Earn as the network grows</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          5
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Explore More Earning Opportunities</h5>
+          <p class="text-gray-300 text-sm">Supported by Meta Earth's incentive model</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-3 flex items-center gap-2"><span>💡</span> Why Meta Earth Stands Out</h4>
+       <p class="text-gray-300 text-sm mb-3">This isn't a typical airdrop task. Meta Earth has built:</p>
+       <ul class="text-gray-300 text-sm space-y-2">
+        <li>1️⃣ A Layer-1 infrastructure designed around fairness</li>
+        <li>2️⃣ A decentralized identity system (ME ID) enabling equal access</li>
+        <li>3️⃣ A sustainable UBI mechanism backed by network economics</li>
+        <li>4️⃣ A reward cycle that strengthens as the community expands</li>
+       </ul>
+       <p class="text-gray-300 text-sm mt-3">This is a rare opportunity to participate early in a system designed for long-term user benefit.</p>
+      </div>
+      <div class="bg-green-900/20 border border-green-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🔥</span> Stay Ahead</h4>
+       <p class="text-gray-300 text-sm">Earn consistently. Don't miss what others will regret overlooking. Start now → Verify → Claim → Grow.</p>
+      </div><a href="https://i.mec.me/?c=pj6q6zk9" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Join Meta Earth Now → </a>
+     </div>
+    </div>
+   </div><!-- Silencio Modal -->
    <div id="silencio-modal" class="modal">
     <div class="modal-content">
      <div class="flex justify-between items-start mb-6">
@@ -1127,19 +1350,72 @@
       </div><button onclick="closeTaskModal('silencio')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-4">
-      <p class="text-gray-300">Earn rewards by contributing real-world noise data through your phone. Simple measurements unlock passive income!</p>
-      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
-       <h4 class="font-bold mb-2">How to Participate:</h4>
-       <ol class="text-gray-300 text-sm space-y-2">
-        <li>1. Download Silencio app from app stores</li>
-        <li>2. Allow microphone permissions for noise mapping</li>
-        <li>3. Walk around and contribute noise data</li>
-        <li>4. Earn tokens for your contributions</li>
-       </ol>
-      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Download Silencio →</a>
+      <p class="text-gray-300 text-lg">Silencio rewards users for contributing real-world noise data. Follow the steps exactly to ensure your account links correctly to the Fomology team and unlock your surprise reward for joining through our official link.</p>
+      <div class="bg-gray-800/50 p-6 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold text-xl mb-4">📋 How to Enroll &amp; Start Earning:</h4>
+       <div class="space-y-4">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h5 class="font-bold mb-1 text-yellow-400">Click the Referral Link (Mandatory to Unlock Reward)</h5>
+          <p class="text-gray-300 text-sm mb-2">Do NOT search manually on the App Store or Play Store. The link automatically detects your device (iOS/Android) and redirects correctly.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Download the Silencio App</h5>
+          <p class="text-gray-300 text-sm">Tap Install / Get on the store page. After installation, open the app.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Create Your Account</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Select Sign Up / Register</li>
+           <li>• Referral is auto-applied through the link, no manual code needed</li>
+           <li>• Complete registration using Email / Google</li>
+           <li>• Set your username and profile details</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Grant Permissions</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Allow Microphone Access (required for measurement)</li>
+           <li>• Allow Location Access if prompted</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          5
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Start Earning</h5>
+          <p class="text-gray-300 text-sm">On the map screen, tap Measure to submit your first noise contribution and activate earning.</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-yellow-900/20 border border-yellow-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🎁</span> Surprise Reward</h4>
+       <p class="text-gray-300 text-sm">Unlock your surprise reward by joining through the Fomology official link!</p>
+      </div><a href="https://silencio.go.link/aVSc3" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Download Silencio → </a>
      </div>
     </div>
-   </div>
+   </div><!-- Bondex Modal -->
    <div id="bondex-modal" class="modal">
     <div class="modal-content">
      <div class="flex justify-between items-start mb-6">
@@ -1148,19 +1424,99 @@
       </div><button onclick="closeTaskModal('bondex')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-4">
-      <p class="text-gray-300">Gearing up for Season 2 airdrop! Tap-based + streak-oriented rewards. Consistency is everything for maximum allocation.</p>
-      <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
-       <h4 class="font-bold mb-2">How to Participate:</h4>
-       <ol class="text-gray-300 text-sm space-y-2">
-        <li>1. Download Bondex Origin app</li>
-        <li>2. Complete daily tap missions</li>
-        <li>3. Maintain your streak for bonus multipliers</li>
-        <li>4. Build your network for referral rewards</li>
-       </ol>
-      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Join Bondex →</a>
+      <p class="text-gray-300 text-lg">Bondex is gearing up for its next airdrop season. This task is tap-based + streak-oriented, so consistency matters.</p>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4 mb-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> IMPORTANT</h4>
+       <p class="text-gray-300 text-sm">You must join ONLY via the Fomology link below to be eligible for the joining reward.</p>
+      </div>
+      <div class="bg-gray-800/50 p-6 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold text-xl mb-4">📌 TASK STEPS (Follow in Order):</h4>
+       <div class="space-y-4">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Install &amp; Register</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Open the link above on your phone</li>
+           <li>• Download the Bondex App</li>
+           <li>• Sign up and complete basic registration</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Complete Your Profile</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Add profile details (name, photo, info)</li>
+           <li>• Create / upload your resume inside the app</li>
+           <li>• Make sure profile shows fully completed</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Connect Wallet</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Go to the Wallet section in the app</li>
+           <li>• Connect your preferred wallet</li>
+           <li>• Confirm connection is successful</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Daily Tap &amp; Leave (Streak Critical)</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Open the app daily</li>
+           <li>    Tap on available tasks / actions</li>
+           <li>• Some actions require tap once &amp; return after ~8–12 hours</li>
+           <li>• Re-open the app later to keep the streak active</li>
+           <li>• ⏱️ Missing days may affect rewards — consistency is key</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          5
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Network Activity</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Add at least 3 connections</li>
+           <li>• Interact lightly (profile views / follows)</li>
+           <li>• Stay active inside the app ecosystem</li>
+          </ul>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>📌</span> Best Practices</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>• Open the app at least once daily</li>
+        <li>• Do not uninstall the app</li>
+        <li>• Keep notifications ON</li>
+        <li>• Watch for new tasks inside the app</li>
+       </ul>
+      </div>
+      <div class="bg-green-900/20 border border-green-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>🧩</span> Why This Matters</h4>
+       <p class="text-gray-300 text-sm">Bondex rewards early, consistent, and active users. Streaks + engagement may play a major role in Season 2 allocations. More updates will be shared as Bondex releases official confirmations. Stay active. Stay early.</p>
+      </div><a href="https://bondex.page.link/pQ29B4AebcXArj4v9?inviteCode=H4UCW1F" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Join Bondex Now → </a>
      </div>
     </div>
-   </div>
+   </div><!-- Immutable X Modal -->
    <div id="immutablex-modal" class="modal">
     <div class="modal-content">
      <div class="flex justify-between items-start mb-6">
@@ -1169,16 +1525,94 @@
       </div><button onclick="closeTaskModal('immutablex')" class="text-4xl hover:text-purple-400 transition">×</button>
      </div>
      <div class="space-y-4">
-      <p class="text-gray-300">Layer-2 NFT platform with quests and rewards. Complete beginner-friendly tasks to earn points and qualify for future incentives.</p>
       <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
-       <h4 class="font-bold mb-2">How to Participate:</h4>
-       <ol class="text-gray-300 text-sm space-y-2">
-        <li>1. Visit Immutable X website and connect wallet</li>
-        <li>2. Complete onboarding quests</li>
-        <li>3. Interact with ecosystem games and dApps</li>
-        <li>4. Earn points for activities and transactions</li>
-       </ol>
-      </div><a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-3 rounded-lg font-medium">Explore Immutable X →</a>
+       <p class="text-gray-300 mb-2"><strong>Difficulty:</strong> Beginner</p>
+       <p class="text-gray-300 mb-2"><strong>Time Needed:</strong> 10–20 minutes</p>
+       <p class="text-gray-300"><strong>Cost:</strong> $0 (no mandatory spend)</p>
+      </div>
+      <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> CRITICAL</h4>
+       <p class="text-gray-300 text-sm">Do not visit Immutable X directly. Participation must start via the Fomology link to be considered valid.</p>
+      </div>
+      <div class="bg-gray-800/50 p-6 rounded-lg border border-purple-500/20">
+       <h4 class="font-bold text-xl mb-3">🧭 What Is This Task?</h4>
+       <p class="text-gray-300 text-sm mb-4">Immutable X is a Layer-2 Web3 platform focused on NFTs and blockchain gaming, offering gas-free interactions and regular ecosystem reward campaigns. This task helps you get positioned early by completing initial setup and engagement steps commonly used for eligibility tracking.</p>
+       <h4 class="font-bold text-xl mb-4 mt-6">✅ Step-by-Step Instructions:</h4>
+       <div class="space-y-4">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Open the Fomology Link</h5>
+          <p class="text-gray-300 text-sm">Click the referral link below to access Immutable X via Fomology</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Connect a Wallet</h5>
+          <p class="text-gray-300 text-sm mb-2">Supported wallets include:</p>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• MetaMask (recommended)</li>
+           <li>• WalletConnect (Trust Wallet, Rainbow, Coinbase Wallet)</li>
+          </ul>
+          <p class="text-gray-300 text-sm mt-2">📌 No spending is required.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Complete Profile / Immutable Passport</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Finish basic account setup</li>
+           <li>• Create an Immutable Passport if prompted—this helps track activity across future campaigns</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Explore Quests &amp; Activities</h5>
+          <p class="text-gray-300 text-sm mb-2">From the dashboard, navigate to Quests / Missions / Rewards. Complete beginner actions such as:</p>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Visiting ecosystem pages</li>
+           <li>• Connecting accounts</li>
+           <li>• Exploring games or features</li>
+          </ul>
+          <p class="text-gray-300 text-sm mt-2">These actions are commonly used for participation tracking.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          5
+         </div>
+         <div>
+          <h5 class="font-bold mb-1">Monitor Your Progress</h5>
+          <ul class="text-gray-300 text-sm space-y-1">
+           <li>• Regularly check quest status, notifications, and reward sections</li>
+           <li>• Consistency matters more than speed</li>
+          </ul>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+       <h4 class="font-bold mb-2 flex items-center gap-2"><span>📌</span> Important Notes</h4>
+       <ul class="text-gray-300 text-sm space-y-1">
+        <li>❌ No guaranteed rewards</li>
+        <li>❌ Not financial advice</li>
+        <li>✅ Educational and participation-based</li>
+        <li>✅ Beginner-friendly ecosystem exposure</li>
+       </ul>
+       <p class="text-gray-300 text-sm mt-3">Rewards, if any, depend on project-side criteria and timelines.</p>
+      </div><a href="https://play.immutable.com/referral/share/DcxLCP?utm_source=referral" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Start with Immutable X → </a>
      </div>
     </div>
    </div>
@@ -1198,6 +1632,107 @@
       font_family: "Inter",
       font_size: 16
     };
+
+    // SMOOTH SCROLL FUNCTION - Works for all links
+    function smoothScrollTo(targetId) {
+      const target = document.querySelector(targetId);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return true;
+      }
+      return false;
+    }
+
+    // MOBILE MENU FUNCTIONS
+    function toggleMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
+      }
+    }
+    
+    function closeMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      
+      if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.add('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
+      }
+    }
+
+    // MODAL FUNCTIONS
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId + '-modal');
+      if (modal) {
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+      }
+    }
+    
+    function closeModal(modalId) {
+      const modal = document.getElementById(modalId + '-modal');
+      if (modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    function openTaskModal(taskId) {
+      const modal = document.getElementById(taskId + '-modal');
+      if (modal) {
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeTaskModal(taskId) {
+      const modal = document.getElementById(taskId + '-modal');
+      if (modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    // FAQ TOGGLE
+    function toggleFAQ(faqId) {
+      const answer = document.getElementById(faqId + '-answer');
+      const icon = document.getElementById(faqId + '-icon');
+      
+      if (answer && icon) {
+        if (answer.classList.contains('active')) {
+          answer.classList.remove('active');
+          answer.style.maxHeight = null;
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          document.querySelectorAll('.faq-answer').forEach(faq => {
+            faq.classList.remove('active');
+            faq.style.maxHeight = null;
+          });
+          document.querySelectorAll('[id$="-icon"]').forEach(iconEl => {
+            iconEl.style.transform = 'rotate(0deg)';
+          });
+          
+          answer.classList.add('active');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+          icon.style.transform = 'rotate(180deg)';
+        }
+      }
+    }
+
+    // RESOURCES MENU
+    function toggleResourcesMenu() {
+      const menu = document.getElementById('resources-menu');
+      if (menu) {
+        menu.classList.toggle('hidden');
+      }
+    }
 
     // Initialize Element SDK
     async function initializeApp() {
@@ -1325,26 +1860,7 @@
       }
     }
 
-    function openModal(modalId) {
-      document.getElementById(modalId + '-modal').style.display = 'block';
-      document.body.style.overflow = 'hidden';
-    }
-    
-    function closeModal(modalId) {
-      document.getElementById(modalId + '-modal').style.display = 'none';
-      document.body.style.overflow = 'auto';
-    }
-
-    function openTaskModal(taskId) {
-      document.getElementById(taskId + '-modal').style.display = 'block';
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeTaskModal(taskId) {
-      document.getElementById(taskId + '-modal').style.display = 'none';
-      document.body.style.overflow = 'auto';
-    }
-
+    // CLICK OUTSIDE TO CLOSE MODALS
     window.onclick = function(event) {
       if (event.target.classList.contains('modal')) {
         event.target.style.display = 'none';
@@ -1352,108 +1868,114 @@
       }
     }
 
-    function toggleFAQ(faqId) {
-      const answer = document.getElementById(faqId + '-answer');
-      const icon = document.getElementById(faqId + '-icon');
-      
-      if (answer.classList.contains('active')) {
-        answer.classList.remove('active');
-        answer.style.maxHeight = null;
-        icon.style.transform = 'rotate(0deg)';
-      } else {
-        document.querySelectorAll('.faq-answer').forEach(faq => {
-          faq.classList.remove('active');
-          faq.style.maxHeight = null;
-        });
-        document.querySelectorAll('[id$="-icon"]').forEach(iconEl => {
-          iconEl.style.transform = 'rotate(0deg)';
-        });
-        
-        answer.classList.add('active');
-        answer.style.maxHeight = answer.scrollHeight + 'px';
-        icon.style.transform = 'rotate(180deg)';
-      }
-    }
-
-    function toggleMobileMenu() {
-      const mobileMenu = document.getElementById('mobile-menu');
-      const menuIcon = document.getElementById('mobile-menu-icon');
-      
-      if (mobileMenu.classList.contains('hidden')) {
-        mobileMenu.classList.remove('hidden');
-        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
-      } else {
-        mobileMenu.classList.add('hidden');
-        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
-      }
-    }
-    
-    function closeMobileMenu() {
-      const mobileMenu = document.getElementById('mobile-menu');
-      const menuIcon = document.getElementById('mobile-menu-icon');
-      
-      mobileMenu.classList.add('hidden');
-      menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
-    }
-
-    function toggleResourcesMenu() {
-      const menu = document.getElementById('resources-menu');
-      menu.classList.toggle('hidden');
-    }
-    
-    document.addEventListener('click', function(event) {
-      const menu = document.getElementById('resources-menu');
-      const button = event.target.closest('button');
-      
-      if (!menu.contains(event.target) && button?.onclick?.toString().indexOf('toggleResourcesMenu') === -1 && !menu.classList.contains('hidden')) {
-        menu.classList.add('hidden');
-      }
-    });
-
+    // DOM CONTENT LOADED - ATTACH ALL EVENT LISTENERS
     document.addEventListener('DOMContentLoaded', function() {
+      
+      // === ROTATING FACTS ===
       const facts = document.querySelectorAll('.rotating-fact');
       let currentFact = 0;
       
       if (facts.length > 0) {
         facts[0].classList.add('active');
-      }
-      
-      setInterval(() => {
-        if (facts.length > 0) {
+        setInterval(() => {
           facts[currentFact].classList.remove('active');
           currentFact = (currentFact + 1) % facts.length;
           facts[currentFact].classList.add('active');
-        }
-      }, 5000);
+        }, 5000);
+      }
 
+      // === MOBILE MENU BUTTON ===
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      if (mobileMenuButton) {
+        mobileMenuButton.addEventListener('click', toggleMobileMenu);
+      }
+
+      // === MOBILE MENU LINKS ===
       const mobileLinks = document.querySelectorAll('.mobile-link');
       mobileLinks.forEach(link => {
         link.addEventListener('click', function(e) {
           e.preventDefault();
           const targetId = this.getAttribute('href');
-          const targetElement = document.querySelector(targetId);
-          if (targetElement) {
-            targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (smoothScrollTo(targetId)) {
             closeMobileMenu();
           }
         });
       });
 
-      initializeApp();
-    });
+      // === ALL NAVIGATION LINKS (Desktop + Footer) ===
+      const allNavLinks = document.querySelectorAll('.nav-link');
+      allNavLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          smoothScrollTo(targetId);
+        });
+      });
 
-    document.querySelectorAll('a[href^="#"]:not(.mobile-link)').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
+      // === EXPLORE AIRDROPS BUTTON ===
+      const exploreBtn = document.querySelector('.explore-airdrops-btn');
+      if (exploreBtn) {
+        exploreBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          smoothScrollTo('#tasks');
+        });
+      }
+
+      // === LEARN MORE BUTTON ===
+      const learnMoreBtn = document.getElementById('learn-more-btn');
+      if (learnMoreBtn) {
+        learnMoreBtn.addEventListener('click', function() {
+          openModal('airdrop-guide');
+        });
+      }
+
+      // === RESOURCES BUTTON ===
+      const resourcesButton = document.getElementById('resources-button');
+      if (resourcesButton) {
+        resourcesButton.addEventListener('click', function(e) {
+          e.stopPropagation();
+          toggleResourcesMenu();
+        });
+      }
+
+      // === RESOURCE MENU ITEMS ===
+      const resourceMenuItems = document.querySelectorAll('.resource-menu-item');
+      resourceMenuItems.forEach(item => {
+        item.addEventListener('click', function() {
+          const modalId = this.getAttribute('data-modal');
+          if (modalId) {
+            openModal(modalId);
+            toggleResourcesMenu();
+          }
+        });
+      });
+
+      // === FOOTER RESOURCE LINKS ===
+      const footerResourceLinks = document.querySelectorAll('.footer-resource-link');
+      footerResourceLinks.forEach(link => {
+        link.addEventListener('click', function() {
+          const modalId = this.getAttribute('data-modal');
+          if (modalId) {
+            openModal(modalId);
+          }
+        });
+      });
+
+      // === CLICK OUTSIDE TO CLOSE RESOURCES MENU ===
+      document.addEventListener('click', function(event) {
+        const menu = document.getElementById('resources-menu');
+        const button = document.getElementById('resources-button');
+        
+        if (menu && button && !menu.contains(event.target) && !button.contains(event.target)) {
+          if (!menu.classList.contains('hidden')) {
+            menu.classList.add('hidden');
+          }
         }
       });
+
+      // Initialize Element SDK
+      initializeApp();
     });
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b951cb702a07a30',t:'MTc2NzYzODUxMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b9909f081a893bb',t:'MTc2NzY3OTY4NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
