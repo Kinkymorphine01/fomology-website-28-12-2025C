@@ -333,7 +333,7 @@
     <div class="max-w-6xl mx-auto">
      <div class="text-center mb-12">
       <h2 class="orbitron text-4xl md:text-5xl font-bold mb-2">Latest Protocol <span class="animated-text">Opportunities</span></h2>
-      <p class="text-gray-300"><span id="task-count">10</span> participation opportunities</p>
+      <p class="text-gray-300"><span id="task-count">11</span> participation opportunities</p>
      </div>
      <div id="tasks-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"><!-- Task 1: EtherMail -->
       <div class="card rounded-lg p-4">
@@ -407,7 +407,18 @@
        <p class="text-gray-300 text-xs mb-3">Identity-focused Web3 ecosystem where participation is tracked through verified identity. Complete verification to access protocol participation and eligibility.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Identity Web3</span> <span class="text-yellow-400 text-xs font-bold">Verification Required</span>
        </div><button onclick="openTaskModal('billions')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
-      </div><!-- Coming Soon Card -->
+      </div>
+      <!-- Task: Acurast -->
+      <div class="card rounded-lg p-4">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Acurast</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Run unused smartphones as decentralized processors and contribute to mobile-based cloud infrastructure.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">DePIN</span> <span class="text-yellow-400 text-xs font-bold">Mobile Compute</span>
+       </div><button onclick="openTaskModal('acurast')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div>
+
+      <!-- Coming Soon Card -->
       <div class="card rounded-lg p-4 inactive">
        <div class="flex justify-between items-start mb-2">
         <h3 class="orbitron text-lg font-bold text-gray-400">Coming Soon...</h3><span class="coming-soon-badge px-2 py-1 rounded-full text-xs font-bold">COMING SOON</span>
@@ -2111,5 +2122,36 @@
       initializeApp();
     });
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c99035fe47879fe',t:'MTc3MDM2Mzc3MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c99035fe47879fe',t:'MTc3MDM2Mzc3MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<!-- Acurast Modal -->
+<div id="acurast-modal" class="modal">
+  <div class="modal-content">
+    <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Acurast ⚡</h2>
+      <button onclick="closeModal('acurast')" class="text-4xl hover:text-purple-400 transition">×</button>
+    </div>
+    <div class="space-y-6">
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Overview</h3>
+        <p class="text-gray-300">Acurast is a decentralized cloud compute network that leverages idle smartphones as processing nodes. Instead of relying on centralized servers, it distributes computational tasks across user-operated mobile devices, creating a resilient and scalable infrastructure layer. Participation allows early users to engage with an emerging DePIN ecosystem while contributing real computational resources.</p>
+      </section>
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Steps</h3>
+        <div class="flex items-start gap-3 mb-3"><div class="step-number">1</div><p class="text-gray-300 text-sm">Set up any spare or secondary smartphone as a dedicated processing device. This device will be used to contribute compute power to the network.</p></div>
+        <div class="flex items-start gap-3 mb-3"><div class="step-number">2</div><p class="text-gray-300 text-sm">Register through the provided Fomology referral link to ensure your participation is tracked within the community ecosystem.</p></div>
+        <div class="flex items-start gap-3 mb-3"><div class="step-number">3</div><p class="text-gray-300 text-sm">Keep the device active and connected to the internet so it can continuously process assigned workloads and maximize contribution.</p></div>
+      </section>
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Rewards</h3>
+        <p class="text-gray-300 text-sm">Participants are eligible for native token incentives and MIST points, which are expected to play a role in future ecosystem distributions depending on network activity and consistency.</p>
+      </section>
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Join</h3>
+        <a href="https://hub.acurast.com/rebellion?ref=w67iqo" target="_blank" class="btn-primary inline-block px-6 py-3 rounded-full text-sm font-medium">Join via Fomology Link</a>
+      </section>
+    </div>
+  </div>
+</div>
+
+</body>
 </html>
