@@ -333,7 +333,7 @@
     <div class="max-w-6xl mx-auto">
      <div class="text-center mb-12">
       <h2 class="orbitron text-4xl md:text-5xl font-bold mb-2">Latest Protocol <span class="animated-text">Opportunities</span></h2>
-      <p class="text-gray-300"><span id="task-count">11</span> participation opportunities</p>
+      <p class="text-gray-300"><span id="task-count">12</span> participation opportunities</p>
      </div>
      <div id="tasks-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"><!-- Task 1: EtherMail -->
       <div class="card rounded-lg p-4">
@@ -416,6 +416,16 @@
        <p class="text-gray-300 text-xs mb-3">Run unused smartphones as decentralized processors and contribute to mobile-based cloud infrastructure.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">DePIN</span> <span class="text-yellow-400 text-xs font-bold">Mobile Compute</span>
        </div><button onclick="openTaskModal('acurast')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div>
+
+      <!-- Task 11: Convallax -->
+      <div class="card rounded-lg p-4" style="border-color: #FF4500; border-width: 2px;">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Convallax</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Test an early options layer for prediction markets on Polygon Amoy. Claim test USDC, choose a market, and practise opening testnet positions without using real funds.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Prediction Markets</span> <span class="text-yellow-400 text-xs font-bold">Testnet</span>
+       </div><button onclick="openTaskModal('convallax')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
       </div>
 
       <!-- Coming Soon Card -->
@@ -591,7 +601,8 @@
     </div>
    </footer><!-- CoinGecko Price Widget -->
    <div class="bg-gray-900/90 border-t border-purple-500/30 py-4">
-    <script src="https://widgets.coingecko.com/gecko-coin-price-marquee-widget.js"></script><gecko-coin-price-marquee-widget locale="en" dark-mode="true" outlined="true" coin-ids="" initial-currency="usd"></gecko-coin-price-marquee-widget>
+    <script src="https://widgets.coingecko.com/gecko-coin-price-marquee-widget.js"></script>
+    <gecko-coin-price-marquee-widget locale="en" dark-mode="true" outlined="true" coin-ids="" initial-currency="usd"></gecko-coin-price-marquee-widget>
    </div><!-- Airdrop Guide Modal -->
    <div id="airdrop-guide-modal" class="modal">
     <div class="modal-content">
@@ -2123,6 +2134,117 @@
     });
   </script>
  <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c99035fe47879fe',t:'MTc3MDM2Mzc3MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<!-- Convallax Modal -->
+<div id="convallax-modal" class="modal">
+  <div class="modal-content">
+    <div class="flex justify-between items-start mb-6">
+      <div>
+       <h2 class="orbitron text-3xl font-bold mb-2">Convallax</h2><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active Testnet</span>
+      </div>
+      <button onclick="closeTaskModal('convallax')" class="text-4xl hover:text-purple-400 transition">×</button>
+    </div>
+    <div class="space-y-6">
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">What is Convallax?</h3>
+        <p class="text-gray-300">Convallax is an early-stage options layer for prediction markets. Its testnet lets users experiment with call and put positions linked to prediction-market prices. The current testing environment uses Polygon Amoy and test funds, so the activity is intended for learning and protocol testing rather than real-money trading.</p>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">📋 How to Participate</h3>
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="step-number">1</div>
+            <div>
+              <h5 class="font-bold mb-1">Open Convallax Through Fomology</h5>
+              <p class="text-gray-300 text-sm">Use the Fomology referral button below to open the Convallax Predict page.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">2</div>
+            <div>
+              <h5 class="font-bold mb-1">Sign Up &amp; Connect Your Wallet</h5>
+              <p class="text-gray-300 text-sm">Sign up if prompted and connect an EVM-compatible wallet. Approve only the normal wallet connection and network prompts shown by the official application.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">3</div>
+            <div>
+              <h5 class="font-bold mb-1">Use the Polygon Amoy Testnet</h5>
+              <p class="text-gray-300 text-sm">Allow Convallax to switch your wallet to Polygon Amoy when prompted. This is a test network; testnet assets do not represent real funds.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">4</div>
+            <div>
+              <h5 class="font-bold mb-1">Claim Test USDC</h5>
+              <p class="text-gray-300 text-sm">On the Predict page, use the faucet/“Claim 1000 USDC” option to receive test USDC. These tokens are provided for testing and have no real monetary value.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">5</div>
+            <div>
+              <h5 class="font-bold mb-1">Choose a Prediction Market</h5>
+              <p class="text-gray-300 text-sm">Browse the available events and open one you understand. Convallax derives options from prediction-market outcomes, so read the event and available contract details before interacting.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">6</div>
+            <div>
+              <h5 class="font-bold mb-1">Open a Small Test Position</h5>
+              <p class="text-gray-300 text-sm">Use a small amount of your faucet USDC to test the available position flow. Depending on the market interface, explore the available call/put or directional position choices and review the strike/expiry information before confirming.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">7</div>
+            <div>
+              <h5 class="font-bold mb-1">Check Your Position</h5>
+              <p class="text-gray-300 text-sm">After the transaction confirms, check your position or portfolio area so you understand how Convallax records the trade and how its value changes with the underlying prediction-market price.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">8</div>
+            <div>
+              <h5 class="font-bold mb-1">Explore More Than One Market</h5>
+              <p class="text-gray-300 text-sm">If additional markets are available, test another market or a different position type using faucet funds. The goal is to understand and test the protocol rather than create artificial volume.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">9</div>
+            <div>
+              <h5 class="font-bold mb-1">Return as the Testnet Develops</h5>
+              <p class="text-gray-300 text-sm">Convallax is early. Revisit the application periodically to test newly released markets or features and provide genuine feedback where the project makes a feedback channel available.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="bg-yellow-900/20 border border-yellow-500/30 rounded-lg p-4">
+          <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Reward Status</h4>
+          <p class="text-gray-300 text-sm">No Convallax token airdrop or reward allocation is confirmed at the time of this listing. Participate because you want to test the protocol; do not treat testnet activity as a guarantee of future tokens.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+          <h4 class="font-bold mb-2 flex items-center gap-2"><span>💡</span> Fomology Tip</h4>
+          <p class="text-gray-300 text-sm">Start with the core flow: connect → claim test USDC → choose a market → open a test position → check the position. If Convallax adds official quests, points, or new testnet interactions, this guide should be updated rather than assuming those activities already count toward rewards.</p>
+        </div>
+      </section>
+
+      <a href="https://www.convallax.com/predict?ref=djcf3mug" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg"> Access Convallax via Fomology → </a>
+    </div>
+  </div>
+</div>
+
 <!-- Acurast Modal -->
 <div id="acurast-modal" class="modal">
   <div class="modal-content">
