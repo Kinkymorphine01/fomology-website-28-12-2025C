@@ -301,7 +301,7 @@ For compliance questions, contact the owner through Discord.
 
 ## Licence and reuse
 
-Copyright © 2025 Fomology. All rights reserved.
+Copyright © 2025–2026 Fomology. All rights reserved.
 
 The code, text, logo, images and task data in this repository belong to Fomology. Do not copy them into another site, product or dataset without written permission from the owner. The research summaries and guides are original work, and the logo is a brand mark.
 
