@@ -2176,8 +2176,12 @@
       const mobileLinks = document.querySelectorAll('.mobile-link');
       mobileLinks.forEach(link => {
         link.addEventListener('click', function(e) {
-          e.preventDefault();
           const targetId = this.getAttribute('href');
+          if (!targetId || targetId.charAt(0) !== '#') {
+            closeMobileMenu();
+            return;
+          }
+          e.preventDefault();
           if (smoothScrollTo(targetId)) {
             closeMobileMenu();
           }
@@ -2188,8 +2192,11 @@
       const allNavLinks = document.querySelectorAll('.nav-link');
       allNavLinks.forEach(link => {
         link.addEventListener('click', function(e) {
-          e.preventDefault();
           const targetId = this.getAttribute('href');
+          if (!targetId || targetId.charAt(0) !== '#') {
+            return;
+          }
+          e.preventDefault();
           smoothScrollTo(targetId);
         });
       });
