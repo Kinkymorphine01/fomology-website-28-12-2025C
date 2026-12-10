@@ -289,7 +289,7 @@ The project is run independently. No fund, exchange or sponsor chooses the listi
 
 ## Registration and compliance
 
-- **Udyam Registration** — Fomology is registered under the Udyam scheme of the Ministry of Micro, Small and Medium Enterprises, Government of India. The certificate number is available on request.
+- **Udyam Registration** — Fomology is registered under the Udyam scheme of the Ministry of Micro, Small and Medium Enterprises, Government of India. Registration number: `UDYAM-WB-18-0173937`.
 - **Listing policy** — programs are listed only after review. A listing is not an endorsement, and no package promises a token, a price or a user count.
 - **Advertising** — partner placements are marked as partner content. Referral links are disclosed in the FAQ under "How does Fomology make money?".
 - **User data** — the site has no login, no checkout, no cookie banner and no advertising tag. Every application and payment starts in Discord. Two scripts load from other sites: the Google font and the CoinGecko price widget. Netlify adds its own page-speed script at the host.
