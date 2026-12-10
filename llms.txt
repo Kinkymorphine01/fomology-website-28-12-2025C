@@ -1,0 +1,23 @@
+# Fomology
+
+> Fomology is an independent Web3 discovery and education platform. It tracks early-stage protocols and their incentive programs — airdrops, testnets and point campaigns — and publishes structured, participation-based research so crypto users can evaluate opportunities without hype. The site is free to use and funded by referral commissions.
+
+## Pages
+
+- [Home](https://www.fomology.xyz/): live protocol opportunities with step-by-step participation details, an explanations section (airdrop guide, crypto basics, security tips), exchange links and FAQs.
+- [Partner With Fomology](https://www.fomology.xyz/cwfomo/): visibility packages for Web3 projects — Starter Visibility ($199, 7 days), Growth Campaign ($349, 14 days) and Ecosystem Spotlight ($599, 30 days).
+
+## Key facts
+
+- Opportunity cards on the homepage are updated periodically (roughly monthly) with new protocols.
+- Listings are research-based and educational; Fomology does not guarantee token outcomes, participation or financial results.
+- Fomology may earn referral commissions from links on the site. This costs users nothing extra.
+- Legitimate airdrops never require payment to participate. Fomology never asks for private keys or seed phrases.
+- No user data is collected, processed or shared with listed projects.
+- Partner payments are accepted in USDT, USDC and other USD-equivalent cryptocurrencies.
+
+## Contact
+
+- X / Twitter: https://x.com/FomologyHQ
+- Discord: https://discord.gg/cjfzMt9crx
+- Linktree: https://linktr.ee/Fomology

@@ -11,8 +11,31 @@
   <meta property="og:description" content="Explore early Web3 protocols and incentive programs with educational, participation-focused insights.">
   <meta property="og:type" content="website">
 
-  <script src="/_sdk/element_sdk.js"></script>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- SEO / AEO: canonical, indexing, social & answer-engine metadata -->
+  <link rel="canonical" href="https://www.fomology.xyz/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#111827">
+  <meta name="author" content="Fomology">
+  <meta property="og:url" content="https://www.fomology.xyz/">
+  <meta property="og:site_name" content="Fomology">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.fomology.xyz/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fomology — discover, participate, grow. Web3 airdrops, testnets, campaigns and rewards.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@FomologyHQ">
+  <meta name="twitter:title" content="Fomology — Discover Early Web3 Protocols &amp; Incentive Programs">
+  <meta name="twitter:description" content="Explore early Web3 protocols and incentive programs with educational, participation-focused insights.">
+  <meta name="twitter:image" content="https://www.fomology.xyz/assets/og-image.jpg">
+
+  <!-- Local compiled Tailwind CSS (replaces cdn.tailwindcss.com for faster loading) -->
+  <link rel="stylesheet" href="/assets/tailwind.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Inter:wght@300;400;600;700&amp;family=Monoton&amp;display=swap" rel="stylesheet">
@@ -243,21 +266,109 @@
     }
   </style>
   <style>@view-transition { navigation: auto; }</style>
-  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+
+  <!-- Structured data: organization, website and FAQ (helps Google rich results and AI answer engines) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.fomology.xyz/#organization",
+        "name": "Fomology",
+        "url": "https://www.fomology.xyz/",
+        "logo": "https://www.fomology.xyz/assets/logo.png",
+        "image": "https://www.fomology.xyz/assets/og-image.jpg",
+        "description": "Fomology is an educational platform for discovering early Web3 protocols and incentive programs through structured, participation-based research and ecosystem insights.",
+        "sameAs": [
+          "https://x.com/FomologyHQ",
+          "https://discord.gg/cjfzMt9crx",
+          "https://linktr.ee/Fomology"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.fomology.xyz/#website",
+        "url": "https://www.fomology.xyz/",
+        "name": "Fomology",
+        "description": "Discover early Web3 protocols and incentive programs through structured, participation-based research.",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://www.fomology.xyz/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.fomology.xyz/#faq",
+        "isPartOf": { "@id": "https://www.fomology.xyz/#website" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a crypto airdrop?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A crypto airdrop is a distribution of free tokens or coins to wallet addresses. Projects use airdrops to increase awareness, reward early users, or distribute governance rights. Think of it as free samples in the crypto world."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are airdrops really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, legitimate airdrops are completely free. You should NEVER pay to participate in an airdrop. However, you may need to pay small gas fees when claiming tokens or completing on-chain tasks. Any airdrop requiring payment upfront is likely a scam."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Fomology make money?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fomology may earn referral commissions when you sign up for airdrops through our links. This doesn't cost you anything extra and helps us continue providing free research and resources. We only recommend airdrops we genuinely believe have value."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need technical knowledge to participate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No! Most airdrops we feature are beginner-friendly. We provide step-by-step guides for each opportunity. Basic tasks usually include signing up, connecting a wallet, or simple social media actions. Check our Crypto Basics guide if you're completely new."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know if an airdrop is legitimate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We thoroughly research every airdrop before featuring it. Red flags include: requests for private keys/seed phrases, requiring payment, unrealistic promises, poor website quality, and anonymous teams. Check our Airdrop Guide for detailed warning signs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When will I receive my airdrop tokens?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Distribution timelines vary by project. Some airdrops distribute immediately, while others may take weeks or months. Retroactive airdrops typically announce and distribute at the same time. Always check the project's official channels for distribution dates and claim periods."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
  </head>
  <body class="h-full">
   <div id="app-wrapper" class="w-full h-full overflow-auto" style="background-color: #111827;"><!-- Navigation -->
    <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-gray-900/80 border-b border-purple-500/30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
      <div class="flex justify-between items-center h-16">
-      <div class="flex items-center gap-3"><span class="orbitron text-2xl font-bold animated-text">Fomology</span>
+            <div class="flex items-center gap-3">
+<img src="/assets/logo-128.png" alt="Fomology logo" class="h-9 w-9 rounded-lg object-cover">
+<span class="orbitron text-2xl font-bold animated-text">Fomology</span>
       </div><!-- Desktop Menu -->
-      <div class="hidden md:flex items-center gap-6"><a href="#tasks" class="nav-link hover:text-purple-400 transition">Tasks</a> <a href="#about" class="nav-link hover:text-purple-400 transition">About</a> <a href="#faq" class="nav-link hover:text-purple-400 transition">FAQ</a>
+      <div class="hidden md:flex items-center gap-6"><a href="#tasks" class="nav-link hover:text-purple-400 transition">Tasks</a> <a href="#about" class="nav-link hover:text-purple-400 transition">About</a> <a href="#faq" class="nav-link hover:text-purple-400 transition">FAQ</a> <a href="/cwfomo/" class="nav-link hover:text-purple-400 transition">For Projects</a>
       </div><!-- Mobile Menu Button --> <button id="mobile-menu-button" class="md:hidden p-2">
        <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
        </svg></button>
      </div><!-- Mobile Menu -->
-     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" class="mobile-link block py-2 hover:text-purple-400 transition">Tasks</a> <a href="#about" class="mobile-link block py-2 hover:text-purple-400 transition">About</a> <a href="#faq" class="mobile-link block py-2 hover:text-purple-400 transition">FAQ</a>
+     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="#tasks" class="mobile-link block py-2 hover:text-purple-400 transition">Tasks</a> <a href="#about" class="mobile-link block py-2 hover:text-purple-400 transition">About</a> <a href="#faq" class="mobile-link block py-2 hover:text-purple-400 transition">FAQ</a> <a href="/cwfomo/" class="mobile-link block py-2 hover:text-purple-400 transition">For Projects</a>
      </div>
     </div>
    </nav><!-- Hero Section -->
@@ -471,7 +582,7 @@
         🤝
        </div>
        <h2 class="orbitron text-3xl md:text-4xl font-bold mb-4">Want to <span class="animated-text">Collaborate</span></h2>
-       <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">Partner with Fomology to get your project discovered by a growing community of crypto users actively exploring early airdrop and testnet opportunities</p><button onclick="window.open('https://www.fomology.xyz/cwfomo', '_blank')" class="btn-primary px-8 py-4 rounded-full text-lg font-medium"> Get in Touch </button>
+       <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">Partner with Fomology to get your project discovered by a growing community of crypto users actively exploring early airdrop and testnet opportunities</p><button onclick="window.open('/cwfomo/', '_blank')" class="btn-primary px-8 py-4 rounded-full text-lg font-medium"> Get in Touch </button>
       </div>
      </div>
     </div>
@@ -584,7 +695,12 @@
        <ul class="space-y-2 text-gray-400">
         <li><a href="#tasks" class="nav-link hover:text-purple-400 transition">Active Tasks</a></li>
         <li><a href="#hero" class="nav-link hover:text-purple-400 transition">About Us</a></li>
-        <li><a href="#faq" class="nav-link hover:text-purple-400 transition">FAQ</a></li>
+                <li>
+<a href="#faq" class="nav-link hover:text-purple-400 transition">FAQ</a>
+</li>
+        <li>
+<a href="/cwfomo/" class="nav-link hover:text-purple-400 transition">For Projects</a>
+</li>
        </ul>
       </div>
       <div>
@@ -2143,7 +2259,7 @@
       initializeApp();
     });
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c99035fe47879fe',t:'MTc3MDM2Mzc3MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+ 
 <!-- Convallax Modal -->
 <div id="convallax-modal" class="modal">
   <div class="modal-content">
