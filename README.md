@@ -80,7 +80,7 @@ The home page navigation links to the partner page as **For Projects** (header, 
 
 ## Task cards on the home page
 
-The home page shows 13 cards in `#tasks-container`, and the counter `#task-count` shows the same number. Cards at the time of writing (December 2026):
+The home page shows 14 cards in `#tasks-container`, and the counter `#task-count` shows the same number. Cards at the time of writing (December 2026):
 
 | Program | Status |
 |---|---|
@@ -96,9 +96,16 @@ The home page shows 13 cards in `#tasks-container`, and the counter `#task-count
 | Acurast | Active |
 | Convallax | Active testnet |
 | Raycash | Active |
+| Bixberry | Active |
 | Coming Soon… | Placeholder |
 
 Each card opens a modal with the guide. The modal markup lives at the end of `index.html`, one block per program, with the id `<program>-modal`.
+
+### FOMO Score
+
+Every active card shows a FOMO Score from 1 to 5 stars. The score shows how strong we judge the chance and the effort, not a promise of payment. The score appears on the card and at the top of the guide in the modal.
+
+To change a score, edit the `fomoScores` object in the script of `index.html`. Use a key that matches the modal id, for example `bixberry: 5`. Use steps of 0.5. A card without a score in that object shows no stars.
 
 ---
 

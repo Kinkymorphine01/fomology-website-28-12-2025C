@@ -444,7 +444,7 @@
     <div class="max-w-6xl mx-auto">
      <div class="text-center mb-12">
       <h2 class="orbitron text-4xl md:text-5xl font-bold mb-2">Latest Protocol <span class="animated-text">Opportunities</span></h2>
-      <p class="text-gray-300"><span id="task-count">13</span> participation opportunities</p>
+      <p class="text-gray-300"><span id="task-count">14</span> participation opportunities</p>
      </div>
      <div id="tasks-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"><!-- Task 1: EtherMail -->
       <div class="card rounded-lg p-4">
@@ -547,6 +547,16 @@
        <p class="text-gray-300 text-xs mb-3">Explore Raycash, a stablecoin-focused financial platform, and complete its signup, newsletter, and community tasks through Fomology.</p>
        <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">Stablecoins</span> <span class="text-yellow-400 text-xs font-bold">Early Access</span>
        </div><button onclick="openTaskModal('raycash')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
+      </div>
+
+      <!-- Task: Bixberry -->
+      <div class="card rounded-lg p-4" style="border-color: #FF4500; border-width: 2px;">
+       <div class="flex justify-between items-start mb-2">
+        <h3 class="orbitron text-lg font-bold text-purple-400">Bixberry</h3><span class="bg-green-500/20 text-green-400 px-2 py-1 rounded-full text-xs font-bold">Active</span>
+       </div>
+       <p class="text-gray-300 text-xs mb-3">Share idle internet bandwidth that helps AI assistants read real-time web information. Earn rewards for online availability and successful AI requests, plus a $3 reward per qualifying referral.</p>
+       <div class="flex items-center gap-2 mb-3"><span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">DePIN</span> <span class="text-yellow-400 text-xs font-bold">$3 Referral Reward</span>
+       </div><button onclick="openTaskModal('bixberry')" class="w-full py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Details</button>
       </div>
 
       <!-- Coming Soon Card -->
@@ -1949,6 +1959,33 @@
       }
     }
 
+    // FOMO SCORE
+    // Each program has a score from 1 to 5. The card and the modal show it as 5 stars.
+    const fomoScores = {
+      ethermail: 3.5,
+      denet: 4,
+      interlink: 4,
+      metaearth: 3.5,
+      silencio: 4.5,
+      bondex: 3,
+      immutablex: 3.5,
+      billions: 4,
+      acurast: 4.5,
+      convallax: 3,
+      raycash: 3.5,
+      bixberry: 5
+    };
+
+    function fomoScoreHTML(score, extraClass) {
+      const percent = Math.max(0, Math.min(100, (score / 5) * 100));
+      const extra = extraClass ? ' ' + extraClass : '';
+      return `<div class="fomo-score flex items-center gap-2${extra}" role="img" aria-label="Fomology score ${score} out of 5">
+        <span class="text-xs font-bold tracking-wider text-gray-400 uppercase">FOMO Score</span>
+        <span class="relative inline-block text-gray-600 text-sm leading-none tracking-tight" aria-hidden="true">★★★★★<span class="absolute top-0 left-0 overflow-hidden text-yellow-400" style="width:${percent}%">★★★★★</span></span>
+        <span class="text-yellow-400 text-xs font-bold" aria-hidden="true">${score.toFixed(1)}</span>
+      </div>`;
+    }
+
     // MODAL FUNCTIONS
     function openModal(modalId) {
       const modal = document.getElementById(modalId + '-modal');
@@ -2153,6 +2190,29 @@
     // DOM CONTENT LOADED - ATTACH ALL EVENT LISTENERS
     document.addEventListener('DOMContentLoaded', function() {
       
+      // === FOMO SCORES ON TASK CARDS ===
+      document.querySelectorAll('#tasks-container .card').forEach(card => {
+        const button = card.querySelector('button[onclick^="openTaskModal"]');
+        if (!button) return;
+        const match = button.getAttribute('onclick').match(/openTaskModal\('([^']+)'\)/);
+        if (!match || !(match[1] in fomoScores)) return;
+        button.insertAdjacentHTML('beforebegin', fomoScoreHTML(fomoScores[match[1]], 'mb-3'));
+      });
+
+      // === FOMO SCORES IN MODALS ===
+      Object.keys(fomoScores).forEach(id => {
+        const modal = document.getElementById(id + '-modal');
+        if (!modal) return;
+        const header = modal.querySelector('.modal-content > div');
+        if (!header) return;
+        const badge = header.querySelector('span');
+        if (badge) {
+          badge.insertAdjacentHTML('afterend', fomoScoreHTML(fomoScores[id], 'mt-2'));
+        } else {
+          header.insertAdjacentHTML('afterend', fomoScoreHTML(fomoScores[id], 'mb-6'));
+        }
+      });
+
       // === ROTATING FACTS ===
       const facts = document.querySelectorAll('.rotating-fact');
       let currentFact = 0;
@@ -2486,6 +2546,123 @@
       </section>
 
       <a href="https://www.raycash.xyz/r/2AZ2CE" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg">Start Raycash Signup →</a>
+    </div>
+  </div>
+</div>
+
+<!-- Bixberry Modal -->
+<div id="bixberry-modal" class="modal">
+  <div class="modal-content">
+    <div class="flex justify-between items-start mb-6">
+      <div>
+        <h2 class="orbitron text-3xl font-bold mb-2">Bixberry</h2>
+        <span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+      </div>
+      <button onclick="closeTaskModal('bixberry')" class="text-4xl hover:text-purple-400 transition" aria-label="Close Bixberry details">×</button>
+    </div>
+
+    <div class="space-y-6">
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Overview</h3>
+        <p class="text-gray-300">Bixberry is a people-powered connectivity network. It helps AI assistants reach real-time web information through the idle internet connections of its users. You share spare bandwidth from the Bixberry app and earn rewards for online availability and for successful AI requests. The app runs on Android, iOS and Windows. Access, rewards and device support are controlled by Bixberry and are not guaranteed by Fomology.</p>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">💡 Fomology Community Benefit</h3>
+        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+          <p class="text-gray-300 text-sm"><strong>$3 referral reward per qualifying signup.</strong> Members who join through the Fomology referral link can take part in the referral programme. The referred user must register with the referral link or code and reach 20 hours of online time before the referral qualifies.</p>
+          <p class="text-gray-300 text-sm mt-3">The $3 amount must be confirmed against the current offer shown in Fomology's Bixberry referral account. Offers can vary by account or region.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">📋 How to Participate</h3>
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="step-number">1</div>
+            <div>
+              <h5 class="font-bold mb-1">Register Through the Fomology Link</h5>
+              <p class="text-gray-300 text-sm">Open the referral link below and create your account. The referral must be applied now. You cannot add it to an existing account later.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">2</div>
+            <div>
+              <h5 class="font-bold mb-1">Download the App for Your Device</h5>
+              <p class="text-gray-300 text-sm">Install Bixberry on Android 9+, iOS 17+ or Windows 10+. A macOS version is listed as coming soon.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">3</div>
+            <div>
+              <h5 class="font-bold mb-1">Review Permissions Before You Start</h5>
+              <p class="text-gray-300 text-sm">Read the terms, the privacy information and the device permissions in the app. Allow only the permissions you accept.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">4</div>
+            <div>
+              <h5 class="font-bold mb-1">Stay Online and Share Bandwidth</h5>
+              <p class="text-gray-300 text-sm">Keep the app open and the device online so it can serve AI requests. Earnings depend on regional demand, connection quality and the number of real AI requests.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">5</div>
+            <div>
+              <h5 class="font-bold mb-1">Reach 20 Hours for the Referral</h5>
+              <p class="text-gray-300 text-sm">The person you refer must reach 20 hours of online time before your $3 referral reward qualifies.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="step-number">6</div>
+            <div>
+              <h5 class="font-bold mb-1">Redeem Your Rewards</h5>
+              <p class="text-gray-300 text-sm">Bixberry rewards are redeemed as gift cards. Direct cash withdrawal is not offered.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Participation Platforms</h3>
+        <div class="space-y-2 text-sm text-gray-300">
+          <p><strong class="text-white">Android:</strong> Android 9+</p>
+          <p><strong class="text-white">iOS:</strong> iOS 17+</p>
+          <p><strong class="text-white">Windows:</strong> Windows 10+</p>
+          <p><strong class="text-white">macOS:</strong> Coming soon</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="bg-yellow-900/20 border border-yellow-500/30 rounded-lg p-4">
+          <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important Information</h4>
+          <ul class="text-gray-300 text-sm space-y-2 list-disc pl-5">
+            <li>You must apply the referral details during account registration.</li>
+            <li>Existing accounts cannot add a referral later.</li>
+            <li>Only one device per network or IP address earns at the same time.</li>
+            <li>Earnings depend on regional demand, connection quality and actual AI requests.</li>
+            <li>Rewards are redeemed as gift cards, not as direct cash withdrawals.</li>
+            <li>Review the platform's terms, privacy information and device permissions before you take part.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Official Links</h3>
+        <div class="space-y-2 text-sm">
+          <p><a href="https://join.bixberry.com/YOLMO74DED" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Referral link →</a></p>
+          <p><a href="https://www.bixberry.com/" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Official website →</a></p>
+          <p><a href="https://www.bixberry.com/download/" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Download page →</a></p>
+          <p><a href="https://support.bixberry.com/hc/en-us/articles/30699829621788-How-do-referrals-work" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Referral guide →</a></p>
+        </div>
+      </section>
+
+      <a href="https://join.bixberry.com/YOLMO74DED" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg">Join Bixberry via Fomology →</a>
     </div>
   </div>
 </div>
