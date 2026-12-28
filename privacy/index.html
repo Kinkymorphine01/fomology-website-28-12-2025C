@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – DPDP Act &amp; Rules Compliance | Fomology</title>
+  <meta name="description" content="Fomology Privacy Policy: strict no-data-collection stance, 18+ only, DPDP Act 2023 and DPDP Rules 2025 disclosures, grievance officer and data rights.">
+  <link rel="canonical" href="https://www.fomology.xyz/privacy/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#111827">
+  <meta name="author" content="Fomology">
+  <meta property="og:title" content="Privacy Policy | Fomology">
+  <meta property="og:description" content="Fomology Privacy Policy: strict no-data-collection stance, 18+ only, DPDP Act 2023 and DPDP Rules 2025 disclosures, grievance officer and data rights.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.fomology.xyz/privacy/">
+  <meta property="og:site_name" content="Fomology">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.fomology.xyz/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fomology Privacy Policy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@FomologyHQ">
+  <meta name="twitter:title" content="Privacy Policy | Fomology">
+  <meta name="twitter:description" content="Fomology Privacy Policy: strict no-data-collection stance, 18+ only, DPDP Act 2023 and DPDP Rules 2025 disclosures, grievance officer and data rights.">
+  <meta name="twitter:image" content="https://www.fomology.xyz/assets/og-image.jpg">
+  <link rel="stylesheet" href="/assets/tailwind.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Inter:wght@300;400;600;700&amp;family=Monoton&amp;display=swap" rel="stylesheet">
+  <style>
+    html {
+      margin: 0;
+      padding: 0;
+      background-color: #111827;
+      height: 100%;
+    }
+    
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      background-color: #111827;
+      color: #ffffff;
+      height: 100%;
+    }
+    
+    .orbitron {
+      font-family: 'Orbitron', sans-serif;
+    }
+    
+    .animated-text {
+      background: linear-gradient(90deg, #8A2BE2, #FF1493, #8A2BE2);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradient 3s linear infinite;
+    }
+    
+    @keyframes gradient {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #FF4500, #FF1493);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255, 69, 0, 0.3);
+    }
+    
+    .card {
+      background: rgba(31, 41, 55, 0.8);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(138, 43, 226, 0.3);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0.1),
+        transparent
+      );
+      transition: left 0.6s ease;
+      pointer-events: none;
+    }
+    
+    .card:hover::before {
+      left: 100%;
+    }
+    
+    .card:hover {
+      border-color: rgba(138, 43, 226, 0.6);
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(138, 43, 226, 0.2);
+    }
+    
+    .card.inactive {
+      opacity: 0.7;
+      background: rgba(31, 41, 55, 0.5);
+    }
+    
+    .card.inactive:hover {
+      transform: translateY(-2px);
+    }
+    
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(5px);
+    }
+    
+    .modal-content {
+      background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+      margin: 5% auto;
+      padding: 30px;
+      border: 1px solid #8A2BE2;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 800px;
+      max-height: 80%;
+      overflow-y: auto;
+      animation: slideDown 0.3s ease;
+    }
+    
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .faq-answer.active {
+      max-height: 500px;
+    }
+    
+    .card {
+      margin: 0;
+    }
+    
+    .rotating-fact {
+      opacity: 0;
+      transition: opacity 0.5s ease;
+      display: none;
+    }
+    
+    .rotating-fact.active {
+      opacity: 1;
+      display: block;
+    }
+    
+    .hero-gradient {
+      background: radial-gradient(ellipse at top, rgba(138, 43, 226, 0.15), transparent),
+                  radial-gradient(ellipse at bottom, rgba(255, 69, 0, 0.15), transparent);
+    }
+    
+    .hover-glow {
+      text-shadow: 0 0 20px rgba(138, 43, 226, 0);
+      transition: text-shadow 0.3s ease;
+    }
+    
+    .hover-glow:hover {
+      text-shadow: 0 0 20px rgba(138, 43, 226, 0.6);
+    }
+    
+    #main-title {
+      line-height: 0.85;
+    }
+    
+    .step-number {
+      background: linear-gradient(135deg, #8A2BE2, #FF1493);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    
+    .inactive-badge {
+      background: #6B7280;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    
+    .vultisig-glow {
+      animation: vultisigPulse 2s ease-in-out infinite;
+    }
+    
+    @keyframes vultisigPulse {
+      0%, 100% {
+        box-shadow: 0 0 20px rgba(255, 69, 0, 0.5), 0 0 40px rgba(138, 43, 226, 0.3);
+        border-color: rgba(255, 69, 0, 0.6);
+      }
+      50% {
+        box-shadow: 0 0 35px rgba(255, 69, 0, 0.9), 0 0 70px rgba(138, 43, 226, 0.6);
+        border-color: rgba(138, 43, 226, 0.8);
+      }
+    }
+    
+    .coming-soon-badge {
+      background: #FFD700;
+      color: #000000;
+      animation: flashYellow 1.5s ease-in-out infinite;
+    }
+    
+    @keyframes flashYellow {
+      0%, 100% {
+        background: #FFD700;
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+      }
+      50% {
+        background: #FFA500;
+        box-shadow: 0 0 20px rgba(255, 215, 0, 1);
+      }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.fomology.xyz/privacy/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fomology.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Privacy Policy",
+          "item": "https://www.fomology.xyz/privacy/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.fomology.xyz/privacy/#webpage",
+      "url": "https://www.fomology.xyz/privacy/",
+      "name": "Privacy Policy – Fomology",
+      "description": "Fomology Privacy Policy: strict no-data-collection stance, 18+ only, DPDP Act 2023 and DPDP Rules 2025 disclosures, grievance officer and data rights.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Fomology",
+        "url": "https://www.fomology.xyz/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fomology",
+        "url": "https://www.fomology.xyz/"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Privacy Policy under the Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025"
+      }
+    }
+  ]
+}
+  </script>
+ </head>
+ <body class="h-full">
+  <div id="app-wrapper" class="w-full h-full overflow-auto" style="background-color: #111827;">
+   <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-gray-900/80 border-b border-purple-500/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex justify-between items-center h-16">
+            <a href="/" class="flex items-center gap-3" aria-label="Fomology home">
+<img src="/assets/logo-128.png" alt="Fomology logo" class="h-9 w-9 rounded-lg object-cover">
+<span class="orbitron text-2xl font-bold animated-text">Fomology</span>
+      </a><!-- Desktop Menu -->
+      <div class="hidden md:flex items-center gap-6"><a href="/" class="nav-link hover:text-purple-400 transition">Home</a> <a href="/#tasks" class="nav-link hover:text-purple-400 transition">Tasks</a> <a href="/#about" class="nav-link hover:text-purple-400 transition">About</a> <a href="/#faq" class="nav-link hover:text-purple-400 transition">FAQ</a> <a href="/cwfomo/" class="nav-link hover:text-purple-400 transition">For Projects</a>
+      </div><!-- Mobile Menu Button --> <button id="mobile-menu-button" class="md:hidden p-2">
+       <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div><!-- Mobile Menu -->
+     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="/" class="mobile-link block py-2 hover:text-purple-400 transition">Home</a> <a href="/#tasks" class="mobile-link block py-2 hover:text-purple-400 transition">Tasks</a> <a href="/#about" class="mobile-link block py-2 hover:text-purple-400 transition">About</a> <a href="/#faq" class="mobile-link block py-2 hover:text-purple-400 transition">FAQ</a> <a href="/cwfomo/" class="mobile-link block py-2 hover:text-purple-400 transition">For Projects</a>
+     </div>
+    </div>
+   </nav>
+   <main class="pt-32 pb-20 px-4">
+    <div class="max-w-4xl mx-auto">
+     <nav aria-label="Breadcrumb" class="mb-6">
+      <ol class="flex flex-wrap items-center gap-2 text-sm text-gray-400">
+       <li><a href="/" class="hover:text-purple-400 transition">Home</a></li>
+       <li aria-hidden="true">›</li>
+       <li><span class="text-gray-300" aria-current="page">Privacy Policy</span></li>
+      </ol>
+     </nav>
+     <article class="rounded-2xl p-8" style="background: linear-gradient(135deg, #1f2937 0%, #111827 100%); border: 1px solid rgba(138, 43, 226, 0.6); border-radius: 15px;">
+      <h1 class="orbitron text-3xl sm:text-4xl font-bold mb-3">Privacy Policy – Fomology</h1>
+      <p class="text-gray-400 text-sm mb-6"><strong>Last updated:</strong> 28 December 2026</p>
+      <p class="text-gray-300 mb-6">This Privacy Policy explains how Fomology ("Fomology", "we", "us", "our") handles information on <strong>www.fomology.xyz</strong>. It is a standalone notice. It follows the Digital Personal Data Protection Act, 2023 (DPDP Act) and the DPDP Rules, 2025 of India. You can read it on its own, without any other document.</p>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">1. Strict No-Collection Stance</h2>
+       <ul class="text-gray-300 space-y-2 ml-6 mb-3">
+        <li>• www.fomology.xyz does not require registration or account creation.</li>
+        <li>• The site does not connect to crypto wallets. We never ask for wallet private keys, seed phrases or wallet access.</li>
+        <li>• We do not collect, store, sell, rent or process personal data on this site. We do not collect KYC documents, identity proofs, phone numbers or payment details.</li>
+        <li>• The site has no sign-up forms, no checkout, no comments, no user profiles, no first-party cookies and no stored user profiles in your browser.</li>
+        <li>• The site has no analytics or advertising tracking scripts, such as Google Analytics or Meta Pixel. We do not track you across other websites and we do not use behavioural advertising.</li>
+       </ul>
+       <p class="text-gray-300">In short: Fomology is a read-only information site. You can use every guide and link without giving us any personal data.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">2. Automated Technical Processing by Hosting and Price Feeds</h2>
+       <p class="text-gray-300 mb-3">Like any website, the hosting provider and content delivery network (CDN) that deliver this site (currently Netlify), and the DNS provider, may momentarily process standard technical network data. This can include your IP address, browser and device type, HTTP request headers, the requested URL, the time of your visit and security logs.</p>
+       <p class="text-gray-300 mb-3">This processing happens only for technical delivery, site security, fraud prevention and DDoS protection, and to keep the site online. Fomology does not use this data to build user profiles, to identify you or for marketing.</p>
+       <p class="text-gray-300 mb-3">Public crypto market price feeds (currently the CoinGecko price widget; the site may also load CoinMarketCap feeds) load in a page to show public market prices. These third-party services may momentarily process standard network data, such as your IP address and request headers, to deliver the price data. The CoinGecko widget may keep a short-lived cache of public price data in your browser tab storage. It sets no cookies. Fomology does not receive personal data from these feeds, and we do not use them for tracking or advertising.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">3. Voluntary B2B and Direct Communications</h2>
+       <p class="text-gray-300 mb-3">If you or a Web3 project contacts Fomology on your own by email, X (Twitter) or Telegram, we receive the contact details you choose to share (for example your email address or social handle) and the content of your message.</p>
+       <p class="text-gray-300 mb-3">We use this information only to answer your inquiry and to discuss a possible partnership or listing. We do not sell or rent it, and we do not add you to marketing lists.</p>
+       <p class="text-gray-300 mb-3">We keep these messages only while needed to handle the inquiry and any follow-up, and we delete them when they are no longer needed. If a legal obligation requires us to keep a record, we delete it when that legal purpose ends.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">4. Strict 18+ Age Restriction</h2>
+       <p class="text-gray-300 mb-3">www.fomology.xyz is strictly intended for adults aged 18 years and older.</p>
+       <p class="text-gray-300 mb-3">We do not target minors. We do not knowingly collect personal data from anyone under 18. We do not run behavioural tracking or targeted advertising on anyone, including minors.</p>
+       <p class="text-gray-300 mb-3">If you believe that a minor has sent us personal data, write to <a href="mailto:fomologylabs@gmail.com" class="text-purple-300 underline hover:text-purple-400">fomologylabs@gmail.com</a> and we will erase it.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">5. Your Rights as a Data Principal</h2>
+       <p class="text-gray-300 mb-3">If you have contacted Fomology before and shared personal data with us, you have the right to:</p>
+       <ul class="text-gray-300 space-y-2 ml-6 mb-3">
+        <li>• ask for a summary of the personal data we hold about you and how we process it;</li>
+        <li>• ask us to correct, complete or update your data;</li>
+        <li>• ask us to erase your data permanently;</li>
+        <li>• withdraw any consent you gave, at any time;</li>
+        <li>• nominate another person to exercise these rights if you die or become unable to act, as the DPDP Act allows;</li>
+        <li>• complain to Fomology first, and then to the Data Protection Board of India.</li>
+       </ul>
+       <p class="text-gray-300 mb-3"><strong>How to make a request:</strong> email <a href="mailto:fomologylabs@gmail.com" class="text-purple-300 underline hover:text-purple-400">fomologylabs@gmail.com</a> from the same email address or handle you used before, with the subject "Privacy Request". We may ask for reasonable proof to confirm your identity, so we do not disclose data to the wrong person. We will answer within 90 days. There is no fee.</p>
+       <p class="text-gray-300">When we erase a record, it cannot be recovered.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">6. Grievance Redressal and Contact</h2>
+       <ul class="text-gray-300 space-y-2 ml-6 mb-3">
+        <li>• <strong>Contact Person / Grievance Officer:</strong> Chetan Yolmo (Founder, Fomology)</li>
+        <li>• <strong>Official Email:</strong> <a href="mailto:fomologylabs@gmail.com" class="text-purple-300 underline hover:text-purple-400">fomologylabs@gmail.com</a></li>
+        <li>• <strong>X (Twitter):</strong> <a href="https://x.com/FomologyHQ" target="_blank" rel="noopener noreferrer" class="text-purple-300 underline hover:text-purple-400">@FomologyHQ</a></li>
+        <li>• <strong>Telegram:</strong> <a href="https://t.me/kinkymorphine" target="_blank" rel="noopener noreferrer" class="text-purple-300 underline hover:text-purple-400">@kinkymorphine</a></li>
+       </ul>
+       <p class="text-gray-300 mb-3">We aim to resolve every grievance within 90 days of receipt.</p>
+       <p class="text-gray-300">If you are not satisfied with our answer, or your request is not resolved within the time allowed, you have the right to escalate the matter to the Data Protection Board of India (DPB), established under the DPDP Act.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">7. Independent Third-Party Platforms</h2>
+       <p class="text-gray-300">External Web3 protocols, quest platforms, exchanges, wallets and referral links shown on Fomology are independent services. They act as independent Data Fiduciaries under Section 8(5) of the DPDP Act. They decide their own purpose and means of processing, and their own privacy policies govern them. Fomology does not control them, does not receive your personal data from them, and is not responsible for their privacy practices. Read their privacy policies before you share any data, connect a wallet or take part in a task.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">8. No Sale or Sharing of Data</h2>
+       <p class="text-gray-300">We do not sell, rent, trade or share personal data with listed projects, advertisers or data brokers.</p>
+      </section>
+
+      <section class="mb-8">
+       <h2 class="orbitron text-2xl font-bold mb-3 text-purple-400">9. Changes to This Policy</h2>
+       <p class="text-gray-300">We may update this Privacy Policy to reflect changes in law, the site or our practices. The "Last updated" date shows when the policy changed. If we begin any new processing of personal data, we will update this policy before that processing starts. Continued use of the website after an update means you accept the revised policy.</p>
+      </section>
+
+      <p class="text-gray-300 text-sm">See also our <a href="/#terms" class="text-purple-300 underline hover:text-purple-400">Terms &amp; Conditions</a> and the <a href="/guides/" class="text-purple-300 underline hover:text-purple-400">Fomology guides</a>.</p>
+     </article>
+    </div>
+   </main>
+   <footer class="bg-gray-900/80 border-t border-purple-500/30 py-12 px-4">
+    <div class="max-w-6xl mx-auto">
+     <div class="grid md:grid-cols-4 gap-8 mb-8">
+      <div>
+       <div class="flex items-center gap-2 mb-4"><span class="orbitron text-xl font-bold animated-text">Fomology</span>
+       </div>
+       <p class="text-gray-400 text-sm">Your trusted source for crypto airdrop opportunities and education.</p>
+      </div>
+      <div>
+       <h4 class="font-bold mb-4">Quick Links</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="/#tasks" class="nav-link hover:text-purple-400 transition">Active Tasks</a></li>
+        <li><a href="/#hero" class="nav-link hover:text-purple-400 transition">About Us</a></li>
+                <li>
+<a href="/#faq" class="nav-link hover:text-purple-400 transition">FAQ</a>
+</li>
+        <li>
+<a href="/cwfomo/" class="nav-link hover:text-purple-400 transition">For Projects</a>
+</li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-bold mb-4">Resources</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="/#airdrop-guide" class="footer-resource-link hover:text-purple-400 transition">Airdrop Guide</a></li>
+        <li><a href="/#crypto-basics" class="footer-resource-link hover:text-purple-400 transition">Crypto Basics</a></li>
+        <li><a href="/#security-tips" class="footer-resource-link hover:text-purple-400 transition">Security Tips</a></li>
+        <li><a href="/#terms" class="footer-resource-link hover:text-purple-400 transition">Terms &amp; Conditions</a></li>
+        <li><a href="/privacy/" class="footer-resource-link hover:text-purple-400 transition">Privacy Policy</a></li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-bold mb-4">Community</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Linktree</a></li>
+        <li><a href="https://x.com/FomologyHQ" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Twitter</a></li>
+        <li><a href="https://discord.com/invite/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Discord</a></li>
+       </ul>
+      </div>
+     </div>
+     <div class="border-t border-gray-800 pt-8 text-center">
+      <p id="footer-copyright" class="text-gray-400">© 2025–2026 Fomology. All rights reserved. | <span class="text-xs">Not financial advice. Always do your own research.</span></p>
+     </div>
+    </div>
+   </footer>
+   </div>
+  <script>
+    // MOBILE MENU
+    function toggleMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      if (!mobileMenu || !menuIcon) return;
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
+      }
+    }
+
+    // FAQ TOGGLE
+    function toggleFAQ(faqId) {
+      const answer = document.getElementById(faqId + '-answer');
+      const icon = document.getElementById(faqId + '-icon');
+      if (answer && icon) {
+        if (answer.classList.contains('active')) {
+          answer.classList.remove('active');
+          answer.style.maxHeight = null;
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          document.querySelectorAll('.faq-answer').forEach(faq => {
+            faq.classList.remove('active');
+            faq.style.maxHeight = null;
+          });
+          document.querySelectorAll('[id$="-icon"]').forEach(iconEl => {
+            iconEl.style.transform = 'rotate(0deg)';
+          });
+          answer.classList.add('active');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+          icon.style.transform = 'rotate(180deg)';
+        }
+      }
+    }
+
+    // COPY REFERRAL LINK OR CODE
+    function copyValue(text, button) {
+      const oldLabel = button.textContent;
+      const done = () => {
+        button.textContent = 'Copied!';
+        setTimeout(() => { button.textContent = oldLabel; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+    function fallbackCopy(text, done) {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(area);
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      if (mobileMenuButton) mobileMenuButton.addEventListener('click', toggleMobileMenu);
+    });
+  </script>
+ </body>
+</html>

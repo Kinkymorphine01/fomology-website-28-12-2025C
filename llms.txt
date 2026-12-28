@@ -19,6 +19,7 @@
 - [Raycash Guide](https://www.fomology.xyz/raycash/): stablecoin financial platform. Signup, newsletter, X tasks and community steps.
 - [Bixberry Guide](https://www.fomology.xyz/bixberry/): share idle bandwidth with AI assistants and learn how the $3 referral reward works.
 - [Teneo Protocol Guide](https://www.fomology.xyz/teneo/): Pre-TGE Epoch. Run Beacon, use referral code 2V7EK8YZ and understand Fragments.
+- [Privacy Policy](https://www.fomology.xyz/privacy/): standalone DPDP Act 2023 and DPDP Rules 2025 privacy notice. No data collection, no cookies, no analytics, 18+ only, data rights and grievance officer contact (Chetan Yolmo, fomologylabs@gmail.com).
 - [Partner With Fomology](https://www.fomology.xyz/cwfomo/): visibility packages for Web3 projects — Starter Visibility ($199, 7 days), Growth Campaign ($349, 14 days) and Ecosystem Spotlight ($599, 30 days).
 
 ## Key facts
@@ -28,10 +29,14 @@
 - Fomology may earn referral commissions from links on the site. This costs users nothing extra.
 - Legitimate airdrops never require payment to participate. Fomology never asks for private keys or seed phrases.
 - No user data is collected, processed or shared with listed projects.
+- The site is strictly for adults aged 18 years and older.
+- Grievance Officer: Chetan Yolmo (Founder, Fomology), fomologylabs@gmail.com.
 - Partner payments are accepted in USDT, USDC and other USD-equivalent cryptocurrencies.
 
 ## Contact
 
 - X / Twitter: https://x.com/FomologyHQ
+- Telegram: https://t.me/kinkymorphine
+- Email: fomologylabs@gmail.com
 - Discord: https://discord.gg/cjfzMt9crx
 - Linktree: https://linktr.ee/Fomology

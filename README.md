@@ -135,6 +135,8 @@ The same prices appear in the page description, in the `OfferCatalog` structured
 ├── index.html                 Home page
 ├── cwfomo/
 │   └── index.html             Partner page
+├── privacy/
+│   └── index.html             Standalone Privacy Policy (DPDP Act 2023 / DPDP Rules 2025)
 ├── assets/
 │   ├── tailwind.css           Compiled Tailwind (commit this file)
 │   ├── logo.png               Logo, 512 x 512
@@ -307,10 +309,12 @@ The project is run independently. No fund, exchange or sponsor chooses the listi
 - **Udyam Registration** — Fomology is registered under the Udyam scheme of the Ministry of Micro, Small and Medium Enterprises, Government of India. Registration number: `UDYAM-WB-18-0173937`.
 - **Listing policy** — programs are listed only after review. A listing is not an endorsement, and no package promises a token, a price or a user count.
 - **Advertising** — partner placements are marked as partner content. Referral links are disclosed in the FAQ under "How does Fomology make money?".
-- **User data** — the site has no login, no checkout, no cookie banner and no advertising tag. Every application and payment starts in Discord. Two scripts load from other sites: the Google font and the CoinGecko price widget. Netlify adds its own page-speed script at the host.
+- **Privacy (DPDP Act 2023 and DPDP Rules 2025)** — the standalone notice is at `/privacy/` and is linked in the footer next to Terms & Conditions on every page. The site has no login, no sign-up form, no wallet connection, no cookies, no local storage, no analytics tag and no advertising tag. The only third-party script is the CoinGecko price widget (public market prices). Netlify adds its own page-speed script at the host. The site is strictly 18+.
+- **Grievance Officer** — Chetan Yolmo (Founder, Fomology), fomologylabs@gmail.com. Data access, correction and erasure requests are answered within 90 days. Unresolved grievances can go to the Data Protection Board of India.
+- **Partner contact** — the partner page lists X (@FomologyHQ), Telegram (@kinkymorphine) and email (fomologylabs@gmail.com) with a one-line privacy note. No on-site form collects data.
 - **Risk notice** — the footer of both pages states: *Not financial advice. Always do your own research.*
 
-For compliance questions, contact the owner through Discord.
+For compliance or privacy questions, email fomologylabs@gmail.com.
 
 ---
 
