@@ -70,9 +70,11 @@ Most early Web3 programs are hard to find and hard to judge. Announcements are s
 | Page | File | Purpose |
 |---|---|---|
 | Home | `index.html` | Hero, why Fomology, active task cards, FAQ, footer |
+| Guides | `guides/index.html` | List of every protocol guide |
+| Guide pages | `<program>/index.html` | One page per active card at the site root (`/<program>/`): breadcrumb, guide, referral link and code, FAQ, related guides |
 | Partner | `cwfomo/index.html` | Partner pitch, three packages, why campaign managers choose Fomology, FAQ, contact |
 
-Both pages are one file each: HTML, a link to one compiled CSS file, and inline JavaScript for the menus, pop-ups, smooth scroll and FAQ. There is no framework and no server-side code.
+Each page is one HTML file, a link to one compiled CSS file, and inline JavaScript for the menus, pop-ups, copy buttons, FAQ and smooth scroll. There is no framework and no server-side code.
 
 The home page navigation links to the partner page as **For Projects** (header, phone menu and footer). On the partner page, **For Projects** jumps to the pricing section, and **Home** returns to the main page.
 
@@ -80,7 +82,7 @@ The home page navigation links to the partner page as **For Projects** (header, 
 
 ## Task cards on the home page
 
-The home page shows 14 cards in `#tasks-container`, and the counter `#task-count` shows the same number. Cards at the time of writing (December 2026):
+The home page shows 15 cards in `#tasks-container`, and the counter `#task-count` shows the same number. Cards at the time of writing (December 2026):
 
 | Program | Status |
 |---|---|
@@ -97,15 +99,16 @@ The home page shows 14 cards in `#tasks-container`, and the counter `#task-count
 | Convallax | Active testnet |
 | Raycash | Active |
 | Bixberry | Active |
+| Teneo Protocol | Active |
 | Coming Soon… | Placeholder |
 
-Each card opens a modal with the guide. The modal markup lives at the end of `index.html`, one block per program, with the id `<program>-modal`.
+Each active card has a **View Details** link that opens its own guide page at `/<program>/` (for example `/ethermail/`). The same guide content also stays in a modal in `index.html`, one block per program, with the id `<program>-modal`. The inactive card and the Coming Soon card stay disabled.
 
 ### FOMO Score
 
-Every active card shows a FOMO Score from 1 to 5 stars. The score shows how strong we judge the chance and the effort, not a promise of payment. The score appears on the card and at the top of the guide in the modal.
+Every active card shows a FOMO Score from 1 to 5 stars. The score shows how strong we judge the chance and the effort, not a promise of payment. The score appears on the card and at the top of its guide page.
 
-To change a score, edit the `fomoScores` object in the script of `index.html`. Use a key that matches the modal id, for example `bixberry: 5`. Use steps of 0.5. A card without a score in that object shows no stars.
+To change a score, edit the `fomoScores` object in the script of `index.html`. Use a key that matches the card `data-task` value and the modal id, for example `bixberry: 5`. Use steps of 0.5. A card without a score in that object shows no stars.
 
 ---
 
@@ -200,7 +203,7 @@ printf '@tailwind base;\n@tailwind components;\n@tailwind utilities;\n' > /tmp/i
 npx --yes tailwindcss@3.4.17 \
   -i /tmp/input.css \
   -o assets/tailwind.css \
-  --content "./index.html,./cwfomo/index.html" \
+  --content "./index.html,./cwfomo/index.html,./guides/index.html,./*/index.html" \
   --minify
 ```
 
@@ -216,11 +219,12 @@ Rules:
 ## Add a task card each month
 
 1. Copy one existing card block inside `#tasks-container` in `index.html`.
-2. Change the program name, the tagline, the status label and the `onclick` target.
-3. Add a matching pop-up block at the end of `index.html` with the id `<program>-modal`, and copy the style of an existing one.
-4. Increase `#task-count` by one so the number matches the cards.
-5. If you changed or added a class name, rebuild the CSS with the command above.
-6. Open the page, click the new card, close the pop-up, and check the browser console for errors.
+2. Change the program name, the tagline, the status label, the `data-task` value and the `href` (`/<program>/`). Add its score to the `fomoScores` object.
+3. Copy an existing guide folder at the repository root (for example `ethermail/index.html`) to `<program>/index.html` and replace its content, title, description, canonical link, JSON-LD and FAQ. Add the new URL to `guides/index.html`, `sitemap.xml` and `llms.txt`.
+4. Add a matching pop-up block at the end of `index.html` with the id `<program>-modal`, and copy the style of an existing one.
+5. Increase `#task-count` by one so the number matches the cards.
+6. If you changed or added a class name, rebuild the CSS with the command above.
+7. Open the page, click the new card, check the guide page, and check the browser console for errors.
 
 Do not change the grid, the section order or the header and footer.
 
@@ -239,6 +243,9 @@ Live address rules:
 - `/` returns 200.
 - `/cwfomo` redirects with 301 to `/cwfomo/`.
 - Because of that redirect, every canonical link, sitemap entry, `og:url` and structured-data `@id` uses `/cwfomo/` with the trailing slash.
+- Each guide is a real file at `<slug>/index.html`, so `/<slug>/` returns 200 with no rewrite and no SPA fallback. Unknown paths still return 404. Do not add a `/* /index.html 200` rule.
+- `/<slug>` (no trailing slash) redirects with 301 to `/<slug>/`, the same as `/cwfomo`.
+- All guide canonicals, sitemap entries and internal links use the trailing slash.
 
 After a deploy, check the live page, not only the local copy: open `https://www.fomology.xyz/`, click **For Projects**, and confirm the partner page and its prices load.
 
@@ -249,15 +256,17 @@ After a deploy, check the live page, not only the local copy: open `https://www.
 | File | What it does |
 |---|---|
 | `robots.txt` | Allows normal and AI crawlers, points to the sitemap |
-| `sitemap.xml` | Lists `/` and `/cwfomo/` with a last-updated date |
-| `llms.txt` | Markdown summary of the site for AI assistants |
+| `sitemap.xml` | Lists `/`, `/guides/`, every guide page (`/<slug>/`) and `/cwfomo/` with a last-updated date |
+| `llms.txt` | Markdown summary of the site for AI assistants, with the guide links |
 | `site.webmanifest` | Name, colours and icons for installed use |
 | `favicon.ico`, `assets/favicon-*.png`, `assets/apple-touch-icon.png` | Icons for browsers, phones and tabs |
 | `assets/og-image.jpg` | Image shown when a page is shared (1200 x 630) |
 
-Both pages carry a canonical link, robots meta, Open Graph and Twitter card tags, theme colour, and JSON-LD structured data:
+Every page carries a canonical link, robots meta, Open Graph and Twitter card tags, theme colour, and JSON-LD structured data:
 
 - Home: `Organization`, `WebSite`, `FAQPage` (6 questions).
+- Guides index: `BreadcrumbList`, `CollectionPage` with an `ItemList` of the guides.
+- Guide pages: `BreadcrumbList`, `HowTo` (the steps), `FAQPage` (4 questions).
 - Partner: `Service` with an `OfferCatalog` of the three packages, `FAQPage`, `BreadcrumbList`.
 
 Keep the text of the structured data equal to the visible text. Search engines treat a mismatch as spam.

@@ -4,13 +4,27 @@
 
 ## Pages
 
-- [Home](https://www.fomology.xyz/): live protocol opportunities with step-by-step participation details, an explanations section (airdrop guide, crypto basics, security tips), exchange links and FAQs.
+- [Home](https://www.fomology.xyz/): live protocol opportunities with short summaries, an explanations section (airdrop guide, crypto basics, security tips), exchange links and FAQs.
+- [Guides](https://www.fomology.xyz/guides/): every protocol guide in one place. Each guide has step-by-step tasks, the referral link, official links and an FAQ.
+- [EtherMail Guide](https://www.fomology.xyz/ethermail/): Web3 email protocol. Enter your email, connect a wallet and complete the participation tasks.
+- [DeNet Guide](https://www.fomology.xyz/denet/): decentralized storage. Sign in with email, Google or X and complete the early node tasks.
+- [Interlink Labs Guide](https://www.fomology.xyz/interlink/): mobile participation every 4 hours until launch. Community code 377420.
+- [Meta Earth Guide](https://www.fomology.xyz/metaearth/): verify your ME ID and join daily Layer-1 participation.
+- [Silencio Guide](https://www.fomology.xyz/silencio/): mobile real-world data contribution. Enroll directly in the app with referral code aVSc3.
+- [Bondex Guide](https://www.fomology.xyz/bondex/): streak-based participation. Complete your profile, connect a wallet and return daily.
+- [Billions Network Guide](https://www.fomology.xyz/billions/): identity-focused platform. Email, phone and KYC verification decide Power eligibility.
+- [Immutable X Guide](https://www.fomology.xyz/immutablex/): Layer-2 NFT and gaming ecosystem. Connect a wallet and explore tasks for free.
+- [Convallax Guide](https://www.fomology.xyz/convallax/): options layer for prediction markets. Test on Polygon Amoy with free test USDC.
+- [Acurast Guide](https://www.fomology.xyz/acurast/): decentralized cloud compute. Set up a spare smartphone as a node and keep it online.
+- [Raycash Guide](https://www.fomology.xyz/raycash/): stablecoin financial platform. Signup, newsletter, X tasks and community steps.
+- [Bixberry Guide](https://www.fomology.xyz/bixberry/): share idle bandwidth with AI assistants and learn how the $3 referral reward works.
+- [Teneo Protocol Guide](https://www.fomology.xyz/teneo/): Pre-TGE Epoch. Run Beacon, use referral code 2V7EK8YZ and understand Fragments.
 - [Partner With Fomology](https://www.fomology.xyz/cwfomo/): visibility packages for Web3 projects — Starter Visibility ($199, 7 days), Growth Campaign ($349, 14 days) and Ecosystem Spotlight ($599, 30 days).
 
 ## Key facts
 
-- Opportunity cards on the homepage are updated periodically (roughly monthly) with new protocols.
-- Listings are research-based and educational; Fomology does not guarantee token outcomes, participation or financial results.
+- Opportunity cards on the homepage link to one guide page for each protocol.
+- Each guide is research-based and educational; Fomology does not guarantee token outcomes, participation or financial results.
 - Fomology may earn referral commissions from links on the site. This costs users nothing extra.
 - Legitimate airdrops never require payment to participate. Fomology never asks for private keys or seed phrases.
 - No user data is collected, processed or shared with listed projects.

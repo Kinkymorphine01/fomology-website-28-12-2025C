@@ -1,0 +1,1369 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teneo Protocol Guide &amp; Rewards – Step-by-Step Tasks | Fomology</title>
+  <meta name="description" content="Teneo Protocol guide: join the Pre-TGE Epoch, run Beacon, use referral code 2V7EK8YZ and understand Fragments. Steps and FAQ.">
+  <link rel="canonical" href="https://www.fomology.xyz/teneo/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#111827">
+  <meta name="author" content="Fomology">
+  <meta property="og:title" content="Teneo Protocol Guide &amp; Rewards – Step-by-Step Tasks | Fomology">
+  <meta property="og:description" content="Teneo Protocol guide: join the Pre-TGE Epoch, run Beacon, use referral code 2V7EK8YZ and understand Fragments. Steps and FAQ.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.fomology.xyz/teneo/">
+  <meta property="og:site_name" content="Fomology">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.fomology.xyz/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Teneo Protocol guide on Fomology – step-by-step tasks and rewards">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@FomologyHQ">
+  <meta name="twitter:title" content="Teneo Protocol Guide &amp; Rewards – Step-by-Step Tasks | Fomology">
+  <meta name="twitter:description" content="Teneo Protocol guide: join the Pre-TGE Epoch, run Beacon, use referral code 2V7EK8YZ and understand Fragments. Steps and FAQ.">
+  <meta name="twitter:image" content="https://www.fomology.xyz/assets/og-image.jpg">
+  <link rel="stylesheet" href="/assets/tailwind.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Inter:wght@300;400;600;700&amp;family=Monoton&amp;display=swap" rel="stylesheet">
+  <style>
+    html {
+      margin: 0;
+      padding: 0;
+      background-color: #111827;
+      height: 100%;
+    }
+    
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      background-color: #111827;
+      color: #ffffff;
+      height: 100%;
+    }
+    
+    .orbitron {
+      font-family: 'Orbitron', sans-serif;
+    }
+    
+    .animated-text {
+      background: linear-gradient(90deg, #8A2BE2, #FF1493, #8A2BE2);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradient 3s linear infinite;
+    }
+    
+    @keyframes gradient {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #FF4500, #FF1493);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255, 69, 0, 0.3);
+    }
+    
+    .card {
+      background: rgba(31, 41, 55, 0.8);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(138, 43, 226, 0.3);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0.1),
+        transparent
+      );
+      transition: left 0.6s ease;
+      pointer-events: none;
+    }
+    
+    .card:hover::before {
+      left: 100%;
+    }
+    
+    .card:hover {
+      border-color: rgba(138, 43, 226, 0.6);
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(138, 43, 226, 0.2);
+    }
+    
+    .card.inactive {
+      opacity: 0.7;
+      background: rgba(31, 41, 55, 0.5);
+    }
+    
+    .card.inactive:hover {
+      transform: translateY(-2px);
+    }
+    
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(5px);
+    }
+    
+    .modal-content {
+      background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+      margin: 5% auto;
+      padding: 30px;
+      border: 1px solid #8A2BE2;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 800px;
+      max-height: 80%;
+      overflow-y: auto;
+      animation: slideDown 0.3s ease;
+    }
+    
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .faq-answer.active {
+      max-height: 500px;
+    }
+    
+    .card {
+      margin: 0;
+    }
+    
+    .rotating-fact {
+      opacity: 0;
+      transition: opacity 0.5s ease;
+      display: none;
+    }
+    
+    .rotating-fact.active {
+      opacity: 1;
+      display: block;
+    }
+    
+    .hero-gradient {
+      background: radial-gradient(ellipse at top, rgba(138, 43, 226, 0.15), transparent),
+                  radial-gradient(ellipse at bottom, rgba(255, 69, 0, 0.15), transparent);
+    }
+    
+    .hover-glow {
+      text-shadow: 0 0 20px rgba(138, 43, 226, 0);
+      transition: text-shadow 0.3s ease;
+    }
+    
+    .hover-glow:hover {
+      text-shadow: 0 0 20px rgba(138, 43, 226, 0.6);
+    }
+    
+    #main-title {
+      line-height: 0.85;
+    }
+    
+    .step-number {
+      background: linear-gradient(135deg, #8A2BE2, #FF1493);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    
+    .inactive-badge {
+      background: #6B7280;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    
+    .vultisig-glow {
+      animation: vultisigPulse 2s ease-in-out infinite;
+    }
+    
+    @keyframes vultisigPulse {
+      0%, 100% {
+        box-shadow: 0 0 20px rgba(255, 69, 0, 0.5), 0 0 40px rgba(138, 43, 226, 0.3);
+        border-color: rgba(255, 69, 0, 0.6);
+      }
+      50% {
+        box-shadow: 0 0 35px rgba(255, 69, 0, 0.9), 0 0 70px rgba(138, 43, 226, 0.6);
+        border-color: rgba(138, 43, 226, 0.8);
+      }
+    }
+    
+    .coming-soon-badge {
+      background: #FFD700;
+      color: #000000;
+      animation: flashYellow 1.5s ease-in-out infinite;
+    }
+    
+    @keyframes flashYellow {
+      0%, 100% {
+        background: #FFD700;
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+      }
+      50% {
+        background: #FFA500;
+        box-shadow: 0 0 20px rgba(255, 215, 0, 1);
+      }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.fomology.xyz/teneo/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fomology.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://www.fomology.xyz/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Teneo Protocol",
+          "item": "https://www.fomology.xyz/teneo/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.fomology.xyz/teneo/#howto",
+      "name": "How to participate in Teneo Protocol",
+      "description": "Share unused bandwidth through the Beacon app and help AI agents reach live web data. The Pre-TGE Epoch is open to new users after the 11 December 2026 snapshot.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Use the link below. It opens the signup page of the Expedition Hub, which is Teneo's account and progress dashboard.",
+          "name": "Open the Fomology Referral Link"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Enter your email address, choose a password twice, and accept the Terms of Service and the Privacy Policy.",
+          "name": "Create Your Account"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "The form has a field called \"Referral Code (optional)\". The Fomology link normally fills it with 2V7EK8YZ. If the field is empty, type the code yourself. The Hub keeps the code and applies it when your account is created. Do not open a second account to fix a missing code.",
+          "name": "Check the Referral Code"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "text": "Open the message from Teneo and follow the link. Check your spam folder if the message does not arrive.",
+          "name": "Confirm Your Email"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "text": "The Hub at hub.teneo.pro shows your Fragments, your Epoch 1 snapshot, your nodes, quests and Crew.",
+          "name": "Log In to the Expedition Hub"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "text": "Teneo asks for an EVM-compatible wallet and your X account. These links help Teneo check that you are a real person. Use a wallet you control, and keep the seed phrase offline.",
+          "name": "Link a Wallet and Your X Account"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "text": "Get the app only from teneo-protocol.ai/beacon or the links in this card. Do not use copies from chat groups.",
+          "name": "Download Beacon from Teneo"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "text": "Use the same email and password as in the Hub. A different account starts a separate record.",
+          "name": "Log In with the Same Account"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 9,
+          "text": "Beacon shares bandwidth only after you agree. Read the consent text first.",
+          "name": "Accept the Consent Screen"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 10,
+          "text": "Teneo asks for at least 72 hours of Beacon uptime to be eligible. Keep the device on and online on a home or mobile connection. You can pause or quit at any time.",
+          "name": "Keep Beacon Running"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 11,
+          "text": "Your Fragment balance and activity appear in the Beacon app and in the Expedition Hub. Open the Hub for quests, boosts and referrals.",
+          "name": "Check Your Progress"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.fomology.xyz/teneo/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Teneo Protocol?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Teneo Protocol is a community-powered data network. It gives AI agents live access to the open web through home internet connections. You run the Beacon app and share unused bandwidth with your consent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I join the Teneo Pre-TGE Epoch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the Fomology referral link, create an account, confirm your email, link a wallet and X account, download Beacon from the official page and log in with the same account. Accept the consent screen and keep Beacon running."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Teneo referral code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The referral code is 2V7EK8YZ. The Fomology link normally fills the field for you. The Hub keeps the code and applies it when your account is created."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are Teneo Fragments tokens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Fragments are the reward unit of the Pre-TGE Epoch. They cannot be traded or transferred, and no reward amount, rate or claim date is fixed."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+ </head>
+ <body class="h-full">
+  <div id="app-wrapper" class="w-full h-full overflow-auto" style="background-color: #111827;">
+   <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-gray-900/80 border-b border-purple-500/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex justify-between items-center h-16">
+            <a href="/" class="flex items-center gap-3" aria-label="Fomology home">
+<img src="/assets/logo-128.png" alt="Fomology logo" class="h-9 w-9 rounded-lg object-cover">
+<span class="orbitron text-2xl font-bold animated-text">Fomology</span>
+      </a><!-- Desktop Menu -->
+      <div class="hidden md:flex items-center gap-6"><a href="/#tasks" class="nav-link hover:text-purple-400 transition">Tasks</a> <a href="/#about" class="nav-link hover:text-purple-400 transition">About</a> <a href="/#faq" class="nav-link hover:text-purple-400 transition">FAQ</a> <a href="/cwfomo/" class="nav-link hover:text-purple-400 transition">For Projects</a>
+      </div><!-- Mobile Menu Button --> <button id="mobile-menu-button" class="md:hidden p-2">
+       <svg id="mobile-menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div><!-- Mobile Menu -->
+     <div id="mobile-menu" class="hidden md:hidden pb-4"><a href="/#tasks" class="mobile-link block py-2 hover:text-purple-400 transition">Tasks</a> <a href="/#about" class="mobile-link block py-2 hover:text-purple-400 transition">About</a> <a href="/#faq" class="mobile-link block py-2 hover:text-purple-400 transition">FAQ</a> <a href="/cwfomo/" class="mobile-link block py-2 hover:text-purple-400 transition">For Projects</a>
+     </div>
+    </div>
+   </nav>
+   <main class="pt-32 pb-20 px-4">
+    <div class="max-w-4xl mx-auto">
+     <nav aria-label="Breadcrumb" class="mb-6">
+      <ol class="flex flex-wrap items-center gap-2 text-sm text-gray-400">
+      <li><a href="/" class="hover:text-purple-400 transition">Home</a></li>
+      
+      <li aria-hidden="true">›</li>
+      <li><a href="/guides/" class="hover:text-purple-400 transition">Guides</a></li>
+      
+      <li aria-hidden="true">›</li>
+      <li><span class="text-gray-300" aria-current="page">Teneo Protocol</span></li>
+      </ol>
+    </nav>
+     <article class="rounded-2xl p-8" style="background: linear-gradient(135deg, #1f2937 0%, #111827 100%); border: 1px solid rgba(138, 43, 226, 0.6); border-radius: 15px;">
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+       <span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+       <span class="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-full text-xs font-medium">DePIN</span> <span class="text-yellow-400 text-xs font-bold">Pre-TGE Epoch</span>
+      </div>
+      <h1 class="orbitron text-3xl sm:text-4xl font-bold mb-3">Teneo Protocol Guide &amp; Rewards – Step-by-Step Tasks</h1>
+      <div class="mb-6"><div class="fomo-score flex items-center gap-2" role="img" aria-label="Fomology score 4 out of 5">
+          <span class="text-xs font-bold tracking-wider text-gray-400 uppercase">FOMO Score</span>
+          <span class="relative inline-block text-gray-600 text-sm leading-none tracking-tight" aria-hidden="true">★★★★★<span class="absolute top-0 left-0 overflow-hidden text-yellow-400" style="width:80%">★★★★★</span></span>
+          <span class="text-yellow-400 text-xs font-bold" aria-hidden="true">4.0</span>
+        </div></div>
+      <p class="text-gray-300 text-lg mb-6">Share unused bandwidth through the Beacon app and help AI agents reach live web data. The Pre-TGE Epoch is open to new users after the 11 December 2026 snapshot.</p>
+      <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4 mb-8">
+        <h2 class="orbitron text-2xl font-bold mb-2 text-purple-400">Join Teneo Protocol through Fomology</h2>
+        <p class="text-gray-300 text-sm mb-4">This is the Fomology referral link. It opens the official page and keeps the referral attached. Fomology may earn a referral commission when you join through it. It costs you nothing extra.</p>
+        <a href="https://hub.teneo.pro/signup?ref=2V7EK8YZ" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg">Join Teneo via Fomology →</a>
+        <div class="mt-3 flex flex-wrap items-center gap-3">
+          <button type="button" onclick="copyValue('https://hub.teneo.pro/signup?ref=2V7EK8YZ', this)" class="px-4 py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">Copy referral link</button>
+          <span class="text-gray-400 text-xs">Referral code:</span>
+          <code class="bg-gray-900/60 border border-purple-500/20 rounded-lg px-3 py-1 text-sm font-bold text-white">2V7EK8YZ</code>
+          <button type="button" onclick="copyValue('2V7EK8YZ', this)" class="px-4 py-2 rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">Copy code</button>
+        </div>
+      </div>
+      <div class="space-y-6">
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Overview</h3>
+        <p class="text-gray-300">Teneo Protocol is a community-powered data network. It gives AI agents and businesses live access to the open web through ordinary home internet connections, not through data centres. People run the Beacon app, share part of their unused bandwidth with consent, and the network serves real customer requests. The Community Node extension started the network in September 2024. The Beacon app followed in April 2026. Teneo says the network now has more than 6,500,000 registered nodes.</p>
+        <p class="text-gray-300 mt-3">Current phase: <strong class="text-white">Pre-TGE Epoch</strong>. Teneo took the Epoch 1 snapshot on 11 December 2026. Teneo says every Point and Fragment you earned is saved, and nothing is lost or reset. After the snapshot, the extension and Teneo Points retired. Since then, Fragments earned with Beacon count towards rewards at TGE.</p>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Why Participate Now</h3>
+        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4 space-y-3">
+          <p class="text-gray-300 text-sm">Epoch 1 is closed. It recorded every Point and Fragment from the earlier seasons. The Pre-TGE Epoch is the stage before the token launch, and new people can join it. A new account has no Epoch 1 record, so it starts with Pre-TGE Fragments only.</p>
+          <p class="text-gray-300 text-sm">Teneo states that more than 20% of the total $TENEO supply is set aside for community rewards. One part goes to the first community airdrop at TGE. The other part rewards verified work on the network over time.</p>
+          <p class="text-gray-300 text-sm">Teneo plans its TGE for Q1 2027. This is a plan, not a fixed date. Rewards depend on verified contributions. No amount and no rate is promised.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">📋 How to Participate</h3>
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="step-number">1</div>
+            <div>
+              <h5 class="font-bold mb-1">Open the Fomology Referral Link</h5>
+              <p class="text-gray-300 text-sm">Use the link below. It opens the signup page of the Expedition Hub, which is Teneo's account and progress dashboard.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">2</div>
+            <div>
+              <h5 class="font-bold mb-1">Create Your Account</h5>
+              <p class="text-gray-300 text-sm">Enter your email address, choose a password twice, and accept the Terms of Service and the Privacy Policy.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">3</div>
+            <div>
+              <h5 class="font-bold mb-1">Check the Referral Code</h5>
+              <p class="text-gray-300 text-sm">The form has a field called "Referral Code (optional)". The Fomology link normally fills it with <strong class="text-white">2V7EK8YZ</strong>. If the field is empty, type the code yourself. The Hub keeps the code and applies it when your account is created. Do not open a second account to fix a missing code.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">4</div>
+            <div>
+              <h5 class="font-bold mb-1">Confirm Your Email</h5>
+              <p class="text-gray-300 text-sm">Open the message from Teneo and follow the link. Check your spam folder if the message does not arrive.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">5</div>
+            <div>
+              <h5 class="font-bold mb-1">Log In to the Expedition Hub</h5>
+              <p class="text-gray-300 text-sm">The Hub at hub.teneo.pro shows your Fragments, your Epoch 1 snapshot, your nodes, quests and Crew.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">6</div>
+            <div>
+              <h5 class="font-bold mb-1">Link a Wallet and Your X Account</h5>
+              <p class="text-gray-300 text-sm">Teneo asks for an EVM-compatible wallet and your X account. These links help Teneo check that you are a real person. Use a wallet you control, and keep the seed phrase offline.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">7</div>
+            <div>
+              <h5 class="font-bold mb-1">Download Beacon from Teneo</h5>
+              <p class="text-gray-300 text-sm">Get the app only from teneo-protocol.ai/beacon or the links in this card. Do not use copies from chat groups.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">8</div>
+            <div>
+              <h5 class="font-bold mb-1">Log In with the Same Account</h5>
+              <p class="text-gray-300 text-sm">Use the same email and password as in the Hub. A different account starts a separate record.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">9</div>
+            <div>
+              <h5 class="font-bold mb-1">Accept the Consent Screen</h5>
+              <p class="text-gray-300 text-sm">Beacon shares bandwidth only after you agree. Read the consent text first.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">10</div>
+            <div>
+              <h5 class="font-bold mb-1">Keep Beacon Running</h5>
+              <p class="text-gray-300 text-sm">Teneo asks for at least 72 hours of Beacon uptime to be eligible. Keep the device on and online on a home or mobile connection. You can pause or quit at any time.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="step-number">11</div>
+            <div>
+              <h5 class="font-bold mb-1">Check Your Progress</h5>
+              <p class="text-gray-300 text-sm">Your Fragment balance and activity appear in the Beacon app and in the Expedition Hub. Open the Hub for quests, boosts and referrals.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Already Used the Old Extension?</h3>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+          <p class="text-gray-300 text-sm">If you took part in the earlier seasons, do not register again. Log in to the Expedition Hub with the same account and check your saved snapshot. Install Beacon and log in with that same account. The extension is switched off. Points are retired, but Teneo says your saved Points and Fragments are kept and count towards your rewards at TGE.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Supported Platforms</h3>
+        <div class="space-y-2 text-sm text-gray-300">
+          <p><strong class="text-white">Android:</strong> Google Play app <a href="https://play.google.com/store/apps/details?id=teneo.node" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">open Google Play →</a></p>
+          <p><strong class="text-white">iOS:</strong> TestFlight beta, with the App Store release to follow <a href="https://testflight.apple.com/join/bSUKTYJn" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">open TestFlight →</a></p>
+          <p><strong class="text-white">Windows 10 and 11:</strong> .exe installer, or .msi <a href="https://teneo-protocol.ai/beacon" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">download →</a></p>
+          <p><strong class="text-white">macOS:</strong> universal .dmg for Apple Silicon and Intel <a href="https://teneo-protocol.ai/beacon" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">download →</a></p>
+          <p><strong class="text-white">Linux:</strong> .deb for Debian and Ubuntu, .rpm for Fedora and RHEL <a href="https://teneo-protocol.ai/beacon" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">download →</a></p>
+          <p><strong class="text-white">Beacon CLI:</strong> Raspberry Pi, x86_64 Linux, macOS and Windows through WSL2 <a href="https://teneo-protocol.ai/beacon/cli" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">read the CLI guide →</a></p>
+          <p class="text-gray-400">The Beacon app is the simple route for most people. The Beacon CLI is a headless version for always-on machines. Both need an Expedition Hub account. File names include a version number, so always take the newest file from the official page.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">How Fragments Work</h3>
+        <div class="space-y-3 text-sm text-gray-300">
+          <p>Fragments are the reward unit of the Pre-TGE Epoch. Points are retired. You earn Fragments while Beacon is online on an eligible connection. Teneo says the network counts the time your Beacon is online and the traffic it delivers.</p>
+          <p><strong class="text-white">72 hours.</strong> Teneo asks for at least 72 hours of Beacon uptime to be eligible. Teneo calls 72 hours the floor and says longer uptime can improve your share. No rate is published, and nobody can promise you an amount.</p>
+          <p><strong class="text-white">One device per connection.</strong> Only one Beacon earns on one IP address at a time. Other devices on the same connection stand by. Teneo allows up to 20 devices on one account, but each device needs its own IP address.</p>
+          <p><strong class="text-white">Expedition Hub.</strong> The Hub holds your Fragments, your snapshot, your quests, your referrals and your Crew. Quests and check-ins in the app can add to your record.</p>
+          <p><strong class="text-white">Two kinds of reward.</strong> The first community airdrop is planned at TGE. The remaining part of the community share rewards verified contributions over time. These are different events, and neither one is a promise to you.</p>
+          <p><strong class="text-white">On-chain reward record.</strong> Teneo announced in June 2026 that reward records move on-chain as $AGENTIC, a token you cannot transfer. At TGE, eligible users can exchange it for $TENEO. Teneo has not published the exchange rate.</p>
+          <p class="text-gray-400">Fragments are not tokens. They cannot be traded or transferred. The rules are set by Teneo and can change.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Referral Information</h3>
+        <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-4">
+          <p class="text-gray-300 text-sm">Register through the Fomology link: <a href="https://hub.teneo.pro/signup?ref=2V7EK8YZ" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">hub.teneo.pro/signup?ref=2V7EK8YZ</a></p>
+          <p class="text-gray-300 text-sm mt-3">Referral code: <strong class="text-white">2V7EK8YZ</strong>. This card is a referral link. Fomology may receive a benefit when you join. Your rewards and your eligibility do not depend on Fomology.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="bg-yellow-900/20 border border-yellow-500/30 rounded-lg p-4">
+          <h4 class="font-bold mb-2 flex items-center gap-2"><span>⚠️</span> Important Information</h4>
+          <ul class="text-gray-300 text-sm space-y-2 list-disc pl-5">
+            <li>You share part of your unused bandwidth. Watch your data use, your electricity use and your internet provider's terms.</li>
+            <li>Beacon shares bandwidth only after you accept the consent screen. It does not read your files or your browsing.</li>
+            <li>Home and mobile connections earn. VPN and data-centre connections do not.</li>
+            <li>Fake devices, automated farming and multiple accounts lead to exclusion from rewards.</li>
+            <li>72 hours is a minimum. Teneo says longer uptime can increase your allocation, but no rate is published.</li>
+            <li>Rewards are not guaranteed. No token amount, price or claim date is fixed.</li>
+            <li>You do not need to buy $TENEO or join any token sale to take part.</li>
+            <li>Teneo sets the rules and can change them. Check the Hub and the official channels.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+          <h4 class="font-bold mb-2">🔍 Do Your Own Research</h4>
+          <p class="text-gray-300 text-sm">This card is education, not financial advice. It is a summary of Teneo's public announcements on 13 December 2026. Reward rules, dates and platform support can change. Read the Teneo docs and the Terms of Service, then decide if the bandwidth use and the privacy trade-off suit you.</p>
+          <p class="text-gray-300 text-sm mt-3"><strong class="text-white">Security reminder:</strong> Fomology moderators will never DM you first asking for funds, private keys, seed phrases or wallet access.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Official Links</h3>
+        <div class="space-y-2 text-sm">
+          <p><a href="https://hub.teneo.pro/signup?ref=2V7EK8YZ" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Referral signup link →</a></p>
+          <p><a href="https://teneo-protocol.ai/" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Official website →</a></p>
+          <p><a href="https://teneo-protocol.ai/beacon" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Beacon downloads →</a></p>
+          <p><a href="https://hub.teneo.pro/" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Expedition Hub →</a></p>
+          <p><a href="https://teneo.gitbook.io/teneo-docs" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Teneo docs →</a></p>
+          <p><a href="https://teneo-protocol.ai/blog/over-20-percent-teneo-supply-community-rewards" target="_blank" rel="noopener noreferrer" class="text-purple-300 hover:text-pink-300 underline">Rewards announcement →</a></p>
+        </div>
+      </section>
+
+      <a href="https://hub.teneo.pro/signup?ref=2V7EK8YZ" target="_blank" rel="noopener noreferrer" class="btn-primary block text-center py-4 rounded-lg font-medium text-lg">Join Teneo via Fomology →</a>
+    </div>
+     </article>
+     <section id="guide-faq" class="mt-12" aria-labelledby="guide-faq-title">
+      <h2 id="guide-faq-title" class="orbitron text-3xl md:text-4xl font-bold mb-6">Frequently Asked <span class="animated-text">Questions</span></h2>
+      <div class="overflow-hidden rounded-xl">
+        <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;">
+          <button onclick="toggleFAQ('gfaq1')" class="w-full flex justify-between items-center text-left">
+            <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">What is Teneo Protocol?</h3>
+            <svg id="gfaq1-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+          <div id="gfaq1-answer" class="faq-answer mt-2">
+            <p class="text-gray-300 text-sm">Teneo Protocol is a community-powered data network. It gives AI agents live access to the open web through home internet connections. You run the Beacon app and share unused bandwidth with your consent.</p>
+          </div>
+        </div>
+        <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;">
+          <button onclick="toggleFAQ('gfaq2')" class="w-full flex justify-between items-center text-left">
+            <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">How do I join the Teneo Pre-TGE Epoch?</h3>
+            <svg id="gfaq2-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+          <div id="gfaq2-answer" class="faq-answer mt-2">
+            <p class="text-gray-300 text-sm">Open the Fomology referral link, create an account, confirm your email, link a wallet and X account, download Beacon from the official page and log in with the same account. Accept the consent screen and keep Beacon running.</p>
+          </div>
+        </div>
+        <div class="card rounded-none p-3 border-b border-gray-700/30" style="margin: 0;">
+          <button onclick="toggleFAQ('gfaq3')" class="w-full flex justify-between items-center text-left">
+            <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">What is the Teneo referral code?</h3>
+            <svg id="gfaq3-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+          <div id="gfaq3-answer" class="faq-answer mt-2">
+            <p class="text-gray-300 text-sm">The referral code is 2V7EK8YZ. The Fomology link normally fills the field for you. The Hub keeps the code and applies it when your account is created.</p>
+          </div>
+        </div>
+        <div class="card rounded-none p-3" style="margin: 0;">
+          <button onclick="toggleFAQ('gfaq4')" class="w-full flex justify-between items-center text-left">
+            <h3 class="pr-3" style="font-family: 'Orbitron', 'Monoton', sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.3rem;">Are Teneo Fragments tokens?</h3>
+            <svg id="gfaq4-icon" class="w-4 h-4 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+          <div id="gfaq4-answer" class="faq-answer mt-2">
+            <p class="text-gray-300 text-sm">No. Fragments are the reward unit of the Pre-TGE Epoch. They cannot be traded or transferred, and no reward amount, rate or claim date is fixed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+     <section class="mt-12" aria-labelledby="related-guides-title">
+      <h2 id="related-guides-title" class="orbitron text-3xl md:text-4xl font-bold mb-6">Related <span class="animated-text">Guides</span></h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="card rounded-lg p-4">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="orbitron text-lg font-bold text-purple-400">EtherMail</h3><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+          </div>
+          <p class="text-gray-300 text-xs mb-3">Connect your wallet, complete participation tasks, and access the protocol ecosystem. Increased participation may influence protocol allocations.</p>
+          <div class="mb-3"><div class="fomo-score flex items-center gap-2" role="img" aria-label="Fomology score 3.5 out of 5">
+          <span class="text-xs font-bold tracking-wider text-gray-400 uppercase">FOMO Score</span>
+          <span class="relative inline-block text-gray-600 text-sm leading-none tracking-tight" aria-hidden="true">★★★★★<span class="absolute top-0 left-0 overflow-hidden text-yellow-400" style="width:70%">★★★★★</span></span>
+          <span class="text-yellow-400 text-xs font-bold" aria-hidden="true">3.5</span>
+        </div></div>
+          <a href="/ethermail/" class="block w-full py-2 text-center rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Guide</a>
+        </div>
+        <div class="card rounded-lg p-4">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="orbitron text-lg font-bold text-purple-400">DeNet</h3><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+          </div>
+          <p class="text-gray-300 text-xs mb-3">Sign in with email/Google/X in 10 seconds. Activate your node for early protocol participation. Position yourself as an early participant.</p>
+          <div class="mb-3"><div class="fomo-score flex items-center gap-2" role="img" aria-label="Fomology score 4 out of 5">
+          <span class="text-xs font-bold tracking-wider text-gray-400 uppercase">FOMO Score</span>
+          <span class="relative inline-block text-gray-600 text-sm leading-none tracking-tight" aria-hidden="true">★★★★★<span class="absolute top-0 left-0 overflow-hidden text-yellow-400" style="width:80%">★★★★★</span></span>
+          <span class="text-yellow-400 text-xs font-bold" aria-hidden="true">4.0</span>
+        </div></div>
+          <a href="/denet/" class="block w-full py-2 text-center rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Guide</a>
+        </div>
+        <div class="card rounded-lg p-4">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="orbitron text-lg font-bold text-purple-400">Interlink Labs</h3><span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-bold">Active</span>
+          </div>
+          <p class="text-gray-300 text-xs mb-3">Simple mobile protocol participation where you can access the ecosystem every 4 hours until launch. No hardware required — just consistent participation.</p>
+          <div class="mb-3"><div class="fomo-score flex items-center gap-2" role="img" aria-label="Fomology score 4 out of 5">
+          <span class="text-xs font-bold tracking-wider text-gray-400 uppercase">FOMO Score</span>
+          <span class="relative inline-block text-gray-600 text-sm leading-none tracking-tight" aria-hidden="true">★★★★★<span class="absolute top-0 left-0 overflow-hidden text-yellow-400" style="width:80%">★★★★★</span></span>
+          <span class="text-yellow-400 text-xs font-bold" aria-hidden="true">4.0</span>
+        </div></div>
+          <a href="/interlink/" class="block w-full py-2 text-center rounded-lg text-xs font-medium bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 transition-all">View Guide</a>
+        </div>
+      </div>
+      <p class="text-center mt-6"><a href="/guides/" class="text-purple-300 hover:text-pink-300 underline text-sm">View all guides →</a></p>
+     </section>
+    </div>
+   </main>
+   <footer class="bg-gray-900/80 border-t border-purple-500/30 py-12 px-4">
+    <div class="max-w-6xl mx-auto">
+     <div class="grid md:grid-cols-4 gap-8 mb-8">
+      <div>
+       <div class="flex items-center gap-2 mb-4"><span class="orbitron text-xl font-bold animated-text">Fomology</span>
+       </div>
+       <p class="text-gray-400 text-sm">Your trusted source for crypto airdrop opportunities and education.</p>
+      </div>
+      <div>
+       <h4 class="font-bold mb-4">Quick Links</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="/#tasks" class="nav-link hover:text-purple-400 transition">Active Tasks</a></li>
+        <li><a href="/#hero" class="nav-link hover:text-purple-400 transition">About Us</a></li>
+                <li>
+<a href="/#faq" class="nav-link hover:text-purple-400 transition">FAQ</a>
+</li>
+        <li>
+<a href="/cwfomo/" class="nav-link hover:text-purple-400 transition">For Projects</a>
+</li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-bold mb-4">Resources</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="airdrop-guide">Airdrop Guide</button></li>
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="crypto-basics">Crypto Basics</button></li>
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="security-tips">Security Tips</button></li>
+        <li><button class="footer-resource-link hover:text-purple-400 transition" data-modal="terms">Terms &amp; Conditions</button></li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-bold mb-4">Community</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="https://linktr.ee/Fomology" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Linktree</a></li>
+        <li><a href="https://x.com/FomologyHQ" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Twitter</a></li>
+        <li><a href="https://discord.com/invite/cjfzMt9crx" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">Discord</a></li>
+       </ul>
+      </div>
+     </div>
+     <div class="border-t border-gray-800 pt-8 text-center">
+      <p id="footer-copyright" class="text-gray-400">© 2025–2026 Fomology. All rights reserved. | <span class="text-xs">Not financial advice. Always do your own research.</span></p>
+     </div>
+    </div>
+   </footer>
+   <!-- Airdrop Guide Modal -->
+   <div id="airdrop-guide-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Complete Airdrop Guide 📖</h2><button onclick="closeModal('airdrop-guide')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-6">
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">What Are Crypto Airdrops?</h3>
+       <p class="text-gray-300 mb-4">Airdrops are distributions of free cryptocurrency tokens or coins sent directly to wallet addresses. Projects use airdrops as a marketing strategy to increase awareness, reward early adopters, and distribute governance tokens to their community.</p>
+       <p class="text-gray-300">Think of it like receiving free samples at a store, but instead of physical products, you're receiving digital assets that can have real monetary value.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Types of Airdrops</h3>
+       <div class="space-y-3">
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🎁 Standard Airdrops</h4>
+         <p class="text-gray-300 text-sm">Simply sign up and provide your wallet address. No complex tasks required.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">⚡ Bounty Airdrops</h4>
+         <p class="text-gray-300 text-sm">Complete specific tasks like social media engagement, content creation, or community participation to earn tokens.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🔄 Holder Airdrops</h4>
+         <p class="text-gray-300 text-sm">Automatically receive tokens for holding specific cryptocurrencies in your wallet at a snapshot date.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">💰 Retroactive Airdrops</h4>
+         <p class="text-gray-300 text-sm">Rewards for users who previously used a protocol before its token launch. Examples: Uniswap, Aptos, Arbitrum.</p>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">How to Participate Safely</h3>
+       <div class="space-y-2">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h4 class="font-bold">Set Up a Secure Wallet</h4>
+          <p class="text-gray-300 text-sm">Use a reputable wallet like MetaMask, Trust Wallet, or Phantom. Consider using a separate wallet specifically for airdrops.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h4 class="font-bold">Research the Project</h4>
+          <p class="text-gray-300 text-sm">Check the project's website, social media, whitepaper, and team. Look for red flags like anonymous teams or unrealistic promises.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h4 class="font-bold">Complete Required Tasks</h4>
+          <p class="text-gray-300 text-sm">Follow the project's instructions carefully. This might include social follows, wallet connections, or testnet interactions.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h4 class="font-bold">Track Your Participation</h4>
+          <p class="text-gray-300 text-sm">Keep a spreadsheet of airdrops you've joined, dates, and wallet addresses used. Set reminders for claim dates.</p>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-red-400">🚨 Red Flags to Watch For</h3>
+       <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4 space-y-2">
+        <p class="text-red-300">❌ Asking for your private keys or seed phrase</p>
+        <p class="text-red-300">❌ Requiring payment to participate</p>
+        <p class="text-red-300">❌ Unrealistic promises ("guaranteed 1000x returns")</p>
+        <p class="text-red-300">❌ Poor website quality or copied content</p>
+        <p class="text-red-300">❌ Anonymous team with no verifiable information</p>
+        <p class="text-red-300">❌ Pressure to act immediately without research time</p>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Tax Considerations</h3>
+       <p class="text-gray-300 text-sm">In most jurisdictions, airdropped tokens are considered taxable income at their fair market value when received. Consult with a tax professional familiar with cryptocurrency regulations in your country. Keep detailed records of all airdrops received, dates, and values.</p>
+      </section>
+     </div>
+    </div>
+   </div><!-- Crypto Basics Modal -->
+   <div id="crypto-basics-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Crypto Basics 🎓</h2><button onclick="closeModal('crypto-basics')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-6">
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Essential Terminology</h3>
+       <div class="space-y-3">
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🔑 Wallet</h4>
+         <p class="text-gray-300 text-sm">A digital tool that stores your cryptocurrency and allows you to send/receive tokens. Your wallet address is like your bank account number - safe to share. Your private key/seed phrase is like your password - NEVER share.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">⛓️ Blockchain</h4>
+         <p class="text-gray-300 text-sm">A distributed digital ledger that records all transactions across a network. Think of it as a public accounting book that everyone can view but no one can alter.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">⛽ Gas Fees</h4>
+         <p class="text-gray-300 text-sm">Transaction fees paid to process operations on a blockchain. Like paying a shipping fee, gas fees compensate network validators for processing your transaction.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🪙 Tokens vs Coins</h4>
+         <p class="text-gray-300 text-sm">Coins (Bitcoin, Ethereum) operate on their own blockchain. Tokens (USDT, LINK) are built on existing blockchains and represent assets or utilities.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🏦 DeFi (Decentralized Finance)</h4>
+         <p class="text-gray-300 text-sm">Financial services (lending, borrowing, trading) built on blockchain without traditional intermediaries like banks.</p>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🎨 NFT (Non-Fungible Token)</h4>
+         <p class="text-gray-300 text-sm">Unique digital assets that represent ownership of specific items like art, collectibles, or virtual real estate. Unlike cryptocurrencies, each NFT is one-of-a-kind.</p>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Setting Up Your First Wallet</h3>
+       <div class="space-y-3">
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          1
+         </div>
+         <div>
+          <h4 class="font-bold">Choose a Wallet Type</h4>
+          <p class="text-gray-300 text-sm mb-2">Popular options:</p>
+          <ul class="text-gray-300 text-sm space-y-1 ml-4">
+           <li>• <strong>MetaMask</strong> - Browser extension for Ethereum and EVM chains</li>
+           <li>• <strong>Trust Wallet</strong> - Mobile app supporting multiple blockchains</li>
+           <li>• <strong>Phantom</strong> - Best for Solana ecosystem</li>
+           <li>• <strong>Keplr</strong> - For Cosmos ecosystem</li>
+          </ul>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          2
+         </div>
+         <div>
+          <h4 class="font-bold">Download from Official Source</h4>
+          <p class="text-gray-300 text-sm">Only download wallets from official websites or verified app stores. Fake wallet apps are a common scam vector.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          3
+         </div>
+         <div>
+          <h4 class="font-bold">Secure Your Seed Phrase</h4>
+          <p class="text-gray-300 text-sm">Write down your 12-24 word recovery phrase on paper. Store it securely offline. NEVER take screenshots or store digitally. This phrase can restore your wallet if you lose access.</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3">
+         <div class="step-number">
+          4
+         </div>
+         <div>
+          <h4 class="font-bold">Fund Your Wallet</h4>
+          <p class="text-gray-300 text-sm">Start with a small amount to practice. You'll need native blockchain currency (ETH, SOL, MATIC) to pay for transaction fees.</p>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Common Blockchain Networks</h3>
+       <div class="grid md:grid-cols-2 gap-3">
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Ethereum (ETH)</h4>
+         <p class="text-gray-300 text-sm">Most popular smart contract platform. High security but can have expensive gas fees.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Binance Smart Chain (BSC)</h4>
+         <p class="text-gray-300 text-sm">Fast and low-cost alternative to Ethereum with broad DeFi ecosystem.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Solana (SOL)</h4>
+         <p class="text-gray-300 text-sm">Ultra-fast blockchain with extremely low fees. Popular for NFTs and gaming.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Polygon (MATIC)</h4>
+         <p class="text-gray-300 text-sm">Ethereum Layer-2 solution offering faster and cheaper transactions.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Arbitrum &amp; Optimism</h4>
+         <p class="text-gray-300 text-sm">Ethereum Layer-2 scaling solutions with lower fees while maintaining security.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold mb-1">Cosmos (ATOM)</h4>
+         <p class="text-gray-300 text-sm">Network of interconnected blockchains focused on interoperability.</p>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Tips for Beginners</h3>
+       <div class="space-y-2">
+        <p class="text-gray-300">✅ Start small and learn as you go</p>
+        <p class="text-gray-300">✅ Always verify smart contract addresses before interacting</p>
+        <p class="text-gray-300">✅ Use testnets (practice networks) before mainnet transactions</p>
+        <p class="text-gray-300">✅ Join community Discord/Telegram channels for support</p>
+        <p class="text-gray-300">✅ Keep learning - the space evolves rapidly</p>
+        <p class="text-gray-300">✅ Consider hardware wallets (Ledger, Trezor) for large holdings</p>
+       </div>
+      </section>
+     </div>
+    </div>
+   </div><!-- Security Tips Modal -->
+   <div id="security-tips-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Security Tips 🔒</h2><button onclick="closeModal('security-tips')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-6">
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-red-400">🚨 Critical Security Rules</h3>
+       <div class="bg-red-900/20 border border-red-500/30 rounded-lg p-4 space-y-3">
+        <div>
+         <h4 class="font-bold text-lg mb-1">NEVER Share Your Seed Phrase</h4>
+         <p class="text-gray-300 text-sm">Your 12-24 word recovery phrase is the master key to your wallet. No legitimate project, support team, or person will EVER ask for it. If someone asks for your seed phrase, it's 100% a scam.</p>
+        </div>
+        <div>
+         <h4 class="font-bold text-lg mb-1">NEVER Share Your Private Keys</h4>
+         <p class="text-gray-300 text-sm">Private keys give complete access to your wallet. Keep them offline and secure. Treat them like your most valuable password.</p>
+        </div>
+        <div>
+         <h4 class="font-bold text-lg mb-1">Verify ALL Website URLs</h4>
+         <p class="text-gray-300 text-sm">Scammers create fake websites that look identical to real ones. Always double-check the URL. Bookmark legitimate sites to avoid phishing.</p>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Wallet Security Best Practices</h3>
+       <div class="space-y-3">
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🎯 Use Multiple Wallets</h4>
+         <ul class="text-gray-300 text-sm space-y-1">
+          <li>• <strong>Hot Wallet</strong>: Small amounts for daily transactions and airdrops</li>
+          <li>• <strong>Cold Wallet</strong>: Large holdings stored offline (hardware wallet)</li>
+          <li>• <strong>Burner Wallet</strong>: Separate wallet for testing new/unverified projects</li>
+         </ul>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">🔐 Enable All Security Features</h4>
+         <ul class="text-gray-300 text-sm space-y-1">
+          <li>• Use strong, unique passwords for each account</li>
+          <li>• Enable 2FA (Two-Factor Authentication) everywhere possible</li>
+          <li>• Use biometric locks on mobile wallets</li>
+          <li>• Set transaction signing approvals</li>
+         </ul>
+        </div>
+        <div class="bg-gray-800/50 p-4 rounded-lg border border-purple-500/20">
+         <h4 class="font-bold text-lg mb-2">📝 Secure Seed Phrase Storage</h4>
+         <ul class="text-gray-300 text-sm space-y-1">
+          <li>• Write on paper or metal plates (fire/water resistant)</li>
+          <li>• Store in multiple secure physical locations</li>
+          <li>• Consider splitting into parts stored separately</li>
+          <li>• NEVER store digitally or in cloud services</li>
+          <li>• NEVER take photos or screenshots</li>
+         </ul>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Common Scams to Avoid</h3>
+       <div class="space-y-3">
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">👤 Fake Support Scams</h4>
+         <p class="text-gray-300 text-sm">Scammers impersonate support staff on Discord/Telegram. Official support NEVER DMs first and NEVER asks for sensitive information.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">    Phishing Websites</h4>
+         <p class="text-gray-300 text-sm">Fake websites that look identical to real ones (opensea.io vs opensea.lo). Always verify URLs carefully before connecting your wallet.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">💰 "Send to Receive" Scams</h4>
+         <p class="text-gray-300 text-sm">Any offer asking you to send crypto to receive more back is a scam. Legitimate airdrops NEVER require payment.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">🔓 Malicious Smart Contracts</h4>
+         <p class="text-gray-300 text-sm">Some contracts request unlimited spending approval. Always review permissions before signing and only approve what's necessary.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">🎪 Rug Pulls</h4>
+         <p class="text-gray-300 text-sm">Projects that abandon and steal investor funds. Research team, tokenomics, and liquidity locks before investing.</p>
+        </div>
+        <div class="bg-gray-800/50 p-3 rounded-lg border border-red-500/20">
+         <h4 class="font-bold mb-1">📧 Email/SMS Phishing</h4>
+         <p class="text-gray-300 text-sm">Fake emails claiming urgent action needed. Legitimate projects won't ask for sensitive info via email.</p>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Transaction Safety Checklist</h3>
+       <div class="space-y-2">
+        <p class="text-gray-300">✅ Verify the contract address on official documentation</p>
+        <p class="text-gray-300">✅ Check what permissions you're granting before signing</p>
+        <p class="text-gray-300">✅ Start with small test transactions for new protocols</p>
+        <p class="text-gray-300">✅ Review transaction details carefully before confirming</p>
+        <p class="text-gray-300">✅ Use blockchain explorers to verify transactions</p>
+        <p class="text-gray-300">✅ Revoke unnecessary token approvals regularly</p>
+        <p class="text-gray-300">✅ Be extra cautious with "urgent" or "limited time" offers</p>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">Tools for Enhanced Security</h3>
+       <div class="space-y-2">
+        <div class="flex items-start gap-3"><span class="text-2xl">   ️</span>
+         <div>
+          <h4 class="font-bold">Hardware Wallets</h4>
+          <p class="text-gray-300 text-sm">Ledger, Trezor - Store private keys offline for maximum security</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3"><span class="text-2xl">🔍</span>
+         <div>
+          <h4 class="font-bold">Security Scanners</h4>
+          <p class="text-gray-300 text-sm">Fire.com, Revoke.cash - Check and revoke token approvals</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3"><span class="text-2xl">🌐</span>
+         <div>
+          <h4 class="font-bold">Browser Extensions</h4>
+          <p class="text-gray-300 text-sm">Pocket Universe, Fire - Warn about malicious transactions</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-3"><span class="text-2xl">📱</span>
+         <div>
+          <h4 class="font-bold">2FA Authenticators</h4>
+          <p class="text-gray-300 text-sm">Google Authenticator, Authy - Secure your exchange accounts</p>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-green-400">✅ Remember</h3>
+       <p class="text-gray-300">In crypto, YOU are your own bank. This means you have complete control, but also complete responsibility. Take security seriously - it only takes one mistake to lose everything. When in doubt, don't rush. Research thoroughly and ask trusted community members for help.</p>
+      </section>
+     </div>
+    </div>
+   </div><!-- Terms & Conditions Modal -->
+   <div id="terms-modal" class="modal">
+    <div class="modal-content">
+     <div class="flex justify-between items-start mb-6">
+      <h2 class="orbitron text-3xl font-bold">Terms &amp; Conditions 📄</h2><button onclick="closeModal('terms')" class="text-4xl hover:text-purple-400 transition">×</button>
+     </div>
+     <div class="space-y-6">
+      <p class="text-gray-400 text-sm mb-4"><strong>Last Updated:</strong> 01/2026</p>
+      <p class="text-gray-300">These Terms &amp; Conditions ("Terms") govern your access to and use of www.fomology.xyz ("Fomology," "we," "our," or "us"). By accessing or using the website, you agree to be bound by these Terms. If you do not agree, you should discontinue use of the website.</p>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">1. Purpose of the Platform</h3>
+       <p class="text-gray-300 mb-3">Fomology is an educational and informational platform focused on helping users understand how Web3 ecosystems, crypto airdrops, and early protocol participation have historically functioned.</p>
+       <p class="text-gray-300 mb-2"><strong>Fomology:</strong></p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Exists to educate, not to speculate</li>
+        <li>• Provides structured guidance, not guarantees</li>
+        <li>• Encourages learning through understanding ecosystems, not capital deployment</li>
+       </ul>
+       <p class="text-gray-300">The platform does not operate as a financial service, investment platform, brokerage, exchange, custodian, or advisory entity of any kind.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">2. What Fomology Does</h3>
+       <p class="text-gray-300 mb-2">Fomology may:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Publish educational content related to Web3 participation</li>
+        <li>• Share publicly available information about blockchain ecosystems</li>
+        <li>• Provide step-by-step learning-oriented guides for interacting with third-party platforms</li>
+        <li>• Share referral links to external services to support platform sustainability</li>
+        <li>• Maintain community channels for discussion and learning</li>
+       </ul>
+       <p class="text-gray-300">All content is provided for informational and educational purposes only.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">3. What Fomology Does Not Do</h3>
+       <p class="text-gray-300 mb-2">For absolute clarity, Fomology does not:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Provide financial, investment, legal, or tax advice</li>
+        <li>• Guarantee airdrops, tokens, rewards, profits, or eligibility</li>
+        <li>• Custody, manage, or handle user funds</li>
+        <li>• Require or request wallet private keys or seed phrases</li>
+        <li>• Conduct KYC, AML, or identity verification</li>
+        <li>• Collect or store personal user data</li>
+        <li>• Act on behalf of users on any blockchain or platform</li>
+        <li>• Control, operate, or influence third-party protocols or their reward mechanisms</li>
+       </ul>
+       <p class="text-gray-300">Any participation in external platforms is self-directed and independent.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">4. User Responsibility and Assumption of Risk</h3>
+       <p class="text-gray-300 mb-2">By using Fomology, you acknowledge and agree that:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Web3 protocols are experimental and subject to change</li>
+        <li>• Airdrops and rewards are discretionary and not guaranteed</li>
+        <li>• Smart contracts and blockchain interactions carry inherent risks</li>
+        <li>• Third-party platforms may modify, delay, restrict, or cancel programs at any time</li>
+       </ul>
+       <p class="text-gray-300 mb-2">You are solely responsible for:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Your wallet security</li>
+        <li>• Your transactions</li>
+        <li>• Your compliance with local laws</li>
+        <li>• Any outcomes resulting from your actions</li>
+       </ul>
+       <p class="text-gray-300">Fomology is not responsible for losses, missed rewards, technical failures, or protocol decisions.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">5. Third-Party Platforms and Referral Links</h3>
+       <p class="text-gray-300 mb-2">Fomology may include links or referrals to third-party websites, applications, or protocols.</p>
+       <p class="text-gray-300 mb-2">You understand that:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Third-party platforms operate independently</li>
+        <li>    Their terms, policies, and practices are not controlled by Fomology</li>
+        <li>• Referral links do not imply endorsement, partnership, or control unless explicitly stated</li>
+        <li>• Any interaction with third-party services is entirely at your own discretion and risk</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">6. No Custody, No Agency, No Partnership</h3>
+       <p class="text-gray-300 mb-2">Fomology:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Does not act as an agent, intermediary, or representative</li>
+        <li>• Does not form partnerships unless explicitly announced</li>
+        <li>• Does not accept responsibility for third-party actions</li>
+       </ul>
+       <p class="text-gray-300">Use of the platform does not create any fiduciary, advisory, or contractual relationship beyond these Terms.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">7. Eligibility and Age Considerations</h3>
+       <p class="text-gray-300 mb-2">Fomology does not knowingly target individuals under the age of 18.</p>
+       <p class="text-gray-300 mb-2">Because the platform does not collect personal data or require registration:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• We do not verify user age</li>
+        <li>• Users are responsible for ensuring they are legally permitted to access crypto-related content in their jurisdiction</li>
+        <li>• Parents or guardians should supervise minors where applicable</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">8. Intellectual Property</h3>
+       <p class="text-gray-300 mb-2">All original content on Fomology, including text, branding, and design, is owned by or licensed to Fomology unless otherwise stated.</p>
+       <p class="text-gray-300 mb-2">You may:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-2">
+        <li>• View and share content for personal, non-commercial use</li>
+       </ul>
+       <p class="text-gray-300 mb-2">You may not:</p>
+       <ul class="text-gray-300 space-y-1 ml-6">
+        <li>• Republish, sell, or exploit content for commercial purposes without permission</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">9. Limitation of Liability</h3>
+       <p class="text-gray-300 mb-2">To the maximum extent permitted by law:</p>
+       <p class="text-gray-300 mb-2">Fomology shall not be liable for:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Financial losses</li>
+        <li>• Missed opportunities or rewards</li>
+        <li>• Technical errors or downtime</li>
+        <li>• Smart contract vulnerabilities</li>
+        <li>• Wallet misuse or compromise</li>
+        <li>• Actions taken based on informational content</li>
+       </ul>
+       <p class="text-gray-300">Use of the platform is entirely at your own risk.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">10. Indemnification</h3>
+       <p class="text-gray-300 mb-2">You agree to indemnify and hold harmless Fomology from any claims, damages, or liabilities arising from:</p>
+       <ul class="text-gray-300 space-y-1 ml-6">
+        <li>• Your use of the website</li>
+        <li>• Your interactions with third-party platforms</li>
+        <li>• Your violation of applicable laws or regulations</li>
+       </ul>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">11. Modifications to the Platform or Terms</h3>
+       <p class="text-gray-300 mb-2">Fomology may update these Terms at any time to reflect:</p>
+       <ul class="text-gray-300 space-y-1 ml-6 mb-3">
+        <li>• Regulatory developments</li>
+        <li>• Platform updates</li>
+        <li>• Operational changes</li>
+       </ul>
+       <p class="text-gray-300">Continued use of the website after updates constitutes acceptance of the revised Terms.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">12. Governing Principles</h3>
+       <p class="text-gray-300 mb-3">Fomology operates as an informational platform without custodial or advisory responsibilities. Users are expected to exercise independent judgment and due diligence.</p>
+       <p class="text-gray-300">These Terms are intended to be interpreted in a manner consistent with the platform's educational purpose.</p>
+      </section>
+      <section>
+       <h3 class="orbitron text-2xl font-bold mb-3 text-purple-400">13. Contact</h3>
+       <p class="text-gray-300">For questions regarding these Terms, users may refer to official Fomology communication channels listed on the website.</p>
+      </section>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+    // MOBILE MENU
+    function toggleMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      if (!mobileMenu || !menuIcon) return;
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>';
+      }
+    }
+
+    // FAQ TOGGLE
+    function toggleFAQ(faqId) {
+      const answer = document.getElementById(faqId + '-answer');
+      const icon = document.getElementById(faqId + '-icon');
+      if (answer && icon) {
+        if (answer.classList.contains('active')) {
+          answer.classList.remove('active');
+          answer.style.maxHeight = null;
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          document.querySelectorAll('.faq-answer').forEach(faq => {
+            faq.classList.remove('active');
+            faq.style.maxHeight = null;
+          });
+          document.querySelectorAll('[id$="-icon"]').forEach(iconEl => {
+            iconEl.style.transform = 'rotate(0deg)';
+          });
+          answer.classList.add('active');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+          icon.style.transform = 'rotate(180deg)';
+        }
+      }
+    }
+
+    // COPY REFERRAL LINK OR CODE
+    function copyValue(text, button) {
+      const oldLabel = button.textContent;
+      const done = () => {
+        button.textContent = 'Copied!';
+        setTimeout(() => { button.textContent = oldLabel; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+    function fallbackCopy(text, done) {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(area);
+    }
+
+    // RESOURCE MODALS (footer links)
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId + '-modal');
+      if (modal) {
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+      }
+    }
+    function closeModal(modalId) {
+      const modal = document.getElementById(modalId + '-modal');
+      if (modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+    }
+    window.onclick = function(event) {
+      if (event.target.classList.contains('modal')) {
+        event.target.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      if (mobileMenuButton) mobileMenuButton.addEventListener('click', toggleMobileMenu);
+      document.querySelectorAll('.footer-resource-link').forEach(link => {
+        link.addEventListener('click', function() {
+          const modalId = this.getAttribute('data-modal');
+          if (modalId) openModal(modalId);
+        });
+      });
+    });
+  </script>
+ </body>
+</html>
