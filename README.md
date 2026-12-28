@@ -41,7 +41,7 @@ Most early Web3 programs are hard to find and hard to judge. Announcements are s
 **We do three things:**
 
 1. **Research early programs.** We study protocols, testnets and incentive campaigns before they reach mainstream attention. We read the documents, check the team and the product, and note the real effort each task needs.
-2. **Publish a short, checked list.** Every program appears as one task card on the home page. Each card is a plain summary: what the program is, what you do, and what it may pay. A card links to a longer guide in a pop-up window.
+2. **Publish a short, checked list.** Every program appears as one task card on the home page. Each card is a plain summary: what the program is, what you do, and what it may pay. Each card links to its own full guide page.
 3. **Explain the risk.** Each guide states the cost in time and gas, and the chance that no token ever arrives. We teach users to keep a separate wallet, to never share a seed phrase, and to treat every campaign as research, not income.
 
 **Why we do it this way:**
@@ -102,13 +102,13 @@ The home page shows 15 cards in `#tasks-container`, and the counter `#task-count
 | Teneo Protocol | Active |
 | Coming Soon… | Placeholder |
 
-Each active card has a **View Details** link that opens its own guide page at `/<program>/` (for example `/ethermail/`). The same guide content also stays in a modal in `index.html`, one block per program, with the id `<program>-modal`. The inactive card and the Coming Soon card stay disabled.
+Each active card has a **View Details** link that opens its own guide page at `/<program>/` (for example `/ethermail/`). Guide pages link back to the home page for the shared resource pop-ups (Airdrop Guide, Crypto Basics, Security Tips, Terms & Conditions), using hash links such as `/#airdrop-guide`. The inactive card and the Coming Soon card stay disabled.
 
 ### FOMO Score
 
 Every active card shows a FOMO Score from 1 to 5 stars. The score shows how strong we judge the chance and the effort, not a promise of payment. The score appears on the card and at the top of its guide page.
 
-To change a score, edit the `fomoScores` object in the script of `index.html`. Use a key that matches the card `data-task` value and the modal id, for example `bixberry: 5`. Use steps of 0.5. A card without a score in that object shows no stars.
+To change a score, edit the `fomoScores` object in the script of `index.html`. Use a key that matches the card `data-task` value, for example `bixberry: 5`. Use steps of 0.5. A card without a score in that object shows no stars.
 
 ---
 
@@ -212,7 +212,7 @@ Rules:
 - Run the command from the repository root.
 - Commit `assets/tailwind.css` together with the HTML change.
 - Custom classes such as `.card`, `.btn-primary`, `.modal` and `.nav-link` come from the inline `<style>` blocks in each page. They are not Tailwind utilities.
-- Keep the layout as it is. Fomology updates the site by adding task cards and pop-ups, not by redesigning sections.
+- Keep the layout as it is. Fomology updates the site by adding task cards and guide pages, not by redesigning sections.
 
 ---
 
@@ -221,10 +221,9 @@ Rules:
 1. Copy one existing card block inside `#tasks-container` in `index.html`.
 2. Change the program name, the tagline, the status label, the `data-task` value and the `href` (`/<program>/`). Add its score to the `fomoScores` object.
 3. Copy an existing guide folder at the repository root (for example `ethermail/index.html`) to `<program>/index.html` and replace its content, title, description, canonical link, JSON-LD and FAQ. Add the new URL to `guides/index.html`, `sitemap.xml` and `llms.txt`.
-4. Add a matching pop-up block at the end of `index.html` with the id `<program>-modal`, and copy the style of an existing one.
-5. Increase `#task-count` by one so the number matches the cards.
-6. If you changed or added a class name, rebuild the CSS with the command above.
-7. Open the page, click the new card, check the guide page, and check the browser console for errors.
+4. Increase `#task-count` by one so the number matches the cards.
+5. If you changed or added a class name, rebuild the CSS with the command above.
+6. Open the page, click the new card, check the guide page, and check the browser console for errors.
 
 Do not change the grid, the section order or the header and footer.
 
